@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:57:15.428Z",
+  "generatedAt": "2026-11-28T23:44:15.370Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -30,13 +30,13 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Yemen: liberata portacontainer sequestrata nel golfo di Aden, equipaggio illeso",
-          "link": "https://www.agenzianova.com/a/0/8073350/2026-11-28/yemen-liberata-portacontainer-sequestrata-nel-golfo-di-aden-equipaggio-illeso",
-          "description": "28 nov 16:52 - (Agenzia Nova) - L'equipaggio della portacontainer Marsa Virgo, battente bandiera panamense, ha ripreso il controllo dell'imbarcazione... (Res)",
-          "pubDate": "2026-11-28T16:52:05+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Yemen: liberata portacontainer sequestrata nel golfo di Aden, equipaggio illeso"
+          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+          "link": "https://allafrica.com/stories/202611270343.html",
+          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
+          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
         },
         {
           "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
@@ -80,6 +80,24 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
+          "link": "https://allafrica.com/stories/202611270344.html",
+          "description": "[WFP] Conflict, extreme weather and economic shocks are driving millions deeper into hunger. A new report examines where the impact will be hardest next year.",
+          "pubDate": "Fri, 27 Nov 2026 12:22:05 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027"
+        },
+        {
+          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+          "link": "https://allafrica.com/stories/202611270343.html",
+          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
+          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
+        },
+        {
           "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
           "link": "https://allafrica.com/stories/202611270280.html",
           "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
@@ -116,15 +134,6 @@
           "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
         },
         {
-          "title": "Africa: COP31 - New African Development Bank Report Calls for Climate Finance That Promotes Peace",
-          "link": "https://allafrica.com/stories/202611260001.html",
-          "description": "[African Development Bank (AfDB)] Climate and development finance for Africa's fragile and conflict-affected settings must be designed from the outset to prevent conflict and strengthen social cohesion.",
-          "pubDate": "Thu, 26 Nov 2026 02:01:30 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: COP31 - New African Development Bank Report Calls for Climate Finance That Promotes Peace"
-        },
-        {
           "title": "Containing the New War in Northern Ethiopia",
           "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
           "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
@@ -137,35 +146,7 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (3)",
-          "link": "https://www.agenzianova.com/a/0/8073354/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa-3",
-          "description": "28 nov 16:56 - (Agenzia Nova) - Il nuovo organismo rientra in una strategia piu' ampia del Cairo per rafforzare la propria presenza economica... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (3)"
-        },
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (2)",
-          "link": "https://www.agenzianova.com/a/0/8073353/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa-2",
-          "description": "28 nov 16:56 - (Agenzia Nova) - Secondo Abdelatty, gli investimenti egiziani nel continente africano superano attualmente i 14 miliardi di... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (2)"
-        },
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa",
-          "link": "https://www.agenzianova.com/a/0/8073352/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa",
-          "description": "28 nov 16:56 - (Agenzia Nova) - L'Egitto sta valutando la creazione di un nuovo organismo di investimento a partecipazione pubblica e privata... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
@@ -178,6 +159,177 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
+        },
+        {
+          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
+          "link": "https://allafrica.com/stories/202611130515.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-13T18:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
+        },
+        {
+          "title": "Egypt Regions and Provinces Explained",
+          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Regions and Provinces Explained"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
+          "link": "https://allafrica.com/stories/202611100043.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-10T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
+        },
+        {
+          "title": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
+          "link": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia",
+          "source": "aljazeera.com",
+          "pubDate": "2026-11-03T11:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia"
+        },
+        {
+          "title": "Conflict Should Never Be The First Option : | The Reporter Ethiopia",
+          "link": "https://www.thereporterethiopia.com/53621/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-10-24T08:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Conflict Should Never Be The First Option : | The Reporter Ethiopia"
+        },
+        {
+          "title": "Fighting in Ethiopia and the Risk of Regional Spillover",
+          "link": "https://warontherocks.com/fighting-in-ethiopia-and-the-risk-of-regional-spillover/",
+          "source": "warontherocks.com",
+          "pubDate": "2026-10-21T20:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Fighting in Ethiopia and the Risk of Regional Spillover"
+        },
+        {
+          "title": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal",
+          "link": "https://chimpreports.com/ethiopias-abiy-pushes-nuclear-power-development-after-russia-deal/",
+          "source": "chimpreports.com",
+          "pubDate": "2026-10-21T12:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal"
+        },
+        {
+          "title": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble",
+          "link": "https://www.middleeasteye.net/opinion/yemen-war-why-egypts-vow-defend-saudi-arabia-risky-gamble",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-10-20T09:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
+          "link": "https://www.newsday.com/news/nation/ethiopia-tigray-eritrea-abiy-ahmed-nile-t67567",
+          "source": "newsday.com",
+          "pubDate": "2026-10-20T06:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
+        },
+        {
+          "title": "US Ambassador Urges Ethiopia Talks 19 Oct",
+          "link": "https://www.riotimesonline.com/us-ambassador-ethiopia-massinga-peace-talks-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-10-20T02:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "US Ambassador Urges Ethiopia Talks 19 Oct"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
+          "link": "http://www.sitkasentinel.com/stories/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict,179778",
+          "source": "sitkasentinel.com",
+          "pubDate": "2026-10-19T16:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com",
+          "link": "https://www.wral.com/news/ap/18294-a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/",
+          "source": "wral.com",
+          "pubDate": "2026-10-19T15:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
+          "link": "https://www.thepeterboroughexaminer.com/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_800473c7-bbd4-535b-a9c8-31b345bc3e75.html",
+          "source": "thepeterboroughexaminer.com",
+          "pubDate": "2026-10-19T15:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
+          "link": "https://www.niagarafallsreview.ca/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_e45aa027-36b8-5163-9ef8-56822c7c6e16.html",
+          "source": "niagarafallsreview.ca",
+          "pubDate": "2026-10-19T15:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
+        },
+        {
+          "title": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
+          "link": "https://www.arabnews.com/world/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict-3007181",
+          "source": "arabnews.com",
+          "pubDate": "2026-10-19T14:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
+        },
+        {
+          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press",
+          "link": "https://www.winnipegfreepress.com/business/2026/10/19/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict",
+          "source": "winnipegfreepress.com",
+          "pubDate": "2026-10-19T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press"
+        },
+        {
+          "title": "Who Holds the Valve ? Water , War and the Price of Peace - By Kator Ifyalem",
+          "link": "https://www.opinionnigeria.com/who-holds-the-valve-water-war-and-the-price-of-peace-by-kator-ifyalem/",
+          "source": "opinionnigeria.com",
+          "pubDate": "2026-10-18T14:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Who Holds the Valve ? Water , War and the Price of Peace - By Kator Ifyalem"
+        },
+        {
+          "title": "The Region Real Picture , Without AI Beautification",
+          "link": "https://english.aawsat.com/opinion/5330701-region%E2%80%99s-real-picture-without-ai-beautification",
+          "source": "english.aawsat.com",
+          "pubDate": "2026-10-18T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Region Real Picture , Without AI Beautification"
         }
       ]
     }
