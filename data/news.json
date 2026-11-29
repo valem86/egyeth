@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:44:15.370Z",
+  "generatedAt": "2026-11-29T07:35:34.657Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -29,6 +29,15 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Business news: Emirati, accordi con Nigeria e Argentina su turismo e investimenti",
+          "link": "https://www.agenzianova.com/a/0/8071041/2026-11-29/business-news-emirati-accordi-con-nigeria-e-argentina-su-turismo-e-investimenti",
+          "description": "29 nov 05:00 - (Agenzia Nova) - Gli Emirati Arabi Uniti hanno siglato memorandum d'intesa con Nigeria e Argentina per sviluppare nuovi investimenti... (Res)",
+          "pubDate": "2026-11-29T05:00:52+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Emirati, accordi con Nigeria e Argentina su turismo e investimenti"
+        },
         {
           "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
           "link": "https://allafrica.com/stories/202611270343.html",
@@ -79,6 +88,15 @@
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Business news: l'Etiopia rafforza la cooperazione logistica con Gibuti, focus su collegamenti stradali e ferroviari",
+          "link": "https://www.agenzianova.com/a/0/8069979/2026-11-29/business-news-l-etiopia-rafforza-la-cooperazione-logistica-con-gibuti-focus-su-collegamenti-stradali-e-ferroviari",
+          "description": "29 nov 07:00 - (Agenzia Nova) - Etiopia e Gibuti hanno intensificato il dialogo per rafforzare la cooperazione logistica, con l'obiettivo di... (Res)",
+          "pubDate": "2026-11-29T07:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: l'Etiopia rafforza la cooperazione logistica con Gibuti, focus su collegamenti stradali e ferroviari"
+        },
         {
           "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
           "link": "https://allafrica.com/stories/202611270344.html",
@@ -146,7 +164,188 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
+          "link": "http://www.centralasiatimes.com/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
+          "source": "centralasiatimes.com",
+          "pubDate": "2026-11-28T19:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet"
+        },
+        {
+          "title": "Türkiye Libya strategy : From military rivalry to regional power brokerage",
+          "link": "https://weeklyblitz.net/2026/11/29/turkiyes-libya-strategy-from-military-rivalry-to-regional-power-brokerage/",
+          "source": "weeklyblitz.net",
+          "pubDate": "2026-11-28T18:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Türkiye Libya strategy : From military rivalry to regional power brokerage"
+        },
+        {
+          "title": "Türkiye foreign minister urges Muslim world to help shape emerging international order",
+          "link": "https://aa.com.tr/en/turkiye/turkiye-s-foreign-minister-urges-muslim-world-to-help-shape-emerging-international-order/4141357",
+          "source": "aa.com.tr",
+          "pubDate": "2026-11-28T16:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Türkiye foreign minister urges Muslim world to help shape emerging international order"
+        },
+        {
+          "title": "Javier Milei is embracing Adam Smith formula for economic success",
+          "link": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+          "source": "reason.com",
+          "pubDate": "2026-11-28T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Javier Milei is embracing Adam Smith formula for economic success"
+        },
+        {
+          "title": "Egypt Valmore Holding targets early 2027 start - up for Offshore North Sinai gas expansion",
+          "link": "https://www.zawya.com/en/projects/oil-gas/egypts-valmore-holding-targets-early-2027-start-up-for-offshore-north-sinai-gas-expansion-2584682",
+          "source": "zawya.com",
+          "pubDate": "2026-11-28T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Valmore Holding targets early 2027 start - up for Offshore North Sinai gas expansion"
+        },
+        {
+          "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
+          "link": "http://www.azerbaijannews.net/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
+          "source": "azerbaijannews.net",
+          "pubDate": "2026-11-28T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet"
+        },
+        {
+          "title": "Arab News | Startup Wrap : Saudi fintech and AI deals headline latest regional startup funding activity",
+          "link": "https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142",
+          "source": "arabnews.com",
+          "pubDate": "2026-11-28T12:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab News | Startup Wrap : Saudi fintech and AI deals headline latest regional startup funding activity"
+        },
+        {
+          "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet - Xinhua",
+          "link": "https://english.news.cn/20261128/5a98a94c91ca44988affcfc4fad08760/c.html",
+          "source": "english.news.cn",
+          "pubDate": "2026-11-28T12:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet - Xinhua"
+        },
+        {
+          "title": "Mahdi Activities From Before Qiyamah Day - OpEd",
+          "link": "https://www.eurasiareview.com/27112026-mahdi-activities-from-before-qiyamah-day-oped/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-11-28T04:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mahdi Activities From Before Qiyamah Day - OpEd"
+        },
+        {
+          "title": "Finery Markets & LINK expand stablecoin pricing access",
+          "link": "https://cfotech.news/story/finery-markets-link-expand-stablecoin-pricing-access",
+          "source": "cfotech.news",
+          "pubDate": "2026-11-27T20:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Finery Markets & LINK expand stablecoin pricing access"
+        },
+        {
+          "title": "Sinking  African megacities will expose seven million people to flooding by 2050",
+          "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+          "source": "carbonbrief.org",
+          "pubDate": "2026-11-27T20:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sinking  African megacities will expose seven million people to flooding by 2050"
+        },
+        {
+          "title": "Barrick Chief Meets Mali Prime Minister",
+          "link": "https://www.riotimesonline.com/barrick-chief-meets-mali-prime-minister-gold-dispute/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Barrick Chief Meets Mali Prime Minister"
+        },
+        {
+          "title": "Cabo Verde Changes Prosecutor Security",
+          "link": "https://www.riotimesonline.com/cabo-verde-prosecutor-security-changed/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Cabo Verde Changes Prosecutor Security"
+        },
+        {
+          "title": "Nigeria Says Fuel Sector Needs US$30 Billion",
+          "link": "https://www.riotimesonline.com/nigeria-nmdpra-30-billion-petroleum-infrastructure-2030/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Nigeria Says Fuel Sector Needs US$30 Billion"
+        },
+        {
+          "title": "Discovery Bank Targets 3 Million Clients",
+          "link": "https://www.riotimesonline.com/discovery-bank-3-million-clients-target/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Discovery Bank Targets 3 Million Clients"
+        },
+        {
+          "title": "Lomé Port Finishes US$22M Quay Upgrade",
+          "link": "https://www.riotimesonline.com/togo-lome-port-quay-upgrade-lct-eiffage/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Lomé Port Finishes US$22M Quay Upgrade"
+        },
+        {
+          "title": "Mozambique Flood Dike Repairs Fall Behind",
+          "link": "https://www.riotimesonline.com/mozambique-flood-dike-repairs-fall-behind/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mozambique Flood Dike Repairs Fall Behind"
+        },
+        {
+          "title": "Rajnath calls for preparedness against emerging security threats",
+          "link": "https://nagalandpost.com/rajnath-calls-for-preparedness-against-emerging-security-threats/",
+          "source": "nagalandpost.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rajnath calls for preparedness against emerging security threats"
+        },
+        {
+          "title": "Foreign Powers and Investors in The Gambia",
+          "link": "https://www.riotimesonline.com/gambia-foreign-players-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Powers and Investors in The Gambia"
+        },
+        {
+          "title": "Cabo Verde PM Pitches US$1 Billion Budget",
+          "link": "https://www.riotimesonline.com/cabo-verde-pm-presents-2027-budget/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-27T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Cabo Verde PM Pitches US$1 Billion Budget"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
