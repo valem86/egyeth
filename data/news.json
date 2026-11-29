@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:35:34.657Z",
+  "generatedAt": "2026-11-29T16:58:34.816Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -29,15 +29,6 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
-        {
-          "title": "Business news: Emirati, accordi con Nigeria e Argentina su turismo e investimenti",
-          "link": "https://www.agenzianova.com/a/0/8071041/2026-11-29/business-news-emirati-accordi-con-nigeria-e-argentina-su-turismo-e-investimenti",
-          "description": "29 nov 05:00 - (Agenzia Nova) - Gli Emirati Arabi Uniti hanno siglato memorandum d'intesa con Nigeria e Argentina per sviluppare nuovi investimenti... (Res)",
-          "pubDate": "2026-11-29T05:00:52+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Emirati, accordi con Nigeria e Argentina su turismo e investimenti"
-        },
         {
           "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
           "link": "https://allafrica.com/stories/202611270343.html",
@@ -89,22 +80,112 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: l'Etiopia rafforza la cooperazione logistica con Gibuti, focus su collegamenti stradali e ferroviari",
-          "link": "https://www.agenzianova.com/a/0/8069979/2026-11-29/business-news-l-etiopia-rafforza-la-cooperazione-logistica-con-gibuti-focus-su-collegamenti-stradali-e-ferroviari",
-          "description": "29 nov 07:00 - (Agenzia Nova) - Etiopia e Gibuti hanno intensificato il dialogo per rafforzare la cooperazione logistica, con l'obiettivo di... (Res)",
-          "pubDate": "2026-11-29T07:00:00+01:00",
+          "title": "Libia: Tripoli difende accordo marittimo con Turchia dopo condanna Europarlamento (2)",
+          "link": "https://www.agenzianova.com/a/0/8075596/2026-11-29/libia-tripoli-difende-accordo-marittimo-con-turchia-dopo-condanna-europarlamento-2",
+          "description": "29 nov 17:34 - (Agenzia Nova) - Come riferito da \"Agenzia Nova\" lo scorso 27 novembre, il Parlamento europeo ha condannato il memorandum turco-libico,... (Lit)",
+          "pubDate": "2026-11-29T17:34:48+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: l'Etiopia rafforza la cooperazione logistica con Gibuti, focus su collegamenti stradali e ferroviari"
+          "titleIt": "Libia: Tripoli difende accordo marittimo con Turchia dopo condanna Europarlamento (2)"
         },
         {
-          "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
-          "link": "https://allafrica.com/stories/202611270344.html",
-          "description": "[WFP] Conflict, extreme weather and economic shocks are driving millions deeper into hunger. A new report examines where the impact will be hardest next year.",
-          "pubDate": "Fri, 27 Nov 2026 12:22:05 GMT",
-          "source": "AllAfrica",
+          "title": "Libia: Tripoli difende accordo marittimo con Turchia dopo condanna Europarlamento",
+          "link": "https://www.agenzianova.com/a/0/8075595/2026-11-29/libia-tripoli-difende-accordo-marittimo-con-turchia-dopo-condanna-europarlamento",
+          "description": "29 nov 17:34 - (Agenzia Nova) - Il ministero degli Esteri del Governo di unita' nazionale (Gun) libico ha espresso \"rammarico\" per la risoluzione... (Lit)",
+          "pubDate": "2026-11-29T17:34:48+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Libia: Tripoli difende accordo marittimo con Turchia dopo condanna Europarlamento"
+        },
+        {
+          "title": "Sifuna Says Kenya Has Enough Development Plans , Blames Corruption for Stalled Projects",
+          "link": "https://www.ghafla.co.ke/sifuna-says-kenya-has-enough-development-plans-blames-corruption-for-stalled-projects/",
+          "source": "ghafla.co.ke",
+          "pubDate": "2026-11-29T07:15:00Z",
           "lang": "en",
-          "titleIt": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027"
+          "description": "",
+          "titleIt": "Sifuna Says Kenya Has Enough Development Plans , Blames Corruption for Stalled Projects"
+        },
+        {
+          "title": "Sudan accuses South Sudan , neighbours of backing RSF",
+          "link": "https://www.radiotamazuj.org/en/news/article/sudan-accuses-south-sudan-neighbours-of-backing-rsf",
+          "source": "radiotamazuj.org",
+          "pubDate": "2026-11-28T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan accuses South Sudan , neighbours of backing RSF"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-11-28T22:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "558 650 TRNs identified : SIU flags foreign national possible abuse of Nsfas and RAF",
+          "link": "https://www.citizen.co.za/news/558-650-trns-identified-siu-flags-foreign-nationals-possible-abuse-of-nsfas-and-raf/",
+          "source": "citizen.co.za",
+          "pubDate": "2026-11-28T15:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "558 650 TRNs identified : SIU flags foreign national possible abuse of Nsfas and RAF"
+        },
+        {
+          "title": "South Sudan should be rich . So , why are millions starving ?",
+          "link": "https://www.independent.co.uk/news/world/africa/south-sudan-oil-wealth-aid-corruption-war-flooding-b3053646.html",
+          "source": "independent.co.uk",
+          "pubDate": "2026-11-28T14:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "South Sudan should be rich . So , why are millions starving ?"
+        },
+        {
+          "title": "Min . Otafiire Water Dream for Drought Is a Masterwork Uganda Media Centre",
+          "link": "https://www.mediacentre.go.ug/press-room/min-otafiires-water-dream-for-drought-is-a-masterwork",
+          "source": "mediacentre.go.ug",
+          "pubDate": "2026-11-28T14:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Min . Otafiire Water Dream for Drought Is a Masterwork Uganda Media Centre"
+        },
+        {
+          "title": "AU , IGAD and UN launch joint task force to support South Sudan peace process",
+          "link": "https://eyeradio.org/au-igad-and-un-launch-joint-task-force-to-support-south-sudan-peace-process/",
+          "source": "eyeradio.org",
+          "pubDate": "2026-11-28T14:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "AU , IGAD and UN launch joint task force to support South Sudan peace process"
+        },
+        {
+          "title": "Ethiopian troops escort 300 Kenyan trucks back across Moyale after weeks of border clashes",
+          "link": "https://kenya-today.com/report-ethiopian-troops-escort-300-kenyan-trucks-back-across-moyale-after-weeks-of-border-clashes-34440/",
+          "source": "kenya-today.com",
+          "pubDate": "2026-11-28T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopian troops escort 300 Kenyan trucks back across Moyale after weeks of border clashes"
+        },
+        {
+          "title": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan",
+          "link": "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+          "source": "garoweonline.com",
+          "pubDate": "2026-11-28T05:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+        },
+        {
+          "title": "Libyan coast guard rescues 240 migrants",
+          "link": "http://www.bignewsnetwork.com/news/279468669/libyan-coast-guard-rescues-240-migrants",
+          "source": "bignewsnetwork.com",
+          "pubDate": "2026-11-27T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Libyan coast guard rescues 240 migrants"
         },
         {
           "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
@@ -125,6 +206,24 @@
           "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
         },
         {
+          "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ]",
+          "link": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/",
+          "source": "burundi-agnews.org",
+          "pubDate": "2026-11-27T00:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ]"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://www.middleeasteye.net/news/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-kushner-uae-book",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-11-27T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
           "title": "Aosta Valley Region Signs Agreement to Participate in Expo 2027 Belgrade",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/27/aosta-valley-region-signs-agreement-to-participate-in-expo-2027-belgrade_d40bf4fb-65b2-483f-890a-ce72c1d4b57c.html",
           "description": "(ANSA) - BELGRADO, 27 NOV - The Commissioner of the Italian Pavilion at Expo 2027 Belgrade, Ambassador to Serbia Luca Gori, and the President of the Autonomous Region of Valle d’Aosta, Aurelio Marguerettaz, signed the agreement outlining the terms of the Region’s participation in the International Specialized Exposition, scheduled to take place in the Serbian capital from May 15 to August 15, 2027. Expo 2027 Belgrade, titled “Playing for Humanity: Sports and Music for All,” will feature the participation of approximately 140 countries. The signed agreement implements the Framework Agreement in",
@@ -143,6 +242,15 @@
           "titleIt": "Italy-Vietnam Agreement on Food Safety and Public Health"
         },
         {
+          "title": "Global Water Monitor and Forecast Watch List",
+          "link": "https://www.circleofblue.org/2026/world/global-water-monitor-and-forecast-watch-list/",
+          "source": "circleofblue.org",
+          "pubDate": "2026-11-26T02:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Global Water Monitor and Forecast Watch List"
+        },
+        {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
           "link": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss",
           "description": "Somalia relies heavily on foreign funding and military support for its very survival.",
@@ -150,21 +258,111 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
-        },
-        {
-          "title": "Containing the New War in Northern Ethiopia",
-          "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
-          "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
-          "pubDate": "Thursday, October 15, 2026 - 11:12",
-          "source": "Crisis Group",
-          "lang": "en",
-          "titleIt": "Containing the New War in Northern Ethiopia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
       "items": [
+        {
+          "title": "AP News in Brief at 6 : 04 a . m . EST",
+          "link": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-6-04-a-m-est/article_6a8c89dd-c6af-5fdb-9256-3b352ec8ded0.html",
+          "source": "hngnews.com",
+          "pubDate": "2026-11-29T14:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "AP News in Brief at 6 : 04 a . m . EST"
+        },
+        {
+          "title": "Egypt Entrepreneur Awards marks six editions of impact and celebrates winners across nine categories",
+          "link": "https://www.zawya.com/en/press-release/companies-news/egypts-entrepreneur-awards-marks-six-editions-of-impact-and-celebrates-winners-across-nine-categories-2620965",
+          "source": "zawya.com",
+          "pubDate": "2026-11-29T14:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Entrepreneur Awards marks six editions of impact and celebrates winners across nine categories"
+        },
+        {
+          "title": "APO Group - Africa Newsroom / Press release | Islamic Corporation for the Insurance of Investment and Export Credit ( ICIEC ) to Organise the 5th OIC Business Intelligence Centre ( OBIC ) Capacity - Building Programme in Cairo",
+          "link": "https://www.africa-newsroom.com/press/islamic-corporation-for-the-insurance-of-investment-and-export-credit-iciec-to-organise-the-5th-organization-of-islamic-cooperation-oic-business-intelligence-centre-obic-capacitybuilding-programme-in-cairo",
+          "source": "africa-newsroom.com",
+          "pubDate": "2026-11-29T14:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "APO Group - Africa Newsroom / Press release | Islamic Corporation for the Insurance of Investment and Export Credit ( ICIEC ) to Organise the 5th OIC Business Intelligence Centre ( OBIC ) Capacity - Building Programme in Cairo"
+        },
+        {
+          "title": "AP News in Brief at 6 : 04 a . m . EST",
+          "link": "http://www.thegazette.com/news/national/ap-news-in-brief-at-6-04-a-m-est/article_4dbefd65-5438-5de2-8bc3-0a8983b82bbf.html",
+          "source": "thegazette.com",
+          "pubDate": "2026-11-29T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "AP News in Brief at 6 : 04 a . m . EST"
+        },
+        {
+          "title": "GNR Sunday 11 / 29 ☀️ Good News Roundup ☀️ 77 Uplifting Pips !",
+          "link": "https://www.dailykos.com/stories/2026/11/29/800135224/community/gnr-sunday-11-29-%E2%98%80%EF%B8%8F-good-news-roundup-%E2%98%80%EF%B8%8F-77-uplifting-pips-%E2%98%80%EF%B8%8F-poll/",
+          "source": "dailykos.com",
+          "pubDate": "2026-11-29T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "GNR Sunday 11 / 29 ☀️ Good News Roundup ☀️ 77 Uplifting Pips !"
+        },
+        {
+          "title": "Federal lawmakers who died in 2026 : Adebule , Mpigi , others",
+          "link": "https://punchng.com/seven-serving-former-federal-lawmakers-who-died-in-2026/",
+          "source": "punchng.com",
+          "pubDate": "2026-11-29T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Federal lawmakers who died in 2026 : Adebule , Mpigi , others"
+        },
+        {
+          "title": "Turkish top diplomat urges Muslim unity in intl order",
+          "link": "https://www.hurriyetdailynews.com/turkish-top-diplomat-urges-muslim-unity-in-intl-order-229959",
+          "source": "hurriyetdailynews.com",
+          "pubDate": "2026-11-29T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Turkish top diplomat urges Muslim unity in intl order"
+        },
+        {
+          "title": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
+          "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
+          "source": "economictimes.indiatimes.com",
+          "pubDate": "2026-11-29T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+        },
+        {
+          "title": "Fog to Persist Across Cairo Until December 2nd",
+          "link": "https://cairoscene.com/News/Fog-to-Persist-Across-Cairo-Until-December-2nd",
+          "source": "cairoscene.com",
+          "pubDate": "2026-11-29T12:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Fog to Persist Across Cairo Until December 2nd"
+        },
+        {
+          "title": "Pakistan struggles to meet growing demand for digital skills , World Bank warns",
+          "link": "https://dunyanews.tv/en/Technology/985490-pakistan-struggles-to-meet-growing-demand-for-digital-skills-world-ba",
+          "source": "dunyanews.tv",
+          "pubDate": "2026-11-29T10:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Pakistan struggles to meet growing demand for digital skills , World Bank warns"
+        },
+        {
+          "title": "Tinubu remains the political triton among minnows in this election - Patrick Obahiagbon",
+          "link": "https://www.vanguardngr.com/2026/11/tinubu-remains-the-political-triton-among-minnows-in-this-election-patrick-obahiagbon/",
+          "source": "vanguardngr.com",
+          "pubDate": "2026-11-29T07:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Tinubu remains the political triton among minnows in this election - Patrick Obahiagbon"
+        },
         {
           "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
           "link": "http://www.centralasiatimes.com/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
@@ -245,105 +443,6 @@
           "lang": "en",
           "description": "",
           "titleIt": "Mahdi Activities From Before Qiyamah Day - OpEd"
-        },
-        {
-          "title": "Finery Markets & LINK expand stablecoin pricing access",
-          "link": "https://cfotech.news/story/finery-markets-link-expand-stablecoin-pricing-access",
-          "source": "cfotech.news",
-          "pubDate": "2026-11-27T20:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Finery Markets & LINK expand stablecoin pricing access"
-        },
-        {
-          "title": "Sinking  African megacities will expose seven million people to flooding by 2050",
-          "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-          "source": "carbonbrief.org",
-          "pubDate": "2026-11-27T20:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sinking  African megacities will expose seven million people to flooding by 2050"
-        },
-        {
-          "title": "Barrick Chief Meets Mali Prime Minister",
-          "link": "https://www.riotimesonline.com/barrick-chief-meets-mali-prime-minister-gold-dispute/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Barrick Chief Meets Mali Prime Minister"
-        },
-        {
-          "title": "Cabo Verde Changes Prosecutor Security",
-          "link": "https://www.riotimesonline.com/cabo-verde-prosecutor-security-changed/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Cabo Verde Changes Prosecutor Security"
-        },
-        {
-          "title": "Nigeria Says Fuel Sector Needs US$30 Billion",
-          "link": "https://www.riotimesonline.com/nigeria-nmdpra-30-billion-petroleum-infrastructure-2030/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Nigeria Says Fuel Sector Needs US$30 Billion"
-        },
-        {
-          "title": "Discovery Bank Targets 3 Million Clients",
-          "link": "https://www.riotimesonline.com/discovery-bank-3-million-clients-target/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Discovery Bank Targets 3 Million Clients"
-        },
-        {
-          "title": "Lomé Port Finishes US$22M Quay Upgrade",
-          "link": "https://www.riotimesonline.com/togo-lome-port-quay-upgrade-lct-eiffage/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Lomé Port Finishes US$22M Quay Upgrade"
-        },
-        {
-          "title": "Mozambique Flood Dike Repairs Fall Behind",
-          "link": "https://www.riotimesonline.com/mozambique-flood-dike-repairs-fall-behind/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Mozambique Flood Dike Repairs Fall Behind"
-        },
-        {
-          "title": "Rajnath calls for preparedness against emerging security threats",
-          "link": "https://nagalandpost.com/rajnath-calls-for-preparedness-against-emerging-security-threats/",
-          "source": "nagalandpost.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rajnath calls for preparedness against emerging security threats"
-        },
-        {
-          "title": "Foreign Powers and Investors in The Gambia",
-          "link": "https://www.riotimesonline.com/gambia-foreign-players-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Powers and Investors in The Gambia"
-        },
-        {
-          "title": "Cabo Verde PM Pitches US$1 Billion Budget",
-          "link": "https://www.riotimesonline.com/cabo-verde-pm-presents-2027-budget/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-27T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Cabo Verde PM Pitches US$1 Billion Budget"
         }
       ]
     },
