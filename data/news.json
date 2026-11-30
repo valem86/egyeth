@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-11-30T00:22:50.353Z",
+  "generatedAt": "2026-11-30T11:44:09.643Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
+          "link": "https://allafrica.com/stories/202611300197.html",
+          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
+          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
+        },
         {
           "title": "Cairo mourns 31 victims of deadly fuel tanker inferno as families bid farewell",
           "link": "http://www.africanews.com/2026/11/27/cairo-mourns-31-victims-of-deadly-fuel-tanker-inferno-as-families-bid-farewell/",
@@ -30,31 +39,40 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
-          "link": "https://allafrica.com/stories/202611270343.html",
-          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
-          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
-        },
-        {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
-        },
-        {
-          "title": "Kenya: Ambassador Del Monaco Unveils Work of Art at the Residence in Nairobi",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/26/kenya-ambassador-del-monaco-unveils-work-of-art-at-the-residence-in-nairobi_0d18af06-173d-4a7d-9335-bd69f947bc88.html",
-          "description": "(ANSA) - NAIROBI, 26 NOV - The Italian Ambassador to Kenya, Vincenzo Del Monaco, unveiled a figurative and conceptual artwork at his residence in Nairobi, transforming the residence’s swimming pool into a permanent art installation. The artist behind the work—which reimagines the topographic map of Mount Kenya, a symbol of the country, in color—is Michela Picchi, an Italian multidisciplinary artist known for her works that blend pop art, surrealism, and vibrant colors. “In a place where the earth is as red as a beating heart, framed and enveloped by the lush greenery of the tropical forest, th",
-          "pubDate": "Thu, 26 Nov 2026 08:02:04 +0100",
+          "title": "Italy Makes Its Debut at the Lamu Cultural Festival in Kenya",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/30/italy-makes-its-debut-at-the-lamu-cultural-festival-in-kenya_7d3ae686-61d5-444d-befb-f65c6f2fbf9a.html",
+          "description": "(ANSA) - NAIROBI, 30 NOV - Italy participated for the first time in the Lamu Cultural Festival, the most important cultural, traditional, and historical event on Kenya’s coast. Now in its twenty-fourth edition, the Festival offers a three-day program each year featuring art, music, dance, poetry, film, and traditional and popular sports competitions from the archipelago, such as the traditional boat race and the donkey race. Italy, through an initiative of the Embassy and the Italian Cultural Institute in Nairobi, presented a video-mapping show by artist Daniele Spanò titled “The Singing Sails",
+          "pubDate": "Mon, 30 Nov 2026 10:56:37 +0100",
           "source": "ANSA English",
           "lang": "en",
-          "titleIt": "Kenya: Ambassador Del Monaco Unveils Work of Art at the Residence in Nairobi"
+          "titleIt": "Italy Makes Its Debut at the Lamu Cultural Festival in Kenya"
+        },
+        {
+          "title": "Kenya: Mumias Sugar Farmers to Receive Sh484mn Bonuses, Nearly Triple Last Year's Payout",
+          "link": "https://allafrica.com/stories/202611300180.html",
+          "description": "[Capital FM] Kakamega -- Nearly 21,000 sugarcane farmers supplying Mumias Sugar Company are set to receive Sh484 million in bonus payments, almost three times the amount paid out last year.",
+          "pubDate": "Mon, 30 Nov 2026 09:21:31 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Mumias Sugar Farmers to Receive Sh484mn Bonuses, Nearly Triple Last Year's Payout"
+        },
+        {
+          "title": "Kenya: BAT Kenya Warns Proposed Tobacco Laws Could Force Factory Closure",
+          "link": "https://allafrica.com/stories/202611300174.html",
+          "description": "[Capital FM] Nairobi -- British American Tobacco (BAT) Kenya has warned that two proposed laws could force it to close its manufacturing operations in the country, putting thousands of jobs and billions of shillings in exports and tax revenue at risk.",
+          "pubDate": "Mon, 30 Nov 2026 09:19:40 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: BAT Kenya Warns Proposed Tobacco Laws Could Force Factory Closure"
+        },
+        {
+          "title": "Africa: The Failure of COP31 - Implications for Nigeria, Africa, and COP32 in Ethiopia",
+          "link": "https://allafrica.com/stories/202611300154.html",
+          "description": "[Premium Times] Europe can point to the missing fossil fuel language in Antalya. Africa must insist that the failure to mobilise finance as climate impacts worsen is at least as consequential.",
+          "pubDate": "Mon, 30 Nov 2026 08:20:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: The Failure of COP31 - Implications for Nigeria, Africa, and COP32 in Ethiopia"
         },
         {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
@@ -71,40 +89,31 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: Peru', firmato accordo da 550 milioni di dollari per portare il gas in sette regioni",
-          "link": "https://www.agenzianova.com/a/0/8075865/2026-11-29/business-news-peru-firmato-accordo-da-550-milioni-di-dollari-per-portare-il-gas-in-sette-regioni",
-          "description": "29 nov 23:00 - (Agenzia Nova) - Il governo del Peru' ha firmato con la societa' Calidda un addendum al contratto di concessione che portera'... (Brs)",
-          "pubDate": "2026-11-29T23:00:00+01:00",
+          "title": "Spagna: Lupi, vittoria popolari rafforza rapporto con Italia e rende Ue piu' coesa",
+          "link": "https://www.agenzianova.com/a/0/8077829/2026-11-30/spagna-lupi-vittoria-popolari-rafforza-rapporto-con-italia-e-rende-ue-piu-coesa",
+          "description": "30 nov 12:31 - (Agenzia Nova) - La vittoria del Partito popolare in Spagna \"conferma il ruolo strategico del Ppe, forza centrale della politica... (Rin)",
+          "pubDate": "2026-11-30T12:31:10+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: Peru', firmato accordo da 550 milioni di dollari per portare il gas in sette regioni"
+          "titleIt": "Spagna: Lupi, vittoria popolari rafforza rapporto con Italia e rende Ue piu' coesa"
         },
         {
-          "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
-          "link": "https://allafrica.com/stories/202611270344.html",
-          "description": "[WFP] Conflict, extreme weather and economic shocks are driving millions deeper into hunger. A new report examines where the impact will be hardest next year.",
-          "pubDate": "Fri, 27 Nov 2026 12:22:05 GMT",
+          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
+          "link": "https://allafrica.com/stories/202611300197.html",
+          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
+          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027"
+          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
         },
         {
-          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
-          "link": "https://allafrica.com/stories/202611270343.html",
-          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
-          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
-          "source": "AllAfrica",
+          "title": "Ambassador Smimmo Presents His Credentials to the President of Djibouti",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/30/ambassador-smimmo-presents-his-credentials-to-the-president-of-djibouti_78fa0869-7876-42d3-bc7d-497849d45409.html",
+          "description": "(ANSA) - ROMA, 30 NOV - Riccardo Smimmo, Italy’s Ambassador to Ethiopia—accredited to Djibouti, South Sudan, and the Intergovernmental Authority on Development—presented his credentials to Djibouti’s President, Ismaïl Omar Guelleh. His mission was thus officially launched with the aim of helping to strengthen ties of friendship and cooperation and promoting a structured partnership between Italy and Djibouti. Read article...",
+          "pubDate": "Mon, 30 Nov 2026 10:12:44 +0100",
+          "source": "ANSA English",
           "lang": "en",
-          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
-        },
-        {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
+          "titleIt": "Ambassador Smimmo Presents His Credentials to the President of Djibouti"
         },
         {
           "title": "Aosta Valley Region Signs Agreement to Participate in Expo 2027 Belgrade",
@@ -152,13 +161,22 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
+          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
+          "link": "https://allafrica.com/stories/202611300197.html",
+          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
+          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
+          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
+        },
+        {
+          "title": "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes",
+          "link": "https://allafrica.com/stories/202611300090.html",
+          "description": "[Dabanga] Amsterdam / West Kordofan / Kampala -- Fourteen civilians were killed and others injured in two drone strikes in West Kordofan state on Sunday, according to the Kordofan Observatory, which accused the Susanese Armed Forces (SAF) of carrying out the attacks.",
+          "pubDate": "Mon, 30 Nov 2026 03:00:38 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes"
         }
       ]
     }
