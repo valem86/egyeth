@@ -1,11 +1,47 @@
 {
-  "generatedAt": "2026-12-02T16:13:18.387Z",
+  "generatedAt": "2026-12-03T18:16:16.016Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia",
+          "link": "https://allafrica.com/stories/202612030532.html",
+          "description": "[Horn Diplomat] The United States warned on Monday that easing the arms embargo on Al-Shabaab would make Somalia less secure, after the United Nations Security Council adopted a resolution renewing sanctions against the group.",
+          "pubDate": "Thu, 03 Dec 2026 17:43:00 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia"
+        },
+        {
+          "title": "AI helps African exporters navigate trade rules [Business Africa]",
+          "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+          "description": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
+          "pubDate": "Thu, 03 Dec 2026 15:36:56 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
+        },
+        {
+          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
+          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
+          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
+          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
+        },
+        {
+          "title": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia",
+          "link": "https://allafrica.com/stories/202612030174.html",
+          "description": "[Shabelle] Beledweyne, Somalia -- An African Union delegation reached an agreement Wednesday with traditional elders and federal lawmakers to resume United Nations and military supply flights to Beledweyne, following a deadly confrontation between Djiboutian peacekeepers and local fighters at the city's Ugaas Khalif Airport.",
+          "pubDate": "Thu, 03 Dec 2026 10:27:43 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia"
+        },
         {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
           "link": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss",
@@ -21,13 +57,103 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Ethiopia: Moody's Places Ethiopia's Credit Ratings Under Review for Possible Upgrade Following Eurobond Debt Deal",
-          "link": "https://allafrica.com/stories/202612020182.html",
-          "description": "[Addis Standard] Addis Abeba -- Moody's Ratings has placed Ethiopia's credit ratings under review for a possible upgrade following the government's launch of an offer to restructure its $1 billion international bond, Reuters reported on December 1.",
-          "pubDate": "Wed, 02 Dec 2026 10:38:55 GMT",
+          "title": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within",
+          "link": "https://allafrica.com/stories/202612030524.html",
+          "description": "[Addis Standard] Addis Abeba -- A convergence of domestic insurgencies, border disputes, and Red Sea rivalries is pushing Ethiopia, Eritrea, and Sudan to the brink of direct interstate warfare. Following formal diplomatic ruptures in October, reciprocal consular expulsions between Addis Abeba and Port Sudan in early November, heavy artillery and drone clashes near Badme, and forward mechanized deployments toward Assab, conventional diplomatic guardrails have nearly vanished.",
+          "pubDate": "Thu, 03 Dec 2026 17:40:56 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Moody's Places Ethiopia's Credit Ratings Under Review for Possible Upgrade Following Eurobond Debt Deal"
+          "titleIt": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within"
+        },
+        {
+          "title": "AI helps African exporters navigate trade rules [Business Africa]",
+          "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+          "description": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
+          "pubDate": "Thu, 03 Dec 2026 15:36:56 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
+        },
+        {
+          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
+          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
+          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
+          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
+        },
+        {
+          "title": "Made in Italy in Uganda con l'Italian Smart Living Week",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/made-in-italy-in-uganda-con-litalian-smart-living-week_76277de0-90d7-4a3a-ba05-3c67034cdd42.html",
+          "description": "(ANSA) - NAIROBI, 03 DIC - The Italian Ambassador to Uganda, Mauro Massoni, and the director of the ICE (Italian Trade Agency) office in Addis Ababa, Claudio Pasqualucci, inaugurated Italian Smart Living Week in Kampala, an initiative dedicated to “Made in Italy” promoted by ICE in collaboration with CNA and with the support of the Ministry of Foreign Affairs and International Cooperation, focusing in particular on the excellence of Italian design, creativity, craftsmanship, and innovation. Under the theme “Re-Design: Regenerating Spaces, Objects, Ideas, and Relationships,” the initiative brin",
+          "pubDate": "Thu, 3 Dec 2026 13:34:28 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Made in Italy in Uganda con l'Italian Smart Living Week"
+        },
+        {
+          "title": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/mattei-plan-15-million-euro-agreement-for-lake-boye-in-ethiopia_4159331b-2de5-456c-b741-7d5ef432df44.html",
+          "description": "(ANSA) - ADDIS ABEBA, 03 DIC - Italy and Ethiopia have signed a 15 million euro financing agreement for the second phase of the environmental program dedicated to the redevelopment of Lake Boye in Jimma, a pilot project of the Mattei Plan. The announcement was made by the Italian Embassy in Addis Ababa and the Ethiopian Ministry of Finance. The agreement was signed in Jimma by Ambassador Riccardo Smimmo and Tiguist Fisseha, Minister of State for Economic Cooperation at the Ethiopian Ministry of Finance. The funding will be provided on highly favorable terms through sectoral budget support, as ",
+          "pubDate": "Thu, 3 Dec 2026 12:54:35 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia"
+        },
+        {
+          "title": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia",
+          "link": "https://allafrica.com/stories/202612030174.html",
+          "description": "[Shabelle] Beledweyne, Somalia -- An African Union delegation reached an agreement Wednesday with traditional elders and federal lawmakers to resume United Nations and military supply flights to Beledweyne, following a deadly confrontation between Djiboutian peacekeepers and local fighters at the city's Ugaas Khalif Airport.",
+          "pubDate": "Thu, 03 Dec 2026 10:27:43 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia"
+        },
+        {
+          "title": "Kenya marks start of commercial oil production in bid to diversify exports",
+          "link": "http://www.africanews.com/2026/12/02/kenya-marks-start-of-commercial-oil-production-in-bid-to-diversify-exports/",
+          "description": "Kenya joined the ranks of commercial oil producing nations on Wednesday as trucks carrying crude oil set out from Turkana County to the port of Mombasa for export.",
+          "pubDate": "Thu, 03 Dec 2026 09:35:20 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Kenya marks start of commercial oil production in bid to diversify exports"
+        },
+        {
+          "title": "Ethiopia lifts month-long suspension of independent newspaper The Reporter",
+          "link": "http://www.africanews.com/2026/12/02/ethiopia-lifts-month-long-suspension-of-independent-newspaper-the-reporter/",
+          "description": "Ethiopian authorities have lifted a month-long suspension of independent print and online newspaper The Reporter, after accusations it published content that \"contradicts national interests\".",
+          "pubDate": "Thu, 03 Dec 2026 09:02:25 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia lifts month-long suspension of independent newspaper The Reporter"
+        },
+        {
+          "title": "Kenya: Kenya - the 2027 Elections and the 'Ethnic Capture'",
+          "link": "https://allafrica.com/stories/202612030028.html",
+          "description": "[African Arguments] How will over 700,000 university students in Kenya vote in next year's general election on August 10? Will they vote with their conscience, or will they go to the polls and cast their ballots based on ethnicity?",
+          "pubDate": "Thu, 03 Dec 2026 06:55:48 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Kenya - the 2027 Elections and the 'Ethnic Capture'"
+        },
+        {
+          "title": "Kenya: Transport Authority Barred From Suspending Driving Licences Over Unpaid Instant Fines",
+          "link": "https://allafrica.com/stories/202612030021.html",
+          "description": "[Capital FM] Nairobi -- The Transport Licensing Appeals Board Tribunal has temporarily barred the National Transport and Safety Authority (NTSA) from suspending or revoking driving licences over unpaid instant fines pending a hearing on December 9, 2026.",
+          "pubDate": "Thu, 03 Dec 2026 06:51:39 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Transport Authority Barred From Suspending Driving Licences Over Unpaid Instant Fines"
+        },
+        {
+          "title": "On its way to Naples 2027, the America’s Cup makes a stop at the Italian Embassy in Paris",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/02/on-its-way-to-naples-2027-the-americas-cup-makes-a-stop-at-the_8c471d08-66a8-4ef9-9023-0cebffdc3ccf.html",
+          "description": "(ANSA) - PARIGI, 02 DIC - A trophy drawing ever closer to Italy: six months before the 38th edition of the Louis Vuitton America’s Cup, which will be held for the first time in Italy, in the Gulf of Naples, with the silhouette of Mount Vesuvius and the island of Capri in the background, the oldest trophy in international sports was welcomed—in the presence of Marzio Perrelli, CEO of America’s Cup Partnership—in the halls of the Italian Embassy in Paris. First awarded in 1851 and currently held by the Royal New Zealand Yacht Squadron, the cup is currently in France for the celebrations marking ",
+          "pubDate": "Wed, 2 Dec 2026 18:16:53 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "On its way to Naples 2027, the America’s Cup makes a stop at the Italian Embassy in Paris"
         },
         {
           "title": "'Argentina LNG' Gets Underway: Final Investment Decision Signed",
@@ -37,42 +163,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "'Argentina LNG' Gets Underway: Final Investment Decision Signed"
-        },
-        {
-          "title": "UAE is principal destination for conflict gold, report says",
-          "link": "http://www.africanews.com/2026/12/01/uae-is-principal-destination-for-conflict-gold-report-says/",
-          "description": "The United Arab Emirates remains a key destination for gold smuggled from war zones despite new regulations on the trade imposed by the government after facing international pressure, a new report says.",
-          "pubDate": "Tue, 01 Dec 2026 13:49:09 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UAE is principal destination for conflict gold, report says"
-        },
-        {
-          "title": "Eni signs final investment decision for major Argentina LNG project",
-          "link": "https://www.ansa.it/english/news/2026/11/30/eni-signs-final-investment-decision-for-major-argentina-lng-project_5a2a1d2b-05e7-4662-b797-c0430c68b606.html",
-          "description": "(ANSA) - ROME, 30 NOV - Eni CEO Claudio Descalzi has signed the Final Investment Decision (FID) in Buenos Aires for the $50 billion 'Argentina LNG' mega-project, alongside Argentine partner YPF and the Emirati firm XRG. The project aims to export liquefied natural gas (LNG) from the Vaca Muerta field in Patagonia. The signing was announced at the Palacio Libertad in the Argentine capital, with President Javier Milei and senior members of his government in attendance. President Milei himself took part in the signing and delivered a speech, describing it as \"a historic day for Argentina. \"This i",
-          "pubDate": "Mon, 30 Nov 2026 16:14:03 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Eni signs final investment decision for major Argentina LNG project"
-        },
-        {
-          "title": "Eni signs final investment decision for major Argentina LNG project",
-          "link": "https://www.ansa.it/english/news/business/2026/11/30/eni-signs-final-investment-decision-for-major-argentina-lng-project_eeeb3324-8150-4cd9-a2cf-176bd25f9f3d.html",
-          "description": "(ANSA) - ROME, 30 NOV - Eni CEO Claudio Descalzi has signed the Final Investment Decision (FID) in Buenos Aires for the $50 billion 'Argentina LNG' mega-project, alongside Argentine partner YPF and the Emirati firm XRG. The project aims to export liquefied natural gas (LNG) from the Vaca Muerta field in Patagonia. The signing was announced at the Palacio Libertad in the Argentine capital, with President Javier Milei and senior members of his government in attendance. President Milei himself took part in the signing and delivered a speech, describing it as \"a historic day for Argentina. \"This i",
-          "pubDate": "Mon, 30 Nov 2026 15:16:22 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Eni signs final investment decision for major Argentina LNG project"
-        },
-        {
-          "title": "Italian Campaign Against Gender-Based Violence Kicks Off in Kenya",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/30/italian-campaign-against-gender-based-violence-kicks-off-in-kenya_c9f0e1a3-7dd5-4506-977c-2627cccc310e.html",
-          "description": "(ANSA) - NAIROBI, 30 NOV - Fashion, creativity, and stories of empowerment took center stage at “Made to Rise: Beyond the Runway,” the event that launched the Activate campaign in Nairobi. Now in its third edition, the initiative is organized annually by the Nairobi office of the Italian Agency for Development Cooperation (AICS), the Italian Embassy, and the Italian Cultural Institute in Nairobi, in collaboration with civil society organizations, development partners, and Kenyan counterparts, as part of the 16 Days of Activism Against Gender-Based Violence, promoted by the UN within the framew",
-          "pubDate": "Mon, 30 Nov 2026 14:38:24 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Italian Campaign Against Gender-Based Violence Kicks Off in Kenya"
         },
         {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
@@ -89,22 +179,85 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Ethiopia: Moody's Places Ethiopia's Credit Ratings Under Review for Possible Upgrade Following Eurobond Debt Deal",
-          "link": "https://allafrica.com/stories/202612020182.html",
-          "description": "[Addis Standard] Addis Abeba -- Moody's Ratings has placed Ethiopia's credit ratings under review for a possible upgrade following the government's launch of an offer to restructure its $1 billion international bond, Reuters reported on December 1.",
-          "pubDate": "Wed, 02 Dec 2026 10:38:55 GMT",
+          "title": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within",
+          "link": "https://allafrica.com/stories/202612030524.html",
+          "description": "[Addis Standard] Addis Abeba -- A convergence of domestic insurgencies, border disputes, and Red Sea rivalries is pushing Ethiopia, Eritrea, and Sudan to the brink of direct interstate warfare. Following formal diplomatic ruptures in October, reciprocal consular expulsions between Addis Abeba and Port Sudan in early November, heavy artillery and drone clashes near Badme, and forward mechanized deployments toward Assab, conventional diplomatic guardrails have nearly vanished.",
+          "pubDate": "Thu, 03 Dec 2026 17:40:56 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Moody's Places Ethiopia's Credit Ratings Under Review for Possible Upgrade Following Eurobond Debt Deal"
+          "titleIt": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within"
         },
         {
-          "title": "Sudan: Breaking - UAE Withdraws From Sudan Quad Initiative",
-          "link": "https://allafrica.com/stories/202612020181.html",
-          "description": "[Addis Standard] Addis Abeba -- The United Arab Emirates (UAE) has announced its immediate withdrawal from the Quad, a four-nation diplomatic initiative seeking to end Sudan's civil war, citing differences with its partners over the priorities for resolving the conflict.",
-          "pubDate": "Wed, 02 Dec 2026 10:38:33 GMT",
+          "title": "AI helps African exporters navigate trade rules [Business Africa]",
+          "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+          "description": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
+          "pubDate": "Thu, 03 Dec 2026 15:36:56 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
+        },
+        {
+          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
+          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
+          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
+          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
+        },
+        {
+          "title": "Made in Italy in Uganda con l'Italian Smart Living Week",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/made-in-italy-in-uganda-con-litalian-smart-living-week_76277de0-90d7-4a3a-ba05-3c67034cdd42.html",
+          "description": "(ANSA) - NAIROBI, 03 DIC - The Italian Ambassador to Uganda, Mauro Massoni, and the director of the ICE (Italian Trade Agency) office in Addis Ababa, Claudio Pasqualucci, inaugurated Italian Smart Living Week in Kampala, an initiative dedicated to “Made in Italy” promoted by ICE in collaboration with CNA and with the support of the Ministry of Foreign Affairs and International Cooperation, focusing in particular on the excellence of Italian design, creativity, craftsmanship, and innovation. Under the theme “Re-Design: Regenerating Spaces, Objects, Ideas, and Relationships,” the initiative brin",
+          "pubDate": "Thu, 3 Dec 2026 13:34:28 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Made in Italy in Uganda con l'Italian Smart Living Week"
+        },
+        {
+          "title": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/mattei-plan-15-million-euro-agreement-for-lake-boye-in-ethiopia_4159331b-2de5-456c-b741-7d5ef432df44.html",
+          "description": "(ANSA) - ADDIS ABEBA, 03 DIC - Italy and Ethiopia have signed a 15 million euro financing agreement for the second phase of the environmental program dedicated to the redevelopment of Lake Boye in Jimma, a pilot project of the Mattei Plan. The announcement was made by the Italian Embassy in Addis Ababa and the Ethiopian Ministry of Finance. The agreement was signed in Jimma by Ambassador Riccardo Smimmo and Tiguist Fisseha, Minister of State for Economic Cooperation at the Ethiopian Ministry of Finance. The funding will be provided on highly favorable terms through sectoral budget support, as ",
+          "pubDate": "Thu, 3 Dec 2026 12:54:35 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia"
+        },
+        {
+          "title": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia",
+          "link": "https://allafrica.com/stories/202612030174.html",
+          "description": "[Shabelle] Beledweyne, Somalia -- An African Union delegation reached an agreement Wednesday with traditional elders and federal lawmakers to resume United Nations and military supply flights to Beledweyne, following a deadly confrontation between Djiboutian peacekeepers and local fighters at the city's Ugaas Khalif Airport.",
+          "pubDate": "Thu, 03 Dec 2026 10:27:43 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Sudan: Breaking - UAE Withdraws From Sudan Quad Initiative"
+          "titleIt": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia"
+        },
+        {
+          "title": "New extension of Haiti's main hospital opens in triumph against gangs",
+          "link": "http://www.africanews.com/2026/12/03/new-extension-of-haitis-main-hospital-opens-in-triumph-against-gangs/",
+          "description": "Haiti's biggest public hopital closed two years ago. Previous attempts to re-open the facility collapsed when armed groups opened fire and reasserted control of the site in Port-au-Prince.",
+          "pubDate": "Thu, 03 Dec 2026 10:20:21 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "New extension of Haiti's main hospital opens in triumph against gangs"
+        },
+        {
+          "title": "Ethiopia lifts month-long suspension of independent newspaper The Reporter",
+          "link": "http://www.africanews.com/2026/12/02/ethiopia-lifts-month-long-suspension-of-independent-newspaper-the-reporter/",
+          "description": "Ethiopian authorities have lifted a month-long suspension of independent print and online newspaper The Reporter, after accusations it published content that \"contradicts national interests\".",
+          "pubDate": "Thu, 03 Dec 2026 09:02:25 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia lifts month-long suspension of independent newspaper The Reporter"
+        },
+        {
+          "title": "Ambassador Gori to Serbian Parliament Speaker Cupic: ‘Full Support for EU Integration’",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/02/ambassador-gori-to-serbian-parliament-speaker-cupic-full-support-for-eu-integration_1fac60ff-65ca-47a7-928f-040ba1aa3810.html",
+          "description": "(ANSA) - BELGRADO, 02 DIC - The Italian Ambassador to Serbia, Luca Gori, met today with the Speaker of the Serbian National Assembly and Acting President of the Republic, Aleksandar Čupić. The meeting is part of a series of meetings that Ambassador Gori is holding to reaffirm Italy’s full willingness to work with the new Serbian authorities, further strengthening the strategic partnership between the two countries, including through parliamentary diplomacy. The focus of the meeting was Italy’s support for Serbia’s path toward European integration, with specific reference to reforms related to ",
+          "pubDate": "Wed, 2 Dec 2026 17:21:43 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Gori to Serbian Parliament Speaker Cupic: ‘Full Support for EU Integration’"
         },
         {
           "title": "Ex-IOC chief launches Athletes for Peace foundation in South Africa",
@@ -123,15 +276,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "'Argentina LNG' Gets Underway: Final Investment Decision Signed"
-        },
-        {
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "description": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-          "pubDate": "Tue, 01 Dec 2026 17:47:29 GMT",
-          "source": "BBC World",
-          "lang": "en",
-          "titleIt": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
         },
         {
           "title": "From Goma, Joseph Kabila expresses ambitions for peace, but with a warning",
@@ -170,15 +314,6 @@
           "titleIt": "The Region of Tuscany Signs an Agreement to Participate in Expo 2027 in Belgrade"
         },
         {
-          "title": "UAE is principal destination for conflict gold, report says",
-          "link": "http://www.africanews.com/2026/12/01/uae-is-principal-destination-for-conflict-gold-report-says/",
-          "description": "The United Arab Emirates remains a key destination for gold smuggled from war zones despite new regulations on the trade imposed by the government after facing international pressure, a new report says.",
-          "pubDate": "Tue, 01 Dec 2026 13:49:09 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UAE is principal destination for conflict gold, report says"
-        },
-        {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
           "link": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss",
           "description": "Somalia relies heavily on foreign funding and military support for its very survival.",
@@ -200,163 +335,38 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "A concert in Vietnam marking the 800th anniversary of the death of St. Francis",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/a-concert-in-vietnam-marking-the-800th-anniversary-of-the-death-of-st.-francis_5de9c123-d56e-41f4-ad49-09657691fe0e.html",
+          "description": "(ANSA) - ROMA, 03 DIC - The concert “Routes to the East – From Saint Francis to Marco Polo’ concert, organized by the Consulate General of Italy in Ho Chi Minh City in collaboration with the Italian Chamber of Commerce in Vietnam, as part of the initiatives marking the eighth centenary of the death of Saint Francis of Assisi. The concert offered a musical journey from Italy to the East, blending the tradition of Franciscan lauds with the evocative spirit of Marco Polo’s travels; in the 13th century, he also described the lands of the Kingdom of Champa, in what is now central Vietnam. “A journe",
+          "pubDate": "Thu, 3 Dec 2026 14:08:38 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "A concert in Vietnam marking the 800th anniversary of the death of St. Francis"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
+          "title": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within",
+          "link": "https://allafrica.com/stories/202612030524.html",
+          "description": "[Addis Standard] Addis Abeba -- A convergence of domestic insurgencies, border disputes, and Red Sea rivalries is pushing Ethiopia, Eritrea, and Sudan to the brink of direct interstate warfare. Following formal diplomatic ruptures in October, reciprocal consular expulsions between Addis Abeba and Port Sudan in early November, heavy artillery and drone clashes near Badme, and forward mechanized deployments toward Assab, conventional diplomatic guardrails have nearly vanished.",
+          "pubDate": "Thu, 03 Dec 2026 17:40:56 GMT",
+          "source": "AllAfrica",
           "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
+          "titleIt": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within"
         },
         {
-          "title": "Egypt Regions and Provinces Explained",
-          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
+          "title": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/mattei-plan-15-million-euro-agreement-for-lake-boye-in-ethiopia_4159331b-2de5-456c-b741-7d5ef432df44.html",
+          "description": "(ANSA) - ADDIS ABEBA, 03 DIC - Italy and Ethiopia have signed a 15 million euro financing agreement for the second phase of the environmental program dedicated to the redevelopment of Lake Boye in Jimma, a pilot project of the Mattei Plan. The announcement was made by the Italian Embassy in Addis Ababa and the Ethiopian Ministry of Finance. The agreement was signed in Jimma by Ambassador Riccardo Smimmo and Tiguist Fisseha, Minister of State for Economic Cooperation at the Ethiopian Ministry of Finance. The funding will be provided on highly favorable terms through sectoral budget support, as ",
+          "pubDate": "Thu, 3 Dec 2026 12:54:35 +0100",
+          "source": "ANSA English",
           "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Regions and Provinces Explained"
-        },
-        {
-          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
-          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
-        },
-        {
-          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
-          "link": "https://allafrica.com/stories/202611100043.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-10T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
-        },
-        {
-          "title": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
-          "link": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia",
-          "source": "aljazeera.com",
-          "pubDate": "2026-11-03T11:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia"
-        },
-        {
-          "title": "Conflict Should Never Be The First Option : | The Reporter Ethiopia",
-          "link": "https://www.thereporterethiopia.com/53621/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-10-24T08:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Conflict Should Never Be The First Option : | The Reporter Ethiopia"
-        },
-        {
-          "title": "Fighting in Ethiopia and the Risk of Regional Spillover",
-          "link": "https://warontherocks.com/fighting-in-ethiopia-and-the-risk-of-regional-spillover/",
-          "source": "warontherocks.com",
-          "pubDate": "2026-10-21T20:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Fighting in Ethiopia and the Risk of Regional Spillover"
-        },
-        {
-          "title": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal",
-          "link": "https://chimpreports.com/ethiopias-abiy-pushes-nuclear-power-development-after-russia-deal/",
-          "source": "chimpreports.com",
-          "pubDate": "2026-10-21T12:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal"
-        },
-        {
-          "title": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble",
-          "link": "https://www.middleeasteye.net/opinion/yemen-war-why-egypts-vow-defend-saudi-arabia-risky-gamble",
-          "source": "middleeasteye.net",
-          "pubDate": "2026-10-20T09:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.newsday.com/news/nation/ethiopia-tigray-eritrea-abiy-ahmed-nile-t67567",
-          "source": "newsday.com",
-          "pubDate": "2026-10-20T06:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "US Ambassador Urges Ethiopia Talks 19 Oct",
-          "link": "https://www.riotimesonline.com/us-ambassador-ethiopia-massinga-peace-talks-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-10-20T02:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "US Ambassador Urges Ethiopia Talks 19 Oct"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "http://www.sitkasentinel.com/stories/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict,179778",
-          "source": "sitkasentinel.com",
-          "pubDate": "2026-10-19T16:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com",
-          "link": "https://www.wral.com/news/ap/18294-a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/",
-          "source": "wral.com",
-          "pubDate": "2026-10-19T15:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.thepeterboroughexaminer.com/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_800473c7-bbd4-535b-a9c8-31b345bc3e75.html",
-          "source": "thepeterboroughexaminer.com",
-          "pubDate": "2026-10-19T15:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.niagarafallsreview.ca/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_e45aa027-36b8-5163-9ef8-56822c7c6e16.html",
-          "source": "niagarafallsreview.ca",
-          "pubDate": "2026-10-19T15:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.arabnews.com/world/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict-3007181",
-          "source": "arabnews.com",
-          "pubDate": "2026-10-19T14:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press",
-          "link": "https://www.winnipegfreepress.com/business/2026/10/19/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict",
-          "source": "winnipegfreepress.com",
-          "pubDate": "2026-10-19T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press"
+          "titleIt": "Mattei Plan: 15-Million-Euro Agreement for Lake Boye in Ethiopia"
         }
       ]
     }
