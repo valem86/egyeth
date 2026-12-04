@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:16:16.016Z",
+  "generatedAt": "2026-12-04T09:46:05.517Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -129,24 +129,6 @@
           "titleIt": "Ethiopia lifts month-long suspension of independent newspaper The Reporter"
         },
         {
-          "title": "Kenya: Kenya - the 2027 Elections and the 'Ethnic Capture'",
-          "link": "https://allafrica.com/stories/202612030028.html",
-          "description": "[African Arguments] How will over 700,000 university students in Kenya vote in next year's general election on August 10? Will they vote with their conscience, or will they go to the polls and cast their ballots based on ethnicity?",
-          "pubDate": "Thu, 03 Dec 2026 06:55:48 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Kenya - the 2027 Elections and the 'Ethnic Capture'"
-        },
-        {
-          "title": "Kenya: Transport Authority Barred From Suspending Driving Licences Over Unpaid Instant Fines",
-          "link": "https://allafrica.com/stories/202612030021.html",
-          "description": "[Capital FM] Nairobi -- The Transport Licensing Appeals Board Tribunal has temporarily barred the National Transport and Safety Authority (NTSA) from suspending or revoking driving licences over unpaid instant fines pending a hearing on December 9, 2026.",
-          "pubDate": "Thu, 03 Dec 2026 06:51:39 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Transport Authority Barred From Suspending Driving Licences Over Unpaid Instant Fines"
-        },
-        {
           "title": "On its way to Naples 2027, the America’s Cup makes a stop at the Italian Embassy in Paris",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/02/on-its-way-to-naples-2027-the-americas-cup-makes-a-stop-at-the_8c471d08-66a8-4ef9-9023-0cebffdc3ccf.html",
           "description": "(ANSA) - PARIGI, 02 DIC - A trophy drawing ever closer to Italy: six months before the 38th edition of the Louis Vuitton America’s Cup, which will be held for the first time in Italy, in the Gulf of Naples, with the silhouette of Mount Vesuvius and the island of Capri in the background, the oldest trophy in international sports was welcomed—in the presence of Marzio Perrelli, CEO of America’s Cup Partnership—in the halls of the Italian Embassy in Paris. First awarded in 1851 and currently held by the Royal New Zealand Yacht Squadron, the cup is currently in France for the celebrations marking ",
@@ -165,6 +147,33 @@
           "titleIt": "'Argentina LNG' Gets Underway: Final Investment Decision Signed"
         },
         {
+          "title": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation",
+          "link": "https://kenya-today.com/report-beijings-diplomatic-leverage-prompts-papua-new-guinea-to-close-taiwan-office-sparking-trade-retaliation-35846/",
+          "source": "kenya-today.com",
+          "pubDate": "2026-11-30T21:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-11-28T22:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://www.middleeasteye.net/news/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-kushner-uae-book",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-11-27T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
           "link": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss",
           "description": "Somalia relies heavily on foreign funding and military support for its very survival.",
@@ -172,12 +181,156 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
+        },
+        {
+          "title": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis",
+          "link": "https://www.eurasiareview.com/24112026-the-erosion-of-institutional-memory-and-the-crisis-of-governance-in-somalia-and-puntland-analysis/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-11-24T07:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis"
+        },
+        {
+          "title": "Turkey aids Somalia in breaking ground on new naval facilities",
+          "link": "http://www.jpost.com/international/article-915680",
+          "source": "jpost.com",
+          "pubDate": "2026-11-22T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Turkey aids Somalia in breaking ground on new naval facilities"
+        },
+        {
+          "title": "UAE builds up military bases in Somalia as US expands interest in region",
+          "link": "http://www.jpost.com/middle-east/article-915630",
+          "source": "jpost.com",
+          "pubDate": "2026-11-21T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "UAE builds up military bases in Somalia as US expands interest in region"
+        },
+        {
+          "title": "Somalia expels UAE ambassador , alleging interference",
+          "link": "https://www.jacarandafm.com/news/news/somalia-expels-uae-ambassador-alleging-interference/",
+          "source": "jacarandafm.com",
+          "pubDate": "2026-11-20T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia expels UAE ambassador , alleging interference"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media",
+          "link": "https://pjmedia.com/catherinesalgado/2026/11/11/america-250-trump-issues-victory-day-for-wwi-message-n4959266",
+          "source": "pjmedia.com",
+          "pubDate": "2026-11-12T03:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Ambassador Prunas Presents the Green Award to Taurus in Tunisia",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/04/ambassador-prunas-presents-the-green-award-to-taurus-in-tunisia_aeb63be7-70bf-4110-b332-a9ae946aa5f8.html",
+          "description": "(ANSA) - ROMA, 04 DIC - The Italian Ambassador to Tunisia, Alessandro Prunas, presented the “Green” award—dedicated to environmental sustainability—to Taurus Textile, the Tunisian subsidiary of the Italian group Oniverse, during the third edition of the Tex Awards, organized by the Tunisian Textile and Apparel Federation (FTTH) on November 27 in Tunis. The Italian Embassy in Tunis announced this through its official channels, emphasizing that it is “an important recognition of Italian excellence in innovation and sustainability in a sector that is strategic for the economic partnership between",
+          "pubDate": "Fri, 4 Dec 2026 08:12:28 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Prunas Presents the Green Award to Taurus in Tunisia"
+        },
+        {
+          "title": "Dangote eyes world largest refinery after record Africa IPO",
+          "link": "http://www.mexicostar.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+          "source": "mexicostar.com",
+          "pubDate": "2026-12-04T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dangote eyes world largest refinery after record Africa IPO"
+        },
+        {
+          "title": "Ethiopia Abiy to become president as country shifts to presidential system",
+          "link": "https://aa.com.tr/en/africa/ethiopias-abiy-to-become-president-as-country-shifts-to-presidential-system/4147327",
+          "source": "aa.com.tr",
+          "pubDate": "2026-12-04T06:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Abiy to become president as country shifts to presidential system"
+        },
+        {
+          "title": "Dangote eyes world largest refinery after record Africa IPO",
+          "link": "http://www.africaleader.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+          "source": "africaleader.com",
+          "pubDate": "2026-12-04T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dangote eyes world largest refinery after record Africa IPO"
+        },
+        {
+          "title": "Dangote eyes world largest refinery after record Africa IPO",
+          "link": "http://www.europesun.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+          "source": "europesun.com",
+          "pubDate": "2026-12-04T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dangote eyes world largest refinery after record Africa IPO"
+        },
+        {
+          "title": "Dangote eyes world largest refinery after record Africa IPO",
+          "link": "http://www.austinglobe.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+          "source": "austinglobe.com",
+          "pubDate": "2026-12-04T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dangote eyes world largest refinery after record Africa IPO"
+        },
+        {
+          "title": "Dangote eyes world largest refinery after record Africa IPO",
+          "link": "http://www.sierraleonetimes.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+          "source": "sierraleonetimes.com",
+          "pubDate": "2026-12-04T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dangote eyes world largest refinery after record Africa IPO"
+        },
+        {
+          "title": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president",
+          "link": "https://www.therecord.com/news/world/africa/ethiopian-lawmakers-approve-constitutional-changes-that-will-see-prime-minister-become-president/article_e002a68e-bf44-56ec-b261-94b83240bc6e.html",
+          "source": "therecord.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president"
+        },
+        {
+          "title": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president",
+          "link": "http://www.leadertelegram.com/news/nation-world/ethiopian-lawmakers-approve-constitutional-changes-that-will-see-prime-minister-become-president/article_72edb07f-ef4c-52e2-b960-953416dcfffd.html",
+          "source": "leadertelegram.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president"
+        },
+        {
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "description": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+          "pubDate": "Thu, 03 Dec 2026 18:48:17 GMT",
+          "source": "BBC World",
+          "lang": "en",
+          "titleIt": "Why is Russia making a big deal over a fake Burnham-Macron call?"
+        },
         {
           "title": "East Africa: Horn of Africa's Dangerous Miscalculation - Why Regional War Would Shatter Ethiopia, Eritrea, and Sudan From Within",
           "link": "https://allafrica.com/stories/202612030524.html",
@@ -251,6 +404,15 @@
           "titleIt": "Ethiopia lifts month-long suspension of independent newspaper The Reporter"
         },
         {
+          "title": "India , Ethiopia agree to deepen cooperation in capacity building and technology",
+          "link": "http://www.bignewsnetwork.com/news/279480298/india-ethiopia-agree-to-deepen-cooperation-in-capacity-building-and-technology",
+          "source": "bignewsnetwork.com",
+          "pubDate": "2026-12-02T23:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "India , Ethiopia agree to deepen cooperation in capacity building and technology"
+        },
+        {
           "title": "Ambassador Gori to Serbian Parliament Speaker Cupic: ‘Full Support for EU Integration’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/02/ambassador-gori-to-serbian-parliament-speaker-cupic-full-support-for-eu-integration_1fac60ff-65ca-47a7-928f-040ba1aa3810.html",
           "description": "(ANSA) - BELGRADO, 02 DIC - The Italian Ambassador to Serbia, Luca Gori, met today with the Speaker of the Serbian National Assembly and Acting President of the Republic, Aleksandar Čupić. The meeting is part of a series of meetings that Ambassador Gori is holding to reaffirm Italy’s full willingness to work with the new Serbian authorities, further strengthening the strategic partnership between the two countries, including through parliamentary diplomacy. The focus of the meeting was Italy’s support for Serbia’s path toward European integration, with specific reference to reforms related to ",
@@ -258,78 +420,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Ambassador Gori to Serbian Parliament Speaker Cupic: ‘Full Support for EU Integration’"
-        },
-        {
-          "title": "Ex-IOC chief launches Athletes for Peace foundation in South Africa",
-          "link": "http://www.africanews.com/2026/12/02/ex-ioc-chief-launches-athletes-for-peace-foundation-in-south-africa/",
-          "description": "Thomas Bach says the initiative aims to bring young people from conflict regions together through sport, culture, and education.",
-          "pubDate": "Wed, 02 Dec 2026 07:41:53 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Ex-IOC chief launches Athletes for Peace foundation in South Africa"
-        },
-        {
-          "title": "'Argentina LNG' Gets Underway: Final Investment Decision Signed",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/02/argentina-lng-gets-underway-final-investment-decision-signed_6e9a3a55-2fa1-41fb-ae41-4972c46b887d.html",
-          "description": "(ANSA) - BUENOS AIRES, 01 DIC - The Italian Ambassador to Argentina, Fabrizio Nicoletti, attended the signing ceremony in Buenos Aires for the final investment decision on the “Argentina LNG” project, promoted by Eni together with the Argentine company YPF and the Emirati company XRG for the development and export of natural gas resources from the Vaca Muerta basin. At the ceremony, attended by Argentine President Javier Milei, numerous government officials, and top executives from the three companies involved, Eni’s CEO, Claudio Descalzi, highlighted the strategic value of the initiative—curr",
-          "pubDate": "Wed, 2 Dec 2026 01:02:51 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "'Argentina LNG' Gets Underway: Final Investment Decision Signed"
-        },
-        {
-          "title": "From Goma, Joseph Kabila expresses ambitions for peace, but with a warning",
-          "link": "http://www.africanews.com/2026/12/01/from-goma-joseph-kabila-expresses-ambitions-for-peace-but-with-a-warning/",
-          "description": "The former DRC president and current leader of the Front for Refounding the Nation (FRN), a political-military coalition, spoke to the press on Tuesday on his ambitions in the conflict that continues to ravage the country. Our correspondent reports from Goma.",
-          "pubDate": "Tue, 01 Dec 2026 17:21:42 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "From Goma, Joseph Kabila expresses ambitions for peace, but with a warning"
-        },
-        {
-          "title": "In shadow of war, thousands gather in Ethiopia’s Axum for Orthodox festival",
-          "link": "http://www.africanews.com/2026/12/01/in-shadow-of-war-thousands-gather-in-ethiopias-axum-for-orthodox-festival/",
-          "description": "Thousands of Ethiopian Orthodox Christians have gathered in the historic city of Axum to celebrate the annual St. Mary of Zion festival, as the East African nation once again grapples with renewed conflict in its far-northern and volatile Tigray region.",
-          "pubDate": "Tue, 01 Dec 2026 15:37:14 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "In shadow of war, thousands gather in Ethiopia’s Axum for Orthodox festival"
-        },
-        {
-          "title": "At the Italian Embassy in Sweden: A Discussion on the Resilience of European Industry",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/01/at-the-italian-embassy-in-sweden-a-discussion-on-the-resilience-of-european-industry_11a48d64-3cf2-4a47-bd3e-7cb3f2a1b21a.html",
-          "description": "(ANSA) - ROMA, 01 DIC - In a landscape marked by geopolitical uncertainty, evolving value chains, and growing demands for sustainability and technological sovereignty, industrial resilience remains a shared strategic priority for both Italy and Sweden. This topic was discussed in Stockholm during the roundtable discussion “Building a More Resilient European Industry,” organized in collaboration with the Swedish Embassy in Italy. The event, organized with the support of Business Sweden and the ICE Office in Stockholm, brought together Italian companies and institutional stakeholders to discuss ",
-          "pubDate": "Tue, 1 Dec 2026 16:27:16 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "At the Italian Embassy in Sweden: A Discussion on the Resilience of European Industry"
-        },
-        {
-          "title": "The Region of Tuscany Signs an Agreement to Participate in Expo 2027 in Belgrade",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/01/the-region-of-tuscany-signs-an-agreement-to-participate-in-expo-2027-in-belgrade_d49fa2ec-bf93-4cf4-a4b5-a06cb221dd2f.html",
-          "description": "(ANSA) - BELGRADO, 01 DIC - The Commissioner of the Italian Pavilion at Expo 2027 Belgrade, Ambassador to Serbia Luca Gori, and Cristina Manetti, Regional Councilor for Culture, Universities, Gender Equality, and the Right to Happiness for the Region of Tuscany, Cristina Manetti, signed the agreement outlining the terms of the Region’s participation in the International Specialized Exhibition, scheduled to take place in the Serbian capital from May 15 to August 15, 2027. Expo 2027 Belgrade, titled “Playing for Humanity: Sports and Music for All,” will feature the participation of approximately",
-          "pubDate": "Tue, 1 Dec 2026 15:34:52 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "The Region of Tuscany Signs an Agreement to Participate in Expo 2027 in Belgrade"
-        },
-        {
-          "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
-          "link": "https://www.bbc.co.uk/news/articles/ck62y23z58yeo?at_medium=RSS&at_campaign=rss",
-          "description": "Somalia relies heavily on foreign funding and military support for its very survival.",
-          "pubDate": "Thu, 26 Nov 2026 02:06:10 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
-        },
-        {
-          "title": "Containing the New War in Northern Ethiopia",
-          "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
-          "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
-          "pubDate": "Thursday, October 15, 2026 - 11:12",
-          "source": "Crisis Group",
-          "lang": "en",
-          "titleIt": "Containing the New War in Northern Ethiopia"
         }
       ]
     },
