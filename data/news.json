@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:36:52.943Z",
+  "generatedAt": "2026-12-06T21:56:29.564Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -7,15 +7,6 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia",
-          "link": "https://allafrica.com/stories/202612030532.html",
-          "description": "[Horn Diplomat] The United States warned on Monday that easing the arms embargo on Al-Shabaab would make Somalia less secure, after the United Nations Security Council adopted a resolution renewing sanctions against the group.",
-          "pubDate": "Thu, 03 Dec 2026 17:43:00 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia"
-        },
-        {
           "title": "AI helps African exporters navigate trade rules [Business Africa]",
           "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
           "description": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
@@ -23,15 +14,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
-        },
-        {
-          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
-          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
-          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
-          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
         }
       ]
     },
@@ -39,6 +21,24 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd",
+          "link": "https://www.eurasiareview.com/06122026-somalia-a-misunderstood-statecraft-or-misunderstood-federalism-oped/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-12-06T04:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd"
+        },
+        {
+          "title": "Kenya: Mombasa Ride-Hailing Demand Grows Faster Than Nairobi's",
+          "link": "https://allafrica.com/stories/202612040384.html",
+          "description": "[Capital FM] Nairobi -- Ride-hailing activity in Mombasa and other coastal destinations grew by 54.7 percent in the first eight months of 2026, outpacing Nairobi's 40.3 percent growth as demand for app-based transport increased along the coast.",
+          "pubDate": "Fri, 04 Dec 2026 13:05:51 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Mombasa Ride-Hailing Demand Grows Faster Than Nairobi's"
+        },
+        {
           "title": "AI helps African exporters navigate trade rules [Business Africa]",
           "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
           "description": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
@@ -46,15 +46,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
-        },
-        {
-          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
-          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
-          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
-          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
         },
         {
           "title": "Made in Italy in Uganda con l'Italian Smart Living Week",
@@ -82,6 +73,132 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "On its way to Naples 2027, the America’s Cup makes a stop at the Italian Embassy in Paris"
+        },
+        {
+          "title": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation",
+          "link": "https://kenya-today.com/report-beijings-diplomatic-leverage-prompts-papua-new-guinea-to-close-taiwan-office-sparking-trade-retaliation-35846/",
+          "source": "kenya-today.com",
+          "pubDate": "2026-11-30T21:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-11-28T22:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://www.middleeasteye.net/news/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-kushner-uae-book",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-11-27T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis",
+          "link": "https://www.eurasiareview.com/24112026-the-erosion-of-institutional-memory-and-the-crisis-of-governance-in-somalia-and-puntland-analysis/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-11-24T07:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis"
+        },
+        {
+          "title": "Turkey aids Somalia in breaking ground on new naval facilities",
+          "link": "http://www.jpost.com/international/article-915680",
+          "source": "jpost.com",
+          "pubDate": "2026-11-22T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Turkey aids Somalia in breaking ground on new naval facilities"
+        },
+        {
+          "title": "UAE builds up military bases in Somalia as US expands interest in region",
+          "link": "http://www.jpost.com/middle-east/article-915630",
+          "source": "jpost.com",
+          "pubDate": "2026-11-21T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "UAE builds up military bases in Somalia as US expands interest in region"
+        },
+        {
+          "title": "Somalia expels UAE ambassador , alleging interference",
+          "link": "https://www.jacarandafm.com/news/news/somalia-expels-uae-ambassador-alleging-interference/",
+          "source": "jacarandafm.com",
+          "pubDate": "2026-11-20T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia expels UAE ambassador , alleging interference"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media",
+          "link": "https://pjmedia.com/catherinesalgado/2026/11/11/america-250-trump-issues-victory-day-for-wwi-message-n4959266",
+          "source": "pjmedia.com",
+          "pubDate": "2026-11-12T03:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media"
+        },
+        {
+          "title": "Hakim Adi  Pan - Africanism and Communism : A pro - Stalinist attempt to erase the Trotskyist alternative Part Eight",
+          "link": "https://www.wsws.org/en/articles/2026/11/10/uael-n10.html",
+          "source": "wsws.org",
+          "pubDate": "2026-11-11T01:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Hakim Adi  Pan - Africanism and Communism : A pro - Stalinist attempt to erase the Trotskyist alternative Part Eight"
+        },
+        {
+          "title": "Somalia : Somaliland President Honours Officer Who Handed Over Suspect in Brother Killing",
+          "link": "https://allafrica.com/stories/202611100061.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-10T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Somaliland President Honours Officer Who Handed Over Suspect in Brother Killing"
+        },
+        {
+          "title": "Somaliland journalist detained after interviewing Somalia presidential hopeful",
+          "link": "https://horseedmedia.net/somaliland-journalist-detained-after-interviewing-somalia-presidential-hopeful/426800/",
+          "source": "horseedmedia.net",
+          "pubDate": "2026-10-24T18:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somaliland journalist detained after interviewing Somalia presidential hopeful"
+        },
+        {
+          "title": "Conflict Should Never Be The First Option : | The Reporter Ethiopia",
+          "link": "https://www.thereporterethiopia.com/53621/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-10-24T08:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Conflict Should Never Be The First Option : | The Reporter Ethiopia"
+        },
+        {
+          "title": "China and Djibouti Send Clear Message to Israel Over Somaliland Recognition",
+          "link": "https://www.garoweonline.com/en/world/africa/china-and-djibouti-send-clear-message-to-israel-over-somaliland-recognition",
+          "source": "garoweonline.com",
+          "pubDate": "2026-10-24T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "China and Djibouti Send Clear Message to Israel Over Somaliland Recognition"
         }
       ]
     },
@@ -123,15 +240,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "AI helps African exporters navigate trade rules [Business Africa]"
-        },
-        {
-          "title": "UN chief warns millions face worsening hunger in Horn of Africa",
-          "link": "http://www.africanews.com/2026/12/03/un-chief-warns-millions-face-worsening-hunger-in-horn-of-africa/",
-          "description": "Speaking to reporters at the United Nations headquarters in New York, UN Secretary-General António Guterres said millions of people in Somalia, South Sudan and Sudan are facing worsening hunger and malnutrition.",
-          "pubDate": "Thu, 03 Dec 2026 14:16:23 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UN chief warns millions face worsening hunger in Horn of Africa"
         },
         {
           "title": "Made in Italy in Uganda con l'Italian Smart Living Week",
