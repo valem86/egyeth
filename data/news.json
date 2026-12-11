@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-10T10:28:25.890Z",
+  "generatedAt": "2026-12-11T05:56:47.924Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "In Cairo, Italian cuisine brings cultures together: a collaborative event at the embassy",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/10/in-cairo-italian-cuisine-brings-cultures-together-a-collaborative-event-at-the-embassy_f3120758-fb3b-4063-8a28-0c4bb12e3d78.html",
+          "description": "(ANSA) - IL CAIRO, 10 DIC - For International Italian Cuisine Week, the Italian Embassy in Cairo hosted an event focused on training and dialogue, featuring young Italians and Egyptians alongside renowned chefs. For the occasion, the De Carolis Hotel Management School in Spoleto, the Alma International School of Italian Cuisine in Colorno (Parma), and the Nahdet Misr School in Cairo. Following a program of research and training, they contributed to a culinary demonstration at the residence of Agostino Palese, the Italian Ambassador to Cairo, in the presence of more than 400 guests, during whic",
+          "pubDate": "Thu, 10 Dec 2026 15:08:53 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "In Cairo, Italian cuisine brings cultures together: a collaborative event at the embassy"
+        },
         {
           "title": "Egypt and Germany reject military solutions to Middle East conflicts",
           "link": "http://www.africanews.com/2026/12/10/egypt-and-germany-reject-military-solutions-to-middle-east-conflicts/",
@@ -23,15 +32,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Preventing and Addressing Gender-Based Violence: An AICS-Funded Program in Egypt"
-        },
-        {
-          "title": "New momentum for Italy-Senegal cooperation on defense and security",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/07/new-momentum-for-italy-senegal-cooperation-on-defense-and-security_0eecf365-caf8-4251-8f53-48f60ac15b79.html",
-          "description": "(ANSA) - IL CAIRO, 07 DIC - During a mission to Dakar by the Defense Attaché, Captain Riccardo Leoni, the Italian Ambassador to Senegal, Michele Tommasi, met with the Minister of the Armed Forces, Yankhoba Diémé; the Chief of Staff of the Air Force, General Papa Aliou Cissé; and the Commander-in-Chief of the National Gendarmerie, General Martin Faye. The Carabinieri Liaison Officer, Lieutenant Colonel Rocco Truda, also took part in the meetings. The talks reaffirmed the shared commitment to strengthening a partnership built on decades of collaboration and mutual trust, while capitalizing on op",
-          "pubDate": "Mon, 7 Dec 2026 19:29:27 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "New momentum for Italy-Senegal cooperation on defense and security"
         },
         {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
@@ -131,21 +131,48 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Uganda Begins Somalia Troop Withdrawal as Ethiopia Weighs Pullback"
-        },
-        {
-          "title": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting",
-          "link": "https://hornobserver.com/articles/3795/Somalia-Press-Freedom-Under-Pressure-as-Puntland-Journalists-Face-Police-Action-Over-Security-Reporting",
-          "description": "The Somali Journalists Syndicate (SJS) - a journalist union based in Mogadishu - said two journalists faced police action in October after reporting on security developments in Puntland, including clashes between police and clan gunmen. Maher Mohamud Ahmed was summoned by police in the city of Qardho on October 16, a day after covering clashes between Puntland's newly deployed Birmad police force and clan gunmen. The violence reportedly stemmed from a government operation to disarm clan militias and left at least two people dead, according to local media. Maher, who publishes reports on Facebo",
-          "pubDate": "Thu, 29 Oct 2026 19:03:21 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Kenya: Onyango Oloo Launches Fop Kisumu Office, Targets ODM Stronghold Ahead of 2027 Polls",
+          "link": "https://allafrica.com/stories/202612110171.html",
+          "description": "[Capital FM] Kisumu -- Presidential hopeful Onyango Oloo has launched a regional office of the Freedom and Opportunities Party (FOP) in Kisumu as he seeks to establish a political foothold in Nyanza ahead of the 2027 General Election.",
+          "pubDate": "Fri, 11 Dec 2026 05:40:18 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Onyango Oloo Launches Fop Kisumu Office, Targets ODM Stronghold Ahead of 2027 Polls"
+        },
+        {
+          "title": "Kenya: Supreme Court to Rule On Post-Election Sexual Violence Case Involving 2007-2008 Survivors",
+          "link": "https://allafrica.com/stories/202612110169.html",
+          "description": "[Capital FM] Nairobi -- The Supreme Court is set to deliver a landmark judgment on the State's responsibility to prevent, investigate and respond to sexual and gender-based violence (SGBV) committed during Kenya's 2007-2008 post-election violence.",
+          "pubDate": "Fri, 11 Dec 2026 05:40:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Supreme Court to Rule On Post-Election Sexual Violence Case Involving 2007-2008 Survivors"
+        },
+        {
+          "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
+          "link": "https://hornobserver.com/articles/3815/EU-Signs-30-Million-Deal-to-Modernise-Key-Djibouti-Ethiopia-Road-Corridor",
+          "description": "The agreement was signed by Djibouti's Minister of Economy and Finance, in charge of Industry, Ilyas Moussa Dawaleh, and the European Union Ambassador to Djibouti and the Intergovernmental Authority on Development (IGAD), Denisa-Elena Ionete, during an official ceremony at the Ministry of Economy and Finance. The funding will support the reconstruction and expansion of the RN1 section between Iskoutir and Doudoubalala, transforming the existing road into a dual carriageway with two lanes in each direction. The Djibouti Roads Agency (ADR), which operates under the Ministry of Infrastructure and",
+          "pubDate": "Fri, 11 Dec 2026 00:28:25 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
+        },
+        {
+          "title": "The ICE office in Nairobi celebrated the agency’s 100th anniversary in Kenya",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/10/the-ice-office-in-nairobi-celebrated-the-agencys-100th-anniversary-in-kenya_5e79fc32-e190-402c-9daa-f4b7266a1324.html",
+          "description": "(ANSA) - NAIROBI, 10 DIC - ICE is celebrating its 100th anniversary and marked the occasion yesterday in Kenya with a networking event titled “A Story of People,” organized by the ICE office in Nairobi at the Osteria Romana restaurant in the Sankara Hotel. It was an opportunity to celebrate a century of ICE, which has been intensely dedicated to promoting the Italian production system abroad, but also to retrace its history in Kenya, which began at least half a century ago, in the 1970s, when Nairobi was already on the radar of the Agency’s Italian trade promotion strategies; however, after th",
+          "pubDate": "Thu, 10 Dec 2026 14:58:26 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "The ICE office in Nairobi celebrated the agency’s 100th anniversary in Kenya"
+        },
         {
           "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
           "link": "http://www.africanews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris/",
@@ -163,51 +190,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Ethiopian Airlines set to take over management of Air Mozambique"
-        },
-        {
-          "title": "Kenya: Govt Plans Creative Economy Fund to Finance Young Creatives",
-          "link": "https://allafrica.com/stories/202612090295.html",
-          "description": "[Capital FM] Nairobi -- The government is seeking to establish a Creative Economy Fund to provide financing for young people in the creative industry, as it moves to formalise the sector and support the growth of creative businesses.",
-          "pubDate": "Wed, 09 Dec 2026 10:46:06 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Govt Plans Creative Economy Fund to Finance Young Creatives"
-        },
-        {
-          "title": "UN water conference in UAE focuses on financing and sanitation",
-          "link": "http://www.africanews.com/2026/12/08/un-water-conference-in-uae-focuses-on-financing-and-sanitation/",
-          "description": "In his opening address, UN Secretary-General Antonio Guterres emphasised the importance of water security in adaptation efforts as the climate crisis accelerates.",
-          "pubDate": "Tue, 08 Dec 2026 14:49:21 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "UN water conference in UAE focuses on financing and sanitation"
-        },
-        {
-          "title": "Pix of the Day, 8th December 2026: Kenyan court nullifies US health deal",
-          "link": "http://www.africanews.com/2026/12/08/pix-of-the-day-8th-december-2026-kenyan-court-nullifies-us-health-deal/",
-          "description": "Kenya’s High Court on Tuesday nullified a multibillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution.",
-          "pubDate": "Tue, 08 Dec 2026 12:04:46 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Pix of the Day, 8th December 2026: Kenyan court nullifies US health deal"
-        },
-        {
-          "title": "America’s Cup: In Osaka, Sailing Is Sports Diplomacy",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/07/americas-cup-in-osaka-sailing-is-sports-diplomacy_408b2095-b203-4dff-a2d2-5488be101d01.html",
-          "description": "(ANSA) - TOKYO, 08 DIC - Sports and diplomacy came together in Osaka under the banner of sailing, just a few months before the America’s Cup arrives in Italy. The 38th edition of the oldest international sporting competition will take place in 2027 for the first time in the Gulf of Naples, beginning in May. The Japanese leg of the international roadshow—promoted by the Ministry of Foreign Affairs and International Cooperation through the Consulate General of Italy in Osaka—was organized in collaboration with the Kansai Yacht Club and the Italian Sailing Federation (FIV). The program included a",
-          "pubDate": "Mon, 7 Dec 2026 17:08:41 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "America’s Cup: In Osaka, Sailing Is Sports Diplomacy"
-        },
-        {
-          "title": "Italy Brings Art to the Kakuma Refugee Camp in Kenya",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/07/italy-brings-art-to-the-kakuma-refugee-camp-in-kenya_98d5cdde-261e-4853-94c0-f54228800a0f.html",
-          "description": "(ANSA) - NAIROBI, 07 DIC - The Kakuma settlement, home to one of Kenya’s largest and longest-standing refugee camps, experienced the transformative power of storytelling during a day of artistic performances, film screenings, and dialogue organized as part of the Activate 2026 campaign. The event brought together refugees, members of host communities, local authorities, development partners, and cultural practitioners, fostering reflection on the themes of gender equality, resilience, and social change, with a particular focus on the youth of Kakuma. Organized with the support of the UNHCR off",
-          "pubDate": "Mon, 7 Dec 2026 10:51:20 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Italy Brings Art to the Kakuma Refugee Camp in Kenya"
         },
         {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
@@ -298,15 +280,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "U.S. adds Somalia to port security watch list amid Trump's escalating criticism of Somali community"
-        },
-        {
-          "title": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting",
-          "link": "https://hornobserver.com/articles/3795/Somalia-Press-Freedom-Under-Pressure-as-Puntland-Journalists-Face-Police-Action-Over-Security-Reporting",
-          "description": "The Somali Journalists Syndicate (SJS) - a journalist union based in Mogadishu - said two journalists faced police action in October after reporting on security developments in Puntland, including clashes between police and clan gunmen. Maher Mohamud Ahmed was summoned by police in the city of Qardho on October 16, a day after covering clashes between Puntland's newly deployed Birmad police force and clan gunmen. The violence reportedly stemmed from a government operation to disarm clan militias and left at least two people dead, according to local media. Maher, who publishes reports on Facebo",
-          "pubDate": "Thu, 29 Oct 2026 19:03:21 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting"
         }
       ]
     },
@@ -314,13 +287,22 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Imprese: Confindustria e AI4I siglano piano nazionale Bridge To AI per portare l'IA (4)",
-          "link": "https://www.agenzianova.com/a/0/8113973/2026-12-10/imprese-confindustria-e-ai4i-siglano-piano-nazionale-bridge-to-ai-per-portare-l-ia-4",
-          "description": "10 dic 11:14 - (Agenzia Nova) - Fabio Pammolli, presidente AI4I, dichiara: \"L'accordo con Confindustria segna un passo importante a sostegno... (Com)",
-          "pubDate": "2026-12-10T11:14:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Imprese: Confindustria e AI4I siglano piano nazionale Bridge To AI per portare l'IA (4)"
+          "title": "UK blocks visas for Eritreans over deportation dispute",
+          "link": "http://www.africanews.com/2026/12/11/uk-blocks-visas-for-eritreans-over-deportation-dispute/",
+          "description": "Britain on Thursday said it was blocking visas for all Eritreans over the country's refusal to take back rejected migrants, the first time UK visas have been suspended for an entire country, the interior ministry said.",
+          "pubDate": "Fri, 11 Dec 2026 05:35:15 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UK blocks visas for Eritreans over deportation dispute"
+        },
+        {
+          "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
+          "link": "https://hornobserver.com/articles/3815/EU-Signs-30-Million-Deal-to-Modernise-Key-Djibouti-Ethiopia-Road-Corridor",
+          "description": "The agreement was signed by Djibouti's Minister of Economy and Finance, in charge of Industry, Ilyas Moussa Dawaleh, and the European Union Ambassador to Djibouti and the Intergovernmental Authority on Development (IGAD), Denisa-Elena Ionete, during an official ceremony at the Ministry of Economy and Finance. The funding will support the reconstruction and expansion of the RN1 section between Iskoutir and Doudoubalala, transforming the existing road into a dual carriageway with two lanes in each direction. The Djibouti Roads Agency (ADR), which operates under the Ministry of Infrastructure and",
+          "pubDate": "Fri, 11 Dec 2026 00:28:25 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         },
         {
           "title": "EU budget proposal unacceptable, Cohesion funding essential says Meloni",
@@ -350,15 +332,6 @@
           "titleIt": "Egypt and Germany reject military solutions to Middle East conflicts"
         },
         {
-          "title": "Ethiopia: Conflict and Insecurity Deepen Humanitarian Crisis Facing Displaced Communities in Ethiopia's Amhara Region, UNHCR Says",
-          "link": "https://allafrica.com/stories/202612100047.html",
-          "description": "[Addis Standard] Addis Abeba -- Displaced communities across Ethiopia's Amhara region continue to face worsening humanitarian conditions, with ongoing conflict and insecurity exacerbating protection risks and limiting access to food, healthcare, education and other essential services, according to the United Nations Refugee Agency (UNHCR).",
-          "pubDate": "Thu, 10 Dec 2026 04:58:23 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Conflict and Insecurity Deepen Humanitarian Crisis Facing Displaced Communities in Ethiopia's Amhara Region, UNHCR Says"
-        },
-        {
           "title": "Mattei Plan: Three cooperation agreements totaling 48 million euros signed with Tunisia",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/09/mattei-plan-three-cooperation-agreements-totaling-48-million-euros-signed-with_927c29ed-eed3-4665-988a-aff5e9cfd44e.html",
           "description": "(ANSA) - TUNISI, 09 DIC - Italy and Tunisia have signed three cooperation agreements totaling 48 million euros in grant funding, financed by the Italian Ministry of Foreign Affairs and International Cooperation, in support of sustainable development. In the presence of the Minister of Foreign Affairs, Migration, and Tunisians Abroad, Mohamed Ali Nafti; the Minister of Agriculture, Water Resources, and Marine Fisheries, Ezzeddine Ben Cheikh; the Italian Ambassador to Tunisia, Alessandro Prunas, the Director of the Italian Agency for Development Cooperation (AICS) in Tunis, Lucaferri, and the Di",
@@ -375,24 +348,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Ethiopian Airlines set to take over management of Air Mozambique"
-        },
-        {
-          "title": "Africa: Malaria Gains Under Pressure As Disease Changes and Progress Slows",
-          "link": "https://allafrica.com/stories/202612090416.html",
-          "description": "[WHO] Global progress against malaria has saved lives, but conflicts, extreme weather, biological threats and persistent financing gaps threaten the hard-won gains, according to the World Health Organization (WHO) World malaria report 2026.",
-          "pubDate": "Wed, 09 Dec 2026 12:19:43 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: Malaria Gains Under Pressure As Disease Changes and Progress Slows"
-        },
-        {
-          "title": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia",
-          "link": "https://allafrica.com/stories/202612090322.html",
-          "description": "[Shabelle] Djibouti, Djibouti -- The Secretariat of the Intergovernmental Authority on Development (IGAD) expresses deep concern over the renewed outbreak of violence in Baidoa, South West State of the Federal Republic of Somalia, resulting in loss of lives, displacement of civilians and disruption of essential services.",
-          "pubDate": "Wed, 09 Dec 2026 11:22:46 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: IGAD Calls for an Immediate Ceasefire and Dialogue, Starting in Baidoa, Somalia"
         },
         {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
@@ -485,49 +440,221 @@
           "titleIt": "Uganda Begins Somalia Troop Withdrawal as Ethiopia Weighs Pullback"
         },
         {
-          "title": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting",
-          "link": "https://hornobserver.com/articles/3795/Somalia-Press-Freedom-Under-Pressure-as-Puntland-Journalists-Face-Police-Action-Over-Security-Reporting",
-          "description": "The Somali Journalists Syndicate (SJS) - a journalist union based in Mogadishu - said two journalists faced police action in October after reporting on security developments in Puntland, including clashes between police and clan gunmen. Maher Mohamud Ahmed was summoned by police in the city of Qardho on October 16, a day after covering clashes between Puntland's newly deployed Birmad police force and clan gunmen. The violence reportedly stemmed from a government operation to disarm clan militias and left at least two people dead, according to local media. Maher, who publishes reports on Facebo",
-          "pubDate": "Thu, 29 Oct 2026 19:03:21 +0300",
-          "source": "Horn Observer",
+          "title": "Containing the New War in Northern Ethiopia",
+          "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
+          "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
+          "pubDate": "Thursday, October 15, 2026 - 11:12",
+          "source": "Crisis Group",
           "lang": "en",
-          "titleIt": "Somalia: Press Freedom Under Pressure as Puntland Journalists Face Police Action Over Security Reporting"
+          "titleIt": "Containing the New War in Northern Ethiopia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "australiannews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        },
+        {
+          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
+          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
+          "source": "businessghana.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "clevelandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
+          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
+        },
+        {
+          "title": "Mozambique Court Denies Scholar Expert Role",
+          "link": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mozambique Court Denies Scholar Expert Role"
+        },
+        {
+          "title": "Ivorian Courts Jail Nine for Sextortion",
+          "link": "https://www.riotimesonline.com/ivory-coast-courts-jail-nine-sextortion/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ivorian Courts Jail Nine for Sextortion"
+        },
+        {
+          "title": "Pretoria Regulator Eyes WhatsApp and Netflix",
+          "link": "https://www.riotimesonline.com/south-africa-regulator-whatsapp-netflix-inquiry/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Pretoria Regulator Eyes WhatsApp and Netflix"
+        },
+        {
+          "title": "Burkina Faso Quits Mining Transparency Pact",
+          "link": "https://www.riotimesonline.com/burkina-faso-quits-eiti-mining-transparency/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Burkina Faso Quits Mining Transparency Pact"
+        },
+        {
+          "title": "Kenya has learned many lessons on nuclear energy from 60 countries",
+          "link": "https://www.standardmedia.co.ke/opinion/article/2001563877/kenya-has-learned-many-lessons-on-nuclear-energy-from-60-countries",
+          "source": "standardmedia.co.ke",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Kenya has learned many lessons on nuclear energy from 60 countries"
+        },
+        {
+          "title": "Eight new books for the summer holidays , from fact to fiction | Mandurah Mail",
+          "link": "https://www.mandurahmail.com.au/story/9404883/eight-new-books-for-the-summer-holidays-from-fact-to-fiction/",
+          "source": "mandurahmail.com.au",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Eight new books for the summer holidays , from fact to fiction | Mandurah Mail"
+        },
+        {
+          "title": "Global press freedom crackdown threatens tourism stability and traveler trust",
+          "link": "https://eturbonews.com/press-freedom-crackdown-threatens-global-tourism/",
+          "source": "eturbonews.com",
+          "pubDate": "2026-12-08T17:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Global press freedom crackdown threatens tourism stability and traveler trust"
+        },
+        {
+          "title": "Arab News | Greece to start talks on extending its EEZ with Egypt in coming months Greek foreign minister",
+          "link": "https://www.arabnews.com/world/greece-to-start-talks-on-extending-its-eez-with-egypt-in-coming-months-greek-foreign-minister-3015694",
+          "source": "arabnews.com",
+          "pubDate": "2026-12-08T17:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab News | Greece to start talks on extending its EEZ with Egypt in coming months Greek foreign minister"
+        },
+        {
+          "title": "Mike Huckabee Hits Back As Tucker Carlson Calls Tenure  Daily Humiliation",
+          "link": "https://www.newsweek.com/mike-huckabee-hits-back-tucker-carlson-calls-israel-tenure-daily-humiliation-12799210",
+          "source": "newsweek.com",
+          "pubDate": "2026-12-07T11:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mike Huckabee Hits Back As Tucker Carlson Calls Tenure  Daily Humiliation"
+        },
+        {
+          "title": "Beyond Netanyahu : Delusional thinking",
+          "link": "https://www.israelnationalnews.com/news/437838",
+          "source": "israelnationalnews.com",
+          "pubDate": "2026-12-04T06:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Beyond Netanyahu : Delusional thinking"
+        },
+        {
+          "title": "Letters for Friday , December 4 , 2026",
+          "link": "https://www.dailygazette.com/hv360/opinion/letters-for-friday-december-4-2026/article_2672e33b-2030-4bab-9043-9d3695cc2450.html",
+          "source": "dailygazette.com",
+          "pubDate": "2026-12-04T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Letters for Friday , December 4 , 2026"
+        },
+        {
+          "title": "USTOA Members Post $26 . 9B in Sales Despite Nearly Flat Passenger Growth",
+          "link": "https://www.travelmarketreport.com/packaged-travel/articles/ustoa-members-post-26-9b-in-sales-despite-nearly-flat-passenger-growth",
+          "source": "travelmarketreport.com",
+          "pubDate": "2026-12-04T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "USTOA Members Post $26 . 9B in Sales Despite Nearly Flat Passenger Growth"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Sudan: UN Rights Chief Warns of Worsening Conflicts, Shrinking Freedoms",
-          "link": "https://allafrica.com/stories/202612100019.html",
-          "description": "[UN News] From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN's top rights official said on Wednesday.",
-          "pubDate": "Thu, 10 Dec 2026 04:41:52 GMT",
+          "title": "South Sudan: Record 8.7 Million Face Severe Hunger As Famine Risk Looms in Five Counties",
+          "link": "https://allafrica.com/stories/202612110034.html",
+          "description": "[UN News] A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year's lean season, after dry spells and conflict wrecked this year's harvest, three UN agencies warned on Thursday.",
+          "pubDate": "Fri, 11 Dec 2026 04:49:22 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Sudan: UN Rights Chief Warns of Worsening Conflicts, Shrinking Freedoms"
+          "titleIt": "South Sudan: Record 8.7 Million Face Severe Hunger As Famine Risk Looms in Five Counties"
         },
         {
-          "title": "Mattarella laments attacks on civilians, media at Humanity in War conference",
-          "link": "https://www.ansa.it/english/news/politics/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_8dbb6b50-ed74-4a4a-b3dc-6d765280a261.html",
-          "description": "(ANSA) - ROME, 07 DIC - President Sergio Mattarella lamented how civilians and the media are increasingly being targetting in conflict as he addressed the High-Level Conference on Humanity in War at the Dead Sea in Jordan on Monday. \"From the brutal aggression against Ukraine to the intolerable tragedy unfolding in Gaza and the devastating conflict in Sudan, current violations of international humanitarian law go beyond clashes between armed forces: they attack entire populations,\" the Italian head if State said. \"They attack civilian infrastructure, target basic necessities, and deprive peopl",
-          "pubDate": "Mon, 7 Dec 2026 12:50:38 +0100",
-          "source": "ANSA English",
+          "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
+          "link": "https://hornobserver.com/articles/3815/EU-Signs-30-Million-Deal-to-Modernise-Key-Djibouti-Ethiopia-Road-Corridor",
+          "description": "The agreement was signed by Djibouti's Minister of Economy and Finance, in charge of Industry, Ilyas Moussa Dawaleh, and the European Union Ambassador to Djibouti and the Intergovernmental Authority on Development (IGAD), Denisa-Elena Ionete, during an official ceremony at the Ministry of Economy and Finance. The funding will support the reconstruction and expansion of the RN1 section between Iskoutir and Doudoubalala, transforming the existing road into a dual carriageway with two lanes in each direction. The Djibouti Roads Agency (ADR), which operates under the Ministry of Infrastructure and",
+          "pubDate": "Fri, 11 Dec 2026 00:28:25 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "titleIt": "Mattarella laments attacks on civilians, media at Humanity in War conference"
-        },
-        {
-          "title": "Mattarella laments attacks on civilians, media at Humanity in War conference",
-          "link": "https://www.ansa.it/english/news/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_77023ea1-a098-4857-a4ad-0ba1d8a529cf.html",
-          "description": "(ANSA) - ROME, 07 DIC - President Sergio Mattarella lamented how civilians and the media are increasingly being targetting in conflict as he addressed the High-Level Conference on Humanity in War at the Dead Sea in Jordan on Monday. \"From the brutal aggression against Ukraine to the intolerable tragedy unfolding in Gaza and the devastating conflict in Sudan, current violations of international humanitarian law go beyond clashes between armed forces: they attack entire populations,\" the Italian head if State said. \"They attack civilian infrastructure, target basic necessities, and deprive peopl",
-          "pubDate": "Mon, 7 Dec 2026 11:19:26 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Mattarella laments attacks on civilians, media at Humanity in War conference"
+          "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         },
         {
           "title": "From Abu Dhabi to Beledweyne: Sanbaloolshe Names Irro, Deni and Madobe in Opposition Alliance Claims",
