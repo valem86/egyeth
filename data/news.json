@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-13T23:52:49.006Z",
+  "generatedAt": "2026-12-14T14:18:12.585Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen",
+          "link": "https://allafrica.com/stories/202612140297.html",
+          "description": "[Shabelle] Garowe, Somalia -- Puntland has rejected the arrival of migrants deported from Saudi Arabia and Yemen, saying the move was made without its approval or prior consultation with local immigration and security authorities.",
+          "pubDate": "Mon, 14 Dec 2026 10:40:51 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen"
+        },
+        {
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+          "pubDate": "Mon, 14 Dec 2026 05:18:43 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Somalia's national airline takes off again after 35 years on the ground"
+        },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
           "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
@@ -70,15 +88,6 @@
           "titleIt": "Mount Tabor Between War and Faith: At the Roots of the Encounter Between East and West"
         },
         {
-          "title": "In Cairo, Italian cuisine brings cultures together: a collaborative event at the embassy",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/10/in-cairo-italian-cuisine-brings-cultures-together-a-collaborative-event-at-the-embassy_f3120758-fb3b-4063-8a28-0c4bb12e3d78.html",
-          "description": "(ANSA) - IL CAIRO, 10 DIC - For International Italian Cuisine Week, the Italian Embassy in Cairo hosted an event focused on training and dialogue, featuring young Italians and Egyptians alongside renowned chefs. For the occasion, the De Carolis Hotel Management School in Spoleto, the Alma International School of Italian Cuisine in Colorno (Parma), and the Nahdet Misr School in Cairo. Following a program of research and training, they contributed to a culinary demonstration at the residence of Agostino Palese, the Italian Ambassador to Cairo, in the presence of more than 400 guests, during whic",
-          "pubDate": "Thu, 10 Dec 2026 15:08:53 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "In Cairo, Italian cuisine brings cultures together: a collaborative event at the embassy"
-        },
-        {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
           "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
           "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
@@ -128,6 +137,51 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
+          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
+          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
+          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
+        },
+        {
+          "title": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen",
+          "link": "https://allafrica.com/stories/202612140297.html",
+          "description": "[Shabelle] Garowe, Somalia -- Puntland has rejected the arrival of migrants deported from Saudi Arabia and Yemen, saying the move was made without its approval or prior consultation with local immigration and security authorities.",
+          "pubDate": "Mon, 14 Dec 2026 10:40:51 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen"
+        },
+        {
+          "title": "Culture Festival at the “Galileo Galilei” Italian School in Addis Ababa",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/14/culture-festival-at-the-galileo-galilei-italian-school-in-addis-ababa_b2136de2-8a93-44b1-80cf-7ab04a88e2c9.html",
+          "description": "(ANSA) - ROMA, 14 DIC - The Italian Embassy in Addis Ababa participated in the Culture Festival organized by the “Galileo Galilei” Italian School in Addis Ababa. A day dedicated to Ethiopia’s extraordinary ethnic and cultural diversity. Students and teachers gathered to celebrate unity in diversity, sharing the customs, traditions, and values of the country’s various ethnic communities through traditional clothing, dances, music, and many moments of joy. It was a special opportunity to learn about and appreciate Ethiopia’s rich cultural heritage and to celebrate what unites us, while at the sa",
+          "pubDate": "Mon, 14 Dec 2026 10:27:11 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Culture Festival at the “Galileo Galilei” Italian School in Addis Ababa"
+        },
+        {
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+          "pubDate": "Mon, 14 Dec 2026 05:18:43 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Somalia's national airline takes off again after 35 years on the ground"
+        },
+        {
+          "title": "Kenya: Ruto Heads to U.S. for Trump-Hosted G20 Summit As Kenya Seeks Trade, Investment Deals",
+          "link": "https://allafrica.com/stories/202612140045.html",
+          "description": "[Capital FM] Nairobi -- President William Ruto will travel to the United States this weekend to attend the Group of 20 (G20) Leaders' Summit in Miami, Florida, where he is expected to engage world leaders on global economic growth, trade, technological innovation and energy security.",
+          "pubDate": "Mon, 14 Dec 2026 05:05:33 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Ruto Heads to U.S. for Trump-Hosted G20 Summit As Kenya Seeks Trade, Investment Deals"
+        },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
           "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
@@ -210,15 +264,6 @@
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         },
         {
-          "title": "The ICE office in Nairobi celebrated the agency’s 100th anniversary in Kenya",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/10/the-ice-office-in-nairobi-celebrated-the-agencys-100th-anniversary-in-kenya_5e79fc32-e190-402c-9daa-f4b7266a1324.html",
-          "description": "(ANSA) - NAIROBI, 10 DIC - ICE is celebrating its 100th anniversary and marked the occasion yesterday in Kenya with a networking event titled “A Story of People,” organized by the ICE office in Nairobi at the Osteria Romana restaurant in the Sankara Hotel. It was an opportunity to celebrate a century of ICE, which has been intensely dedicated to promoting the Italian production system abroad, but also to retrace its history in Kenya, which began at least half a century ago, in the 1970s, when Nairobi was already on the radar of the Agency’s Italian trade promotion strategies; however, after th",
-          "pubDate": "Thu, 10 Dec 2026 14:58:26 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "The ICE office in Nairobi celebrated the agency’s 100th anniversary in Kenya"
-        },
-        {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
           "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
           "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
@@ -277,6 +322,69 @@
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "pubDate": "Mon, 14 Dec 2026 14:11:36 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Nigeria is world's second-deadliest conflict nation after Ukraine - report"
+        },
+        {
+          "title": "Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report",
+          "link": "https://allafrica.com/stories/202612140431.html",
+          "description": "[Premium Times] Nigeria has been ranked the world's second deadliest country after Ukraine, with jihadist insurgencies, armed banditry and intercommunal clashes driving widespread violence, according to a new assessment by the Armed Conflict Location & Event Data (ACLED) shared with PREMIUM TIMES.",
+          "pubDate": "Mon, 14 Dec 2026 12:25:25 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report"
+        },
+        {
+          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
+          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
+          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
+          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
+        },
+        {
+          "title": "Somalia: Somalia Lawmakers Seek Probe Into Ethiopia-Al-Shabaab Links As Laftagareen Forces Take Baidoa",
+          "link": "https://allafrica.com/stories/202612140304.html",
+          "description": "[Addis Standard] Addis Abeba -- Fifty-six Somali federal lawmakers representing South West State have called for an independent international investigation into the conduct of Ethiopian troops in Baidoa and surrounding districts, as fighters loyal to former South West State president Abdiaziz Hassan Mohamed Laftagareen have taken control of the regional capital.",
+          "pubDate": "Mon, 14 Dec 2026 10:43:12 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somalia Lawmakers Seek Probe Into Ethiopia-Al-Shabaab Links As Laftagareen Forces Take Baidoa"
+        },
+        {
+          "title": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen",
+          "link": "https://allafrica.com/stories/202612140297.html",
+          "description": "[Shabelle] Garowe, Somalia -- Puntland has rejected the arrival of migrants deported from Saudi Arabia and Yemen, saying the move was made without its approval or prior consultation with local immigration and security authorities.",
+          "pubDate": "Mon, 14 Dec 2026 10:40:51 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Rejects Arrival of Migrants Deported From Saudi Arabia and Yemen"
+        },
+        {
+          "title": "Culture Festival at the “Galileo Galilei” Italian School in Addis Ababa",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/14/culture-festival-at-the-galileo-galilei-italian-school-in-addis-ababa_b2136de2-8a93-44b1-80cf-7ab04a88e2c9.html",
+          "description": "(ANSA) - ROMA, 14 DIC - The Italian Embassy in Addis Ababa participated in the Culture Festival organized by the “Galileo Galilei” Italian School in Addis Ababa. A day dedicated to Ethiopia’s extraordinary ethnic and cultural diversity. Students and teachers gathered to celebrate unity in diversity, sharing the customs, traditions, and values of the country’s various ethnic communities through traditional clothing, dances, music, and many moments of joy. It was a special opportunity to learn about and appreciate Ethiopia’s rich cultural heritage and to celebrate what unites us, while at the sa",
+          "pubDate": "Mon, 14 Dec 2026 10:27:11 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Culture Festival at the “Galileo Galilei” Italian School in Addis Ababa"
+        },
+        {
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+          "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+          "pubDate": "Mon, 14 Dec 2026 05:18:43 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Somalia's national airline takes off again after 35 years on the ground"
+        },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
           "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
@@ -393,33 +501,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Hassan Sheikh Knew About the UAE for Years. Now It Is Useful"
-        },
-        {
-          "title": "AU Chief Urges African Leaders to Create More Opportunities for Young People",
-          "link": "https://hornobserver.com/articles/3808/AU-Chief-Urges-African-Leaders-to-Create-More-Opportunities-for-Young-People",
-          "description": "Speaking at the opening of the ninth Pan-African Youth Forum in Addis Ababa, Youssouf said that despite progress in education and technology, many young Africans still struggle to find employment, access financing and acquire the skills needed for today's job market. Marking 20 years since the adoption of the African Youth Charter, he urged governments to turn their commitments into action. Youssouf said Africa must invest in local industries rather than continue exporting raw materials, a practice he described as exporting jobs and wealth. He said the AU's 1 Million Next Level Initiative aims",
-          "pubDate": "Mon, 16 Nov 2026 15:09:49 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "AU Chief Urges African Leaders to Create More Opportunities for Young People"
-        },
-        {
-          "title": "From Abu Dhabi to Beledweyne: Sanbaloolshe Names Irro, Deni and Madobe in Opposition Alliance Claims",
-          "link": "https://hornobserver.com/articles/3803/From-Abu-Dhabi-to-Beledweyne-Sanbaloolshe-Names-Irro-Deni-and-Madobe-in-Opposition-Alliance-Claims",
-          "description": "On November 6, two prominent political figures arrived in Beledweyne accompanied by armed escorts, intensifying a confrontation over Hirshabelle's leadership. Abdifatah Hassan Afrah, the regional vice president, entered the city amid a dispute involving traditional elders, political figures and armed groups challenging the administration. Abdullahi Mohamed Ali Rage, widely known as Sanbaloolshe, a former director of Somalia's National Intelligence and Security Agency (NISA) and a federal lawmaker, arrived through Feerfeer near the Ethiopian border, accompanied by armed personnel and military v",
-          "pubDate": "Mon, 09 Nov 2026 12:15:18 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "From Abu Dhabi to Beledweyne: Sanbaloolshe Names Irro, Deni and Madobe in Opposition Alliance Claims"
-        },
-        {
-          "title": "Containing the New War in Northern Ethiopia",
-          "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
-          "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
-          "pubDate": "Thursday, October 15, 2026 - 11:12",
-          "source": "Crisis Group",
-          "lang": "en",
-          "titleIt": "Containing the New War in Northern Ethiopia"
         }
       ]
     },
@@ -612,6 +693,15 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
+          "title": "Sudan: Saf Air Defences Repel Suicide Drone Attack Targeting Khartoum Early Monday",
+          "link": "https://allafrica.com/stories/202612140320.html",
+          "description": "[SNA] Khartoum -- The General Command of the Armed Forces (SAF) announced that air defence systems intercepted a number of suicide drones targeting the city of Khartoum early Monday, causing damage and injuries among civilians.",
+          "pubDate": "Mon, 14 Dec 2026 10:48:29 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Saf Air Defences Repel Suicide Drone Attack Targeting Khartoum Early Monday"
+        },
+        {
           "title": "UNICEF: Record 8.7 Million People in South Sudan Face Severe Hunger as Food Crisis Set to Worsen in 2027",
           "link": "https://hornobserver.com/articles/3819/UNICEF-Record-87-Million-People-in-South-Sudan-Face-Severe-Hunger-as-Food-Crisis-Set-to-Worsen-in-2027",
           "description": "Without an immediate scale-up of humanitarian assistance and essential services, the coming months could see more families pushed into catastrophic hunger and more children exposed to life-threatening malnutrition and preventable deaths. This is the warning from the Food and Agriculture Organization of the United Nations (FAO), the United Nations Children's Fund (UNICEF) and the World Food Programme (WFP), issued today alongside the release of the latest Integrated Food Security Phase Classification (IPC) analysis. Between April and July 2027, about 8.7 million people are projected to face hig",
@@ -628,15 +718,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Mount Tabor Between War and Faith: At the Roots of the Encounter Between East and West"
-        },
-        {
-          "title": "South Sudan: Record 8.7 Million Face Severe Hunger As Famine Risk Looms in Five Counties",
-          "link": "https://allafrica.com/stories/202612110034.html",
-          "description": "[UN News] A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year's lean season, after dry spells and conflict wrecked this year's harvest, three UN agencies warned on Thursday.",
-          "pubDate": "Fri, 11 Dec 2026 04:49:22 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "South Sudan: Record 8.7 Million Face Severe Hunger As Famine Risk Looms in Five Counties"
         },
         {
           "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
