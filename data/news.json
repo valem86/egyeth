@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-16T06:00:25.454Z",
+  "generatedAt": "2026-12-16T17:20:26.720Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure",
+          "link": "https://allafrica.com/stories/202612160557.html",
+          "description": "[Shabelle] Doha -- Somalia's Minister of Public Works, Reconstruction and Housing, Ayub Ismail Yusuf, has met with Qatar's Minister of Municipality, Abdullah bin Hamad bin Abdullah Al Attiyah, in Doha to discuss strengthening cooperation between the two countries.",
+          "pubDate": "Wed, 16 Dec 2026 14:52:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure"
+        },
+        {
+          "title": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027",
+          "link": "https://allafrica.com/stories/202612160556.html",
+          "description": "[Shabelle] Mogadishu -- Uganda's military chief, Gen. Muhoozi Kainerugaba, has said his country plans to withdraw all its troops from Somalia by August 2027.",
+          "pubDate": "Wed, 16 Dec 2026 14:52:39 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027"
+        },
         {
           "title": "Egypt: New Agreements for 45 Technical Schools with Italian Partners",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/egypt-new-agreements-for-45-technical-schools-with-italian-partners_efb66227-746d-463b-9295-a41a2ece8559.html",
@@ -14,24 +32,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Egypt: New Agreements for 45 Technical Schools with Italian Partners"
-        },
-        {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
-        },
-        {
-          "title": "Sudan: War Child's President on Sudan - 'The Most Destroyed Place I Have Ever Seen'",
-          "link": "https://allafrica.com/stories/202612150403.html",
-          "description": "[allAfrica] Monrovia -- Following a three-week trip to Sudan, Samantha Nutt, President of War Child - an international charity that helps children living through armed conflict - described the country as \"the most destroyed place\" she has seen in her three decades of working in war zones. In this interview with allAfrica's Boakai Fofana, she said Khartoum, once a vibrant city like Cairo, full of traffic and markets, is now \"effectively a ghost town\".",
-          "pubDate": "Tue, 15 Dec 2026 12:10:32 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: War Child's President on Sudan - 'The Most Destroyed Place I Have Ever Seen'"
         },
         {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
@@ -147,13 +147,13 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
+          "title": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
+          "link": "https://allafrica.com/stories/202612160213.html",
+          "description": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
+          "pubDate": "Wed, 16 Dec 2026 09:15:17 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
+          "titleIt": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour"
         },
         {
           "title": "The Italian campaign against gender-based violence has concluded in Kenya",
@@ -181,15 +181,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
-          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
-          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
-          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
         },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
@@ -289,15 +280,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "AU Chief Urges African Leaders to Create More Opportunities for Young People"
-        },
-        {
-          "title": "Somalian Government must respect judicial independence and rule of law: UN experts",
-          "link": "https://hornobserver.com/articles/3805/Somalian-Government-must-respect-judicial-independence-and-rule-of-law-UN-experts",
-          "description": "\"We strongly condemn this blatant interference with the independence of the judiciary,\" the experts said. \"The unilateral dismissal of the Chief Justice by Presidential decree did not follow constitutional procedures, including approval by Parliament or a proposal from the Judicial Services Commission. His quick replacement, within days and without following legal procedures, undermines the rule of law.\" The unlawful removal of Chief Justice Ahmed occurred the night before the Supreme Court was due to rule on the constitutionality of recent measures extending the terms of the President and Par",
-          "pubDate": "Fri, 13 Nov 2026 18:24:36 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalian Government must respect judicial independence and rule of law: UN experts"
         }
       ]
     },
@@ -305,22 +287,58 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Taiwan: sindaco Taipei invoca dialogo con la Cina, basta tensioni tra forze armate nello Stretto (3)",
-          "link": "https://www.agenzianova.com/a/0/8139824/2026-12-16/taiwan-sindaco-taipei-invoca-dialogo-con-la-cina-basta-tensioni-tra-forze-armate-nello-stretto-3",
-          "description": "16 dic 06:27 - (Agenzia Nova) - Da Pechino, il portavoce dell'Ufficio per gli affari di Taiwan, Chen Binhua, ha ribadito che indipendenza e... (Res)",
-          "pubDate": "2026-12-16T06:27:08+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Taiwan: sindaco Taipei invoca dialogo con la Cina, basta tensioni tra forze armate nello Stretto (3)"
+          "title": "Amb. Bartoli: ‘Italy has invested in a special and strategic partnership with India’",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/amb.-bartoli-italy-has-invested-in-a-special-and-strategic-partnership-with_dc8611d8-4cb5-48e2-84f3-1aeed484193f.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “The Italian government has invested heavily in its relationship with India; since late 2024, the two prime ministers have adopted an action plan for a special and strategic partnership, which means it encompasses all fields.” This is explained by Italy’s Ambassador to India, Antonio Bartoli, who emphasizes that “this obviously ranges from the economy to defense, security, connectivity, the Mediterranean Corridor, energy, science, and innovation.” On this last point, Bartoli cites the example of an upcoming “Italian innovation center in India.” And then there is the iss",
+          "pubDate": "Wed, 16 Dec 2026 17:11:26 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Amb. Bartoli: ‘Italy has invested in a special and strategic partnership with India’"
         },
         {
-          "title": "Cina-Usa: Xi a Trump, mantenere relazioni costruttive e stabili, rispettando interessi reciproci",
-          "link": "https://www.agenzianova.com/a/0/8139811/2026-12-16/cina-usa-xi-a-trump-mantenere-relazioni-costruttive-e-stabili-rispettando-interessi-reciproci",
-          "description": "16 dic 05:52 - (Agenzia Nova) - Cina e Stati Uniti dovrebbero mantenere un \"rapporto costruttivo, strategico e stabile, rispettare i rispettivi... (Cip)",
-          "pubDate": "2026-12-16T05:52:45+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Usa: Xi a Trump, mantenere relazioni costruttive e stabili, rispettando interessi reciproci"
+          "title": "Tajani: “We hope Martina becomes FAO Director-General; we’re committed to it.”",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/tajani-we-hope-martina-becomes-fao-director-general-were-committed-to-it._a8009110-1ec2-45c3-9932-3b5a51c5a011.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “I hope that the FAO’s number two can become number one, given that we strongly support him. We want him as Director-General; we’re committed to this, we’ve already achieved substantial results, and we’ve collected a great many signatures in support, so we hope that Maurizio Martina can be the future leader of the FAO. This is a decision we made regarding the candidacy of Minister Lollobrigida and myself. And it seems to me that this proposal is gaining a great deal of support. We hope it will be enough to win. “We will not give up.” Foreign Minister Antonio Tajani made",
+          "pubDate": "Wed, 16 Dec 2026 16:35:23 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Tajani: “We hope Martina becomes FAO Director-General; we’re committed to it.”"
+        },
+        {
+          "title": "Ambassador Vattani: The strategic partnership between Italy and Japan is a working method",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/ambassador-vattani-the-strategic-partnership-between-italy-and-japan-is-a-working_eca9d7b2-5670-4cd3-9248-bd6b3d06d8b1.html",
+          "description": "(ANSA) - TOKYO, 16 DIC - The Special Strategic Partnership between Italy and Japan “is not merely the definition of a relationship between two nations: it is, in fact, a way of working.” This was stated to ANSA by Italy’s ambassador to Tokyo, Mario Vattani, on the occasion of the 100th anniversary of ICE, celebrated with a reception at the ambassador’s residence, pointing to the “Sistema Italia” as the tool for translating political understanding into concrete opportunities for businesses. Underpinning this approach is the Italy-Japan Action Plan, which identifies the sectors in which the two ",
+          "pubDate": "Wed, 16 Dec 2026 16:01:04 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Vattani: The strategic partnership between Italy and Japan is a working method"
+        },
+        {
+          "title": "Ambassador Giacalone: ‘Zimbabwe Offers Great Potential and Opportunities for Italy and Europe’",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/ambassador-giacalone-zimbabwe-offers-great-potential-and-opportunities-for-italy_961a02ca-7883-476f-9b3d-a8dad0385152.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “I believe there is a great deal of potential and many opportunities in Zimbabwe that our country and Europe can better capitalize on.” This was emphasized by Giuseppe Giacalone, Italy’s ambassador to Zimbabwe, on the sidelines of the Conference of Italian Ambassadors at the Farnesina. “In terms of promotion and commercial activity in the broadest sense, the agrifood sector truly offers interesting prospects for collaboration. In September, we hosted a business mission—the first in several years—which launched several pilot projects in this sector, particularly in tomat",
+          "pubDate": "Wed, 16 Dec 2026 14:31:22 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Giacalone: ‘Zimbabwe Offers Great Potential and Opportunities for Italy and Europe’"
+        },
+        {
+          "title": "At the Farnesina, the second day of the Conference of Ambassadors",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/at-the-farnesina-the-second-day-of-the-conference-of-ambassadors_ea63bd85-7a03-4bfe-af60-28d0285763d8.html",
+          "description": "(ANSA) - ROMA, 16 DIC - Work continues at the Farnesina on the 19th Conference of Italian Ambassadors around the world. Following yesterday’s official opening attended by President of the Republic Sergio Mattarella and Minister Antonio Tajani, today’s session with over 150 heads of Italian diplomatic missions concludes the first phase of the conference, before the delegation moves to Milan for the final two days, dedicated to exports and internationalization. This morning, the spotlight is on European security and bilateral relations, with a special focus on the strategic dialogue between Ital",
+          "pubDate": "Wed, 16 Dec 2026 12:44:38 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "At the Farnesina, the second day of the Conference of Ambassadors"
+        },
+        {
+          "title": "Ethiopia: Ethiopian Migrants Abused At Every Border",
+          "link": "https://allafrica.com/stories/202612160165.html",
+          "description": "[HRW] Trafficking, Torture, Unlawful Expulsions on 'Eastern Route:' Djibouti, Yemen, Saudi Arabia",
+          "pubDate": "Wed, 16 Dec 2026 06:41:29 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopian Migrants Abused At Every Border"
         },
         {
           "title": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’",
@@ -330,15 +348,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’"
-        },
-        {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
         },
         {
           "title": "Foreign Minister Cassese: ‘Talking about security and defense in Europe also means talking with the UK’",
@@ -375,24 +384,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
-          "link": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
-          "description": "Nigeria has emerged as the world's second deadliest conflict-hit country after Ukraine in 2026, according to global conflict monitor ACLED.",
-          "pubDate": "Mon, 14 Dec 2026 15:32:13 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Nigeria ranked second deadliest conflict-hit country in 2026: report"
-        },
-        {
-          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
-          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
-          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
-          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
         },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
@@ -474,202 +465,12 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Demolitions Public Land and the Test of Law - In Somalia's capital Mogadishu power has strong muscles intended to destroy most vulnerable"
-        },
-        {
-          "title": "Hassan Sheikh Knew About the UAE for Years. Now It Is Useful",
-          "link": "https://hornobserver.com/articles/3809/Hassan-Sheikh-Knew-About-the-UAE-for-Years-Now-It-Is-Useful",
-          "description": "On Tuesday, 17 November, the president of Somalia went on television and, as I heard it in Somali, said that a brother does not burn your house. Hassan Sheikh Mohamud told Somalis at home and abroad that the United Arab Emirates had signed port deals at Berbera, Bosaso and Kismayo without Mogadishu, built armed units that do not take orders from the state, and helped bring about Israel's recognition of Somaliland. He ended by saying that the Somalia of yesterday is not the Somalia of today. Anadolu Agency reported the accusations. Here is what does not fit. He has known about the UAE for years",
-          "pubDate": "Wed, 18 Nov 2026 12:40:58 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Hassan Sheikh Knew About the UAE for Years. Now It Is Useful"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
-        },
-        {
-          "title": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria",
-          "link": "https://thesun.ng/phycon-2026-attracts-over-6000-youths-awards-scholarships-grants/",
-          "source": "thesun.ng",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria"
-        },
-        {
-          "title": "Egypt Plans US$50 Million Battery Factory",
-          "link": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Plans US$50 Million Battery Factory"
-        },
-        {
-          "title": "Race for Next UN Secretary - General and Battle for its Future",
-          "link": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-          "source": "thenewsnigeria.com.ng",
-          "pubDate": "2026-12-13T16:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Race for Next UN Secretary - General and Battle for its Future"
-        },
-        {
-          "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
-          "link": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-13T03:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Who Owns The Riches Beneath The Oceans ? - Analysis"
-        },
-        {
-          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
-          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
-          "source": "businessghana.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "clevelandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
-          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "australiannews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
-        },
-        {
-          "title": "Mozambique Court Denies Scholar Expert Role",
-          "link": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Mozambique Court Denies Scholar Expert Role"
-        },
-        {
-          "title": "Ivorian Courts Jail Nine for Sextortion",
-          "link": "https://www.riotimesonline.com/ivory-coast-courts-jail-nine-sextortion/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ivorian Courts Jail Nine for Sextortion"
-        },
-        {
-          "title": "Pretoria Regulator Eyes WhatsApp and Netflix",
-          "link": "https://www.riotimesonline.com/south-africa-regulator-whatsapp-netflix-inquiry/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Pretoria Regulator Eyes WhatsApp and Netflix"
-        },
-        {
-          "title": "Burkina Faso Quits Mining Transparency Pact",
-          "link": "https://www.riotimesonline.com/burkina-faso-quits-eiti-mining-transparency/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Burkina Faso Quits Mining Transparency Pact"
-        },
-        {
-          "title": "Kenya has learned many lessons on nuclear energy from 60 countries",
-          "link": "https://www.standardmedia.co.ke/opinion/article/2001563877/kenya-has-learned-many-lessons-on-nuclear-energy-from-60-countries",
-          "source": "standardmedia.co.ke",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Kenya has learned many lessons on nuclear energy from 60 countries"
-        },
-        {
-          "title": "Eight new books for the summer holidays , from fact to fiction | Mandurah Mail",
-          "link": "https://www.mandurahmail.com.au/story/9404883/eight-new-books-for-the-summer-holidays-from-fact-to-fiction/",
-          "source": "mandurahmail.com.au",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Eight new books for the summer holidays , from fact to fiction | Mandurah Mail"
-        },
-        {
-          "title": "Global press freedom crackdown threatens tourism stability and traveler trust",
-          "link": "https://eturbonews.com/press-freedom-crackdown-threatens-global-tourism/",
-          "source": "eturbonews.com",
-          "pubDate": "2026-12-08T17:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Global press freedom crackdown threatens tourism stability and traveler trust"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
