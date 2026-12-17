@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-17T05:59:33.715Z",
+  "generatedAt": "2026-12-17T13:16:10.767Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa",
+          "link": "https://allafrica.com/stories/202612170357.html",
+          "description": "[Shabelle] Baidoa -- The South West State administration's Ministry of Humanitarian Affairs and Disaster Management has condemned what it described as looting by Al-Shabaab militants in Baidoa, particularly at a health facility operated by aid organisation World Vision International.",
+          "pubDate": "Thu, 17 Dec 2026 11:56:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa"
+        },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
@@ -23,15 +32,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure",
-          "link": "https://allafrica.com/stories/202612160557.html",
-          "description": "[Shabelle] Doha -- Somalia's Minister of Public Works, Reconstruction and Housing, Ayub Ismail Yusuf, has met with Qatar's Minister of Municipality, Abdullah bin Hamad bin Abdullah Al Attiyah, in Doha to discuss strengthening cooperation between the two countries.",
-          "pubDate": "Wed, 16 Dec 2026 14:52:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure"
         },
         {
           "title": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027",
@@ -165,13 +165,40 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
-          "link": "https://allafrica.com/stories/202612170071.html",
-          "description": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
-          "pubDate": "Thu, 17 Dec 2026 05:10:23 GMT",
+          "title": "South Africa: Kenya, Nigeria 'Missed Opportunity' to Defend South Africa at Trump's G20",
+          "link": "https://allafrica.com/stories/202612170384.html",
+          "description": "[DW] South Africa has expressed disappointment with Kenya and Nigeria for failing to speak out against its exclusion from the G20 summit hosted by the United States amid ongoing diplomatic tensions between Pretoria and Washington.",
+          "pubDate": "Thu, 17 Dec 2026 12:34:10 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ"
+          "titleIt": "South Africa: Kenya, Nigeria 'Missed Opportunity' to Defend South Africa at Trump's G20"
+        },
+        {
+          "title": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa",
+          "link": "https://allafrica.com/stories/202612170357.html",
+          "description": "[Shabelle] Baidoa -- The South West State administration's Ministry of Humanitarian Affairs and Disaster Management has condemned what it described as looting by Al-Shabaab militants in Baidoa, particularly at a health facility operated by aid organisation World Vision International.",
+          "pubDate": "Thu, 17 Dec 2026 11:56:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa"
+        },
+        {
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "description": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+          "pubDate": "Thu, 17 Dec 2026 11:22:57 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Seven missing after fire breaks out on tanker off Djibouti's coast"
+        },
+        {
+          "title": "Somalia: Israel Lists Somaliland As Eligible for Online Tourist Visas",
+          "link": "https://allafrica.com/stories/202612170290.html",
+          "description": "[Horn Diplomat] Hargeisa -- Somaliland citizens can apply online for Israeli tourist visas under an expanded electronic visa programme, according to a notice from Israel's embassy in Singapore.",
+          "pubDate": "Thu, 17 Dec 2026 11:13:10 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Israel Lists Somaliland As Eligible for Online Tourist Visas"
         },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
@@ -190,15 +217,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
-          "link": "https://allafrica.com/stories/202612160213.html",
-          "description": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
-          "pubDate": "Wed, 16 Dec 2026 09:15:17 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour"
         },
         {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
@@ -273,42 +291,6 @@
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         },
         {
-          "title": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd",
-          "link": "https://www.eurasiareview.com/06122026-somalia-a-misunderstood-statecraft-or-misunderstood-federalism-oped/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-06T04:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd"
-        },
-        {
-          "title": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation",
-          "link": "https://kenya-today.com/report-beijings-diplomatic-leverage-prompts-papua-new-guinea-to-close-taiwan-office-sparking-trade-retaliation-35846/",
-          "source": "kenya-today.com",
-          "pubDate": "2026-11-30T21:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation"
-        },
-        {
-          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
-          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
-          "source": "wardheernews.com",
-          "pubDate": "2026-11-28T22:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
-        },
-        {
-          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
-          "link": "https://www.middleeasteye.net/news/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-kushner-uae-book",
-          "source": "middleeasteye.net",
-          "pubDate": "2026-11-27T00:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
-        },
-        {
           "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
           "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
           "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
@@ -316,15 +298,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
-        },
-        {
-          "title": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis",
-          "link": "https://www.eurasiareview.com/24112026-the-erosion-of-institutional-memory-and-the-crisis-of-governance-in-somalia-and-puntland-analysis/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-11-24T07:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis"
         },
         {
           "title": "Somalia, Uganda Agree to Step Up Fight Against Al-Shabaab as Troop Withdrawal Begins",
@@ -343,6 +316,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Demolitions Public Land and the Test of Law - In Somalia's capital Mogadishu power has strong muscles intended to destroy most vulnerable"
+        },
+        {
+          "title": "Hassan Sheikh Knew About the UAE for Years. Now It Is Useful",
+          "link": "https://hornobserver.com/articles/3809/Hassan-Sheikh-Knew-About-the-UAE-for-Years-Now-It-Is-Useful",
+          "description": "On Tuesday, 17 November, the president of Somalia went on television and, as I heard it in Somali, said that a brother does not burn your house. Hassan Sheikh Mohamud told Somalis at home and abroad that the United Arab Emirates had signed port deals at Berbera, Bosaso and Kismayo without Mogadishu, built armed units that do not take orders from the state, and helped bring about Israel's recognition of Somaliland. He ended by saying that the Somalia of yesterday is not the Somalia of today. Anadolu Agency reported the accusations. Here is what does not fit. He has known about the UAE for years",
+          "pubDate": "Wed, 18 Nov 2026 12:40:58 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Hassan Sheikh Knew About the UAE for Years. Now It Is Useful"
+        },
+        {
+          "title": "AU Chief Urges African Leaders to Create More Opportunities for Young People",
+          "link": "https://hornobserver.com/articles/3808/AU-Chief-Urges-African-Leaders-to-Create-More-Opportunities-for-Young-People",
+          "description": "Speaking at the opening of the ninth Pan-African Youth Forum in Addis Ababa, Youssouf said that despite progress in education and technology, many young Africans still struggle to find employment, access financing and acquire the skills needed for today's job market. Marking 20 years since the adoption of the African Youth Charter, he urged governments to turn their commitments into action. Youssouf said Africa must invest in local industries rather than continue exporting raw materials, a practice he described as exporting jobs and wealth. He said the AU's 1 Million Next Level Initiative aims",
+          "pubDate": "Mon, 16 Nov 2026 15:09:49 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "AU Chief Urges African Leaders to Create More Opportunities for Young People"
         }
       ]
     },
@@ -350,13 +341,40 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Ue: il 21 gennaio vertice sul bilancio e sugli aiuti a Kiev, Costa rivendica l'unita' europea al G20 (2)",
-          "link": "https://www.agenzianova.com/a/0/8144684/2026-12-17/ue-il-21-gennaio-vertice-sul-bilancio-e-sugli-aiuti-a-kiev-costa-rivendica-l-unita-europea-al-g20-2",
-          "description": "17 dic 06:38 - (Agenzia Nova) - Il confronto sulle risorse da destinare alle politiche tradizionali dell'Unione e alle nuove priorita' strategiche... (Beb)",
-          "pubDate": "2026-12-17T06:38:50+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Ue: il 21 gennaio vertice sul bilancio e sugli aiuti a Kiev, Costa rivendica l'unita' europea al G20 (2)"
+          "title": "South Africa: Kenya, Nigeria 'Missed Opportunity' to Defend South Africa at Trump's G20",
+          "link": "https://allafrica.com/stories/202612170384.html",
+          "description": "[DW] South Africa has expressed disappointment with Kenya and Nigeria for failing to speak out against its exclusion from the G20 summit hosted by the United States amid ongoing diplomatic tensions between Pretoria and Washington.",
+          "pubDate": "Thu, 17 Dec 2026 12:34:10 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "South Africa: Kenya, Nigeria 'Missed Opportunity' to Defend South Africa at Trump's G20"
+        },
+        {
+          "title": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa",
+          "link": "https://allafrica.com/stories/202612170357.html",
+          "description": "[Shabelle] Baidoa -- The South West State administration's Ministry of Humanitarian Affairs and Disaster Management has condemned what it described as looting by Al-Shabaab militants in Baidoa, particularly at a health facility operated by aid organisation World Vision International.",
+          "pubDate": "Thu, 17 Dec 2026 11:56:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: South West State Condemns Reported Looting of World Vision Facility in Baidoa"
+        },
+        {
+          "title": "East Africa: Ethiopia Absent As Sudan Assumes Eastern Africa Standby Force Chairmanship After Nearly 11-Year Summit Hiatus",
+          "link": "https://allafrica.com/stories/202612170331.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia was absent from the latest summit of the Eastern Africa Standby Force (EASF), despite being a founding member and host of the regional security body's Force Headquarters in Addis Abeba, as Sudan assumed the rotating chairmanship amid escalating tensions between the two neighbors over the conflict in Sudan.",
+          "pubDate": "Thu, 17 Dec 2026 11:41:32 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "East Africa: Ethiopia Absent As Sudan Assumes Eastern Africa Standby Force Chairmanship After Nearly 11-Year Summit Hiatus"
+        },
+        {
+          "title": "MINUSCA reaffirms commitment to peace and stability in Central African Republic",
+          "link": "http://www.africanews.com/2026/12/17/minusca-reaffirms-commitment-to-peace-and-stability-in-central-african-republic/",
+          "description": "He also outlined MINUSCA's main priorities, which include supporting security and the protection of civilians, extending state authority across the country, and advancing the implementation of the Political Agreement for Peace and Reconciliation (APPR-RCA) and the Luanda Roadmap.",
+          "pubDate": "Thu, 17 Dec 2026 11:18:55 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "MINUSCA reaffirms commitment to peace and stability in Central African Republic"
         },
         {
           "title": "East Africa: Eritrea's Freedom - the Missing Key to Peace in the Horn of Africa",
@@ -366,15 +384,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "East Africa: Eritrea's Freedom - the Missing Key to Peace in the Horn of Africa"
-        },
-        {
-          "title": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
-          "link": "https://allafrica.com/stories/202612170071.html",
-          "description": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
-          "pubDate": "Thu, 17 Dec 2026 05:10:23 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ"
         },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
@@ -440,33 +449,6 @@
           "titleIt": "At the Farnesina, the second day of the Conference of Ambassadors"
         },
         {
-          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
-          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
-          "source": "africa-newsroom.com",
-          "pubDate": "2026-12-16T07:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
-        },
-        {
-          "title": "Ethiopia: Ethiopian Migrants Abused At Every Border",
-          "link": "https://allafrica.com/stories/202612160165.html",
-          "description": "[HRW] Trafficking, Torture, Unlawful Expulsions on 'Eastern Route:' Djibouti, Yemen, Saudi Arabia",
-          "pubDate": "Wed, 16 Dec 2026 06:41:29 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Ethiopian Migrants Abused At Every Border"
-        },
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
-        },
-        {
           "title": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/amb.-cortese-the-italian-community-in-brazil-is-a-fantastic-foreign-policy-asset_03c7a790-b39a-4f70-8ef1-b3d1f1510848.html",
           "description": "(ANSA) - ROMA, 15 DIC - “The Italian community in Brazil is a fantastic foreign policy asset.” This was emphasized by Alessandro Cortese, Italy’s ambassador to Brazil, on the sidelines of the Conference of Ambassadors at the Farnesina. “There are 32 million people of Italian descent and one million people with Italian passports. This fosters a climate of goodwill—both from Brazilians toward us and from us toward Brazilians—especially those from the Italian regions. At the same time, it is a source of many opportunities, because when we talk about the EU-Mercosur agreement, there is an audience",
@@ -474,15 +456,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’"
-        },
-        {
-          "title": "Foreign Minister Cassese: ‘Talking about security and defense in Europe also means talking with the UK’",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/foreign-minister-cassese-talking-about-security-and-defense-in-europe-also_273ae079-ca02-477b-9e3e-9255ce6c9058.html",
-          "description": "(ANSA) - ROMA, 15 DIC - “This is a very important moment in which a debate has reopened on the need to reflect on the United Kingdom’s perspective within Europe. And regardless of whatever outcome may arise, the very fact of raising this issue again and engaging in strategic reflection is very important.” Italy’s Ambassador to London, Fabio Cassese, emphasized this to ANSA on the sidelines of the annual Conference of Ambassadors currently underway at the Farnesina. Cassese noted that the dialogue that has begun has already yielded “concrete results” because, he explained, “the summit that conc",
-          "pubDate": "Tue, 15 Dec 2026 13:51:40 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Foreign Minister Cassese: ‘Talking about security and defense in Europe also means talking with the UK’"
         },
         {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
@@ -503,31 +476,49 @@
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
         },
         {
-          "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
-          "link": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
-          "source": "wtop.com",
-          "pubDate": "2026-12-14T17:45:00Z",
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "description": "",
-          "titleIt": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News"
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
         },
         {
-          "title": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation",
-          "link": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "source": "oklahomastar.com",
-          "pubDate": "2026-12-13T16:45:00Z",
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "description": "",
-          "titleIt": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation"
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
         },
         {
-          "title": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation",
-          "link": "http://www.austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "source": "austinglobe.com",
-          "pubDate": "2026-12-13T16:45:00Z",
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "description": "",
-          "titleIt": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation"
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
+        },
+        {
+          "title": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash",
+          "link": "https://hornobserver.com/articles/3816/Somalia-Loses-13-Lives-in-Fatal-Bell-412-Helicopter-Crash",
+          "description": "The aircraft, registered as SAF-348, departed Baidoa Airport at 4:10 p.m. East Africa Time (EAT), according to the Somali Civil Aviation Authority (SCAA). Its destination was the Somali capital, where the helicopter was expected to complete its journey. The aviation authority said the pilot contacted air traffic control during the flight and reported an engine-related technical malfunction. Communication with the aircraft was lost at approximately 4:20 p.m., just 10 minutes after take-off. The helicopter subsequently went down in an area east of Baidoa. The Ministry of Defence confirmed that n",
+          "pubDate": "Fri, 11 Dec 2026 23:18:15 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash"
         }
       ]
     },
@@ -538,6 +529,15 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "East Africa: Ethiopia Absent As Sudan Assumes Eastern Africa Standby Force Chairmanship After Nearly 11-Year Summit Hiatus",
+          "link": "https://allafrica.com/stories/202612170331.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia was absent from the latest summit of the Eastern Africa Standby Force (EASF), despite being a founding member and host of the regional security body's Force Headquarters in Addis Abeba, as Sudan assumed the rotating chairmanship amid escalating tensions between the two neighbors over the conflict in Sudan.",
+          "pubDate": "Thu, 17 Dec 2026 11:41:32 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "East Africa: Ethiopia Absent As Sudan Assumes Eastern Africa Standby Force Chairmanship After Nearly 11-Year Summit Hiatus"
+        },
         {
           "title": "Egypt: New Agreements for 45 Technical Schools with Italian Partners",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/egypt-new-agreements-for-45-technical-schools-with-italian-partners_efb66227-746d-463b-9295-a41a2ece8559.html",
@@ -564,60 +564,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
-        },
-        {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
-        },
-        {
-          "title": "Egypt Regions and Provinces Explained",
-          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Regions and Provinces Explained"
-        },
-        {
-          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
-          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
-        },
-        {
-          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
-          "link": "https://allafrica.com/stories/202611100043.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-10T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
-        },
-        {
-          "title": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
-          "link": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia",
-          "source": "aljazeera.com",
-          "pubDate": "2026-11-03T11:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia"
         }
       ]
     }
