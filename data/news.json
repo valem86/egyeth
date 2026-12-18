@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:41:26.690Z",
+  "generatedAt": "2026-12-18T05:31:19.225Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,13 +7,13 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Gaza: Board of Peace annuncia accordo con Egitto per polizia civile, 300 mila palestinesi candidati",
-          "link": "https://www.agenzianova.com/a/0/8149124/2026-12-17/gaza-board-of-peace-annuncia-accordo-con-egitto-per-polizia-civile-300-mila-palestinesi-candidati",
-          "description": "17 dic 22:25 - (Agenzia Nova) - Quasi 300 mila palestinesi hanno presentato domanda per entrare a far parte della nuova forza di polizia civile... (Was)",
-          "pubDate": "2026-12-17T22:25:05+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Gaza: Board of Peace annuncia accordo con Egitto per polizia civile, 300 mila palestinesi candidati"
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+          "pubDate": "Fri, 18 Dec 2026 02:02:10 GMT",
+          "source": "BBC World",
+          "lang": "en",
+          "titleIt": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -327,28 +327,46 @@
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         },
         {
-          "title": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd",
-          "link": "https://www.eurasiareview.com/06122026-somalia-a-misunderstood-statecraft-or-misunderstood-federalism-oped/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-06T04:15:00Z",
+          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
+          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
+          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
+          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd"
-        },
-        {
-          "title": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation",
-          "link": "https://kenya-today.com/report-beijings-diplomatic-leverage-prompts-papua-new-guinea-to-close-taiwan-office-sparking-trade-retaliation-35846/",
-          "source": "kenya-today.com",
-          "pubDate": "2026-11-30T21:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation"
+          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Nigeria: NNPC Must Publish Bids, Valuation, Terms of Refineries Deal - Atiku",
+          "link": "https://allafrica.com/stories/202612180048.html",
+          "description": "[This Day] Former Vice President Atiku Abubakar yesterday demanded the publication of bidding documents, independent asset valuations and commercial terms of the agreement granting the Sanjiang-New Future Consortium a 51 per cent stake in the Port Harcourt and Warri refineries, insisting that Nigerians must know the value of the national assets and what the country stands to gain from the transaction.",
+          "pubDate": "Fri, 18 Dec 2026 04:49:50 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Nigeria: NNPC Must Publish Bids, Valuation, Terms of Refineries Deal - Atiku"
+        },
+        {
+          "title": "Taiwan-Cina: accordo sulla sicurezza dei voli attorno al nuovo aeroporto di Xiamen (2)",
+          "link": "https://www.agenzianova.com/a/0/8149159/2026-12-18/taiwan-cina-accordo-sulla-sicurezza-dei-voli-attorno-al-nuovo-aeroporto-di-xiamen-2",
+          "description": "18 dic 04:47 - (Agenzia Nova) - Taipei ha accolto positivamente la disponibilita' delle autorita' cinesi per il controllo del traffico aereo... (Res)",
+          "pubDate": "2026-12-18T04:47:46+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Taiwan-Cina: accordo sulla sicurezza dei voli attorno al nuovo aeroporto di Xiamen (2)"
+        },
+        {
+          "title": "Taiwan-Cina: accordo sulla sicurezza dei voli attorno al nuovo aeroporto di Xiamen",
+          "link": "https://www.agenzianova.com/a/0/8149158/2026-12-18/taiwan-cina-accordo-sulla-sicurezza-dei-voli-attorno-al-nuovo-aeroporto-di-xiamen",
+          "description": "18 dic 04:47 - (Agenzia Nova) - Taiwan ha raggiunto un accordo con la Cina per garantire la sicurezza del traffico aereo nell'area del nuovo... (Res)",
+          "pubDate": "2026-12-18T04:47:46+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Taiwan-Cina: accordo sulla sicurezza dei voli attorno al nuovo aeroporto di Xiamen"
+        },
         {
           "title": "Russian-Linked Military Base Attacked in Mali's Gao",
           "link": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao",
@@ -501,33 +519,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Ambassador Giacalone: ‘Zimbabwe Offers Great Potential and Opportunities for Italy and Europe’"
-        },
-        {
-          "title": "At the Farnesina, the second day of the Conference of Ambassadors",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/at-the-farnesina-the-second-day-of-the-conference-of-ambassadors_ea63bd85-7a03-4bfe-af60-28d0285763d8.html",
-          "description": "(ANSA) - ROMA, 16 DIC - Work continues at the Farnesina on the 19th Conference of Italian Ambassadors around the world. Following yesterday’s official opening attended by President of the Republic Sergio Mattarella and Minister Antonio Tajani, today’s session with over 150 heads of Italian diplomatic missions concludes the first phase of the conference, before the delegation moves to Milan for the final two days, dedicated to exports and internationalization. This morning, the spotlight is on European security and bilateral relations, with a special focus on the strategic dialogue between Ital",
-          "pubDate": "Wed, 16 Dec 2026 12:44:38 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "At the Farnesina, the second day of the Conference of Ambassadors"
-        },
-        {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
-        },
-        {
-          "title": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha",
-          "link": "https://hornobserver.com/articles/3823/Somalia-Qatar-Discuss-Infrastructure-Cooperation-in-Doha",
-          "description": "The meeting focused on opportunities to expand cooperation between Somalia and Qatar, particularly through exchanging technical expertise and experience in urban planning, municipal administration and infrastructure development. The discussions also addressed the potential for broader partnerships to support Somalia's reconstruction priorities and sustainable development objectives. Minister Ayub Ismail Yusuf described the discussions as part of continuing efforts to strengthen relations between the two countries. The Somali minister also welcomed the continued development of relations between",
-          "pubDate": "Mon, 14 Dec 2026 20:58:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
         }
       ]
     },
@@ -539,13 +530,13 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Gaza: Board of Peace annuncia accordo con Egitto per polizia civile, 300 mila palestinesi candidati",
-          "link": "https://www.agenzianova.com/a/0/8149124/2026-12-17/gaza-board-of-peace-annuncia-accordo-con-egitto-per-polizia-civile-300-mila-palestinesi-candidati",
-          "description": "17 dic 22:25 - (Agenzia Nova) - Quasi 300 mila palestinesi hanno presentato domanda per entrare a far parte della nuova forza di polizia civile... (Was)",
-          "pubDate": "2026-12-17T22:25:05+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Gaza: Board of Peace annuncia accordo con Egitto per polizia civile, 300 mila palestinesi candidati"
+          "title": "Sudan: Impasse Over UN Chief Candidate Centers On Questions Over UAE's Role in Sudan That Won't Go Away",
+          "link": "https://allafrica.com/stories/202612180038.html",
+          "description": "[The Conversation Africa] The United Nations was poised for a watershed moment. The scramble to replace outgoing secretary-general António Guterres, whose second and final term ends on Dec. 31, 2026, had thrown up a leading candidate that, if confirmed, would become the 81-year-old organization's inaugural female chief - and the first of Palestinian descent.",
+          "pubDate": "Fri, 18 Dec 2026 04:45:15 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Impasse Over UN Chief Candidate Centers On Questions Over UAE's Role in Sudan That Won't Go Away"
         },
         {
           "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
