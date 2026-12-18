@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:59:52.553Z",
+  "generatedAt": "2026-12-18T23:45:59.537Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,15 +32,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Five countries first to receive cash from UN loss and damage climate fund"
         },
         {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
@@ -350,6 +341,15 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
+          "link": "https://allafrica.com/stories/202612180442.html",
+          "description": "[State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state, 47 ministers from 30 African countries, and executives from 101 U.S. companies and 500 African companies.",
+          "pubDate": "Fri, 18 Dec 2026 19:18:44 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
+        },
+        {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
           "link": "https://allafrica.com/stories/202612180397.html",
           "description": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
@@ -411,15 +411,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Five countries first to receive cash from UN loss and damage climate fund"
         },
         {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
@@ -533,17 +524,7 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Egitto-Italia: incontro tra ministri Esteri a Berlino, focus su energia, Iran, Libia e Sudan (2)",
-          "link": "https://www.agenzianova.com/a/0/8153750/2026-12-18/egitto-italia-incontro-tra-ministri-esteri-a-berlino-focus-su-energia-iran-libia-e-sudan-2",
-          "description": "18 dic 19:27 - (Agenzia Nova) - Al centro del colloquio vi sono stati anche i principali dossier regionali, a partire dalla crisi iraniana.... (Cae)",
-          "pubDate": "2026-12-18T19:27:12+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto-Italia: incontro tra ministri Esteri a Berlino, focus su energia, Iran, Libia e Sudan (2)"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
