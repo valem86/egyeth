@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-19T05:21:18.878Z",
+  "generatedAt": "2026-12-19T12:20:19.866Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "US says thousands of Somali refugees could be deported"
+        },
         {
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
@@ -14,15 +23,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
-        },
-        {
-          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
-          "link": "https://allafrica.com/stories/202612180310.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
-          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -174,31 +174,22 @@
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
         },
         {
-          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
-          "link": "https://allafrica.com/stories/202612180310.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
-          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
+          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
+          "link": "https://allafrica.com/stories/202612180407.html",
+          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
+          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
+          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
         },
         {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
-        },
-        {
-          "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
-          "link": "https://allafrica.com/stories/202612180227.html",
-          "description": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race, with 68% support. But Infotrak's poll verification tool flagged it as fake, and we found no record of the poll.",
-          "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak"
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -334,6 +325,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
+        },
+        {
+          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
+          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
+          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
+          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
         }
       ]
     },
@@ -350,6 +350,24 @@
           "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
         },
         {
+          "title": "Africa: They Need a Runway",
+          "link": "https://allafrica.com/stories/202612180416.html",
+          "description": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm, World Knits, will receive USD 95 million in upgrades and a 100 MW solar installation. A Mauritian lender, Loinette Capital, secured USD 20 million to finance equipment for SMEs across Africa.",
+          "pubDate": "Fri, 18 Dec 2026 16:20:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: They Need a Runway"
+        },
+        {
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
+        },
+        {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
           "link": "https://allafrica.com/stories/202612180397.html",
           "description": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
@@ -359,24 +377,6 @@
           "titleIt": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027"
         },
         {
-          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
-          "link": "https://allafrica.com/stories/202612180310.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
-          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
-        },
-        {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
-        },
-        {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/18/varricchio-ai-and-microchips-are-a-new-battlegroundwe-need-rules_39309e79-eb23-4ea6-88bc-dd79775c9d3a.html",
           "description": "(ANSA) - MILANO, 18 DIC - “Artificial intelligence and microchips are the new battleground—though I don’t necessarily mean a conflict. What is being done? We need rules.” This was stated by Armando Varricchio, Special Envoy of the Minister of Foreign Affairs for Innovation and New Technologies, speaking at the “Diplomacy, Innovation, and Finance” session at Borsa Italiana in Milan, part of the Conference of Italian Ambassadors organized by the Ministry of Foreign Affairs. “Rules are extremely important; today we talk about this constantly: rules governing the operation of artificial intelligen",
@@ -384,15 +384,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’"
-        },
-        {
-          "title": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise",
-          "link": "https://allafrica.com/stories/202612180133.html",
-          "description": "[Nyasa Times] Malawi has not signed any agreement with Zimbabwe to buy 800,000 litres of fuel a day, Energy Minister Jean Mathanga has said. Talks are at an early stage, focused on securing access to Zimbabwe's fuel importation system.",
-          "pubDate": "Fri, 18 Dec 2026 06:21:01 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise"
         },
         {
           "title": "Russian-Linked Military Base Attacked in Mali's Gao",
@@ -519,6 +510,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
@@ -537,15 +537,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
-        },
-        {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
         },
         {
           "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
