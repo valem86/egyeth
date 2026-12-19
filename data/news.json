@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:45:59.537Z",
+  "generatedAt": "2026-12-19T05:21:18.878Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -155,6 +155,15 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
         {
           "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
           "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
@@ -325,15 +334,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
-          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
-          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
-          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
         }
       ]
     },
