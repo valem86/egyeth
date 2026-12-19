@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-19T12:20:19.866Z",
+  "generatedAt": "2026-12-19T18:30:47.126Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "US moves to deport more than 4,400 Somali refugees",
+          "link": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/",
+          "description": "The move allows the Department of Homeland Security to begin removal proceedings. It does not mean all those affected have already received deportation orders.",
+          "pubDate": "Sat, 19 Dec 2026 14:30:00 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "US moves to deport more than 4,400 Somali refugees"
+        },
         {
           "title": "US says thousands of Somali refugees could be deported",
           "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
@@ -23,6 +32,15 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
+        },
+        {
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -174,22 +192,31 @@
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
         },
         {
-          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
-          "link": "https://allafrica.com/stories/202612180407.html",
-          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
-          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
+        },
+        {
+          "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
+          "link": "https://allafrica.com/stories/202612180227.html",
+          "description": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race, with 68% support. But Infotrak's poll verification tool flagged it as fake, and we found no record of the poll.",
+          "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -325,15 +352,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
-          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
-          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
-          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
         }
       ]
     },
@@ -359,15 +377,6 @@
           "titleIt": "Africa: They Need a Runway"
         },
         {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
-        },
-        {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
           "link": "https://allafrica.com/stories/202612180397.html",
           "description": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
@@ -375,6 +384,24 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027"
+        },
+        {
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
+        },
+        {
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
         },
         {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
@@ -438,15 +465,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Tajani Signs Memorandum of Understanding with Confapi on Training and the Internationalization of SMEs"
-        },
-        {
-          "title": "MINUSCA reaffirms commitment to peace and stability in Central African Republic",
-          "link": "http://www.africanews.com/2026/12/17/minusca-reaffirms-commitment-to-peace-and-stability-in-central-african-republic/",
-          "description": "He also outlined MINUSCA's main priorities, which include supporting security and the protection of civilians, extending state authority across the country, and advancing the implementation of the Political Agreement for Peace and Reconciliation (APPR-RCA) and the Luanda Roadmap.",
-          "pubDate": "Thu, 17 Dec 2026 11:18:55 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "MINUSCA reaffirms commitment to peace and stability in Central African Republic"
         },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
@@ -524,7 +542,17 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica",
+          "link": "https://www.agenzianova.com/a/0/8155042/2026-12-19/egitto-banca-africana-di-sviluppo-approva-prestito-per-rafforzare-resilienza-economica",
+          "description": "19 dic 18:31 - (Agenzia Nova) - Il Consiglio di amministrazione del Gruppo della Banca africana di sviluppo (AfDB) ha approvato un prestito... (Cae)",
+          "pubDate": "2026-12-19T18:31:03+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
@@ -537,6 +565,15 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
+        },
+        {
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
         },
         {
           "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
