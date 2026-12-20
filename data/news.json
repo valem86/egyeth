@@ -1,29 +1,11 @@
 {
-  "generatedAt": "2026-12-20T05:10:49.269Z",
+  "generatedAt": "2026-12-20T12:28:15.636Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
-        {
-          "title": "Business news: Egitto, spesa per importazioni di Gnl sale del 50 per cento a 13,2 miliardi di dollari",
-          "link": "https://www.agenzianova.com/a/0/8151782/2026-12-20/business-news-egitto-spesa-per-importazioni-di-gnl-sale-del-50-per-cento-a-13-2-miliardi-di-dollari",
-          "description": "20 dic 05:00 - (Agenzia Nova) - Il valore delle importazioni egiziane di gas naturale liquefatto (Gnl) dovrebbe raggiungere i 13,2 miliardi... (Cae)",
-          "pubDate": "2026-12-20T05:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Egitto, spesa per importazioni di Gnl sale del 50 per cento a 13,2 miliardi di dollari"
-        },
-        {
-          "title": "Business news: Egitto, intesa con sette societa' estere per 14 pozzi di petrolio e gas",
-          "link": "https://www.agenzianova.com/a/0/8151507/2026-12-20/business-news-egitto-intesa-con-sette-societa-estere-per-14-pozzi-di-petrolio-e-gas",
-          "description": "20 dic 02:00 - (Agenzia Nova) - Il ministero egiziano del Petrolio ha raggiunto un'intesa con sette societa' straniere, tra cui Eni, per perforare... (Cae)",
-          "pubDate": "2026-12-20T02:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Egitto, intesa con sette societa' estere per 14 pozzi di petrolio e gas"
-        },
         {
           "title": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu",
           "link": "https://hornobserver.com/articles/3833/Somali-President-Inaugurates-Rebuilt-26-June-Road-in-Mogadishu",
@@ -192,20 +174,20 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Business news: Emirati siglano accordo da 11 milioni di dollari con agenzia Onu affari umanitari",
-          "link": "https://www.agenzianova.com/a/0/8151515/2026-12-20/business-news-emirati-siglano-accordo-da-11-milioni-di-dollari-con-agenzia-onu-affari-umanitari",
-          "description": "20 dic 03:00 - (Agenzia Nova) - L'Agenzia degli aiuti degli Emirati Arabi Uniti ha siglato un accordo con l'Ufficio delle Nazioni Unite per... (Res)",
-          "pubDate": "2026-12-20T03:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Emirati siglano accordo da 11 milioni di dollari con agenzia Onu affari umanitari"
+          "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+          "link": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
+          "description": "Military reinforcements from the Sudan Shield Forces arrived in Gedaref on Saturday days after a reported RSF drone strike on the city on the border with Ethiopia.",
+          "pubDate": "Sun, 20 Dec 2026 09:25:33 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
         },
         {
           "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
           "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
           "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
           "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "source": "BBC World",
+          "source": "BBC Africa",
           "lang": "en",
           "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
         },
@@ -228,6 +210,24 @@
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
         },
         {
+          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
+          "link": "https://allafrica.com/stories/202612180407.html",
+          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
+          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
+        },
+        {
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
+        },
+        {
           "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
           "link": "https://allafrica.com/stories/202612180310.html",
           "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
@@ -235,24 +235,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
-        },
-        {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
-        },
-        {
-          "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
-          "link": "https://allafrica.com/stories/202612180227.html",
-          "description": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race, with 68% support. But Infotrak's poll verification tool flagged it as fake, and we found no record of the poll.",
-          "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -377,40 +359,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: Nigeria, concluso accordo con consorzio cinese per riattivare raffinerie di Warri e Port Harcourt",
-          "link": "https://www.agenzianova.com/a/0/8151287/2026-12-20/business-news-nigeria-concluso-accordo-con-consorzio-cinese-per-riattivare-raffinerie-di-warri-e-port-harcourt",
-          "description": "20 dic 06:00 - (Agenzia Nova) - La compagnia petrolifera statale nigeriana Nnpc Ltd. ha firmato un accordo con un consorzio cinese per riattivare... (Cay)",
-          "pubDate": "2026-12-20T06:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Nigeria, concluso accordo con consorzio cinese per riattivare raffinerie di Warri e Port Harcourt"
-        },
-        {
-          "title": "Business news: Mozambico, la disputa sui diritti di esclusiva nel porto di Pemba minaccia lo sviluppo della logistica locale",
-          "link": "https://www.agenzianova.com/a/0/8151286/2026-12-20/business-news-mozambico-la-disputa-sui-diritti-di-esclusiva-nel-porto-di-pemba-minaccia-lo-sviluppo-della-logistica-locale",
-          "description": "20 dic 06:00 - (Agenzia Nova) - La controversia riguardante i diritti di esclusiva e di prelazione concessi alla societa' Enh Integrated Logistics... (Mom)",
-          "pubDate": "2026-12-20T06:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Mozambico, la disputa sui diritti di esclusiva nel porto di Pemba minaccia lo sviluppo della logistica locale"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
+          "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+          "link": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
+          "description": "Military reinforcements from the Sudan Shield Forces arrived in Gedaref on Saturday days after a reported RSF drone strike on the city on the border with Ethiopia.",
+          "pubDate": "Sun, 20 Dec 2026 09:25:33 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
-        {
-          "title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
-          "link": "https://www.thereporterethiopia.com/54103/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy"
+          "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
         },
         {
           "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
@@ -420,6 +375,24 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
+        },
+        {
+          "title": "Africa: They Need a Runway",
+          "link": "https://allafrica.com/stories/202612180416.html",
+          "description": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm, World Knits, will receive USD 95 million in upgrades and a 100 MW solar installation. A Mauritian lender, Loinette Capital, secured USD 20 million to finance equipment for SMEs across Africa.",
+          "pubDate": "Fri, 18 Dec 2026 16:20:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: They Need a Runway"
+        },
+        {
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
         },
         {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
@@ -440,15 +413,6 @@
           "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
-        },
-        {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/18/varricchio-ai-and-microchips-are-a-new-battlegroundwe-need-rules_39309e79-eb23-4ea6-88bc-dd79775c9d3a.html",
           "description": "(ANSA) - MILANO, 18 DIC - “Artificial intelligence and microchips are the new battleground—though I don’t necessarily mean a conflict. What is being done? We need rules.” This was stated by Armando Varricchio, Special Envoy of the Minister of Foreign Affairs for Innovation and New Technologies, speaking at the “Diplomacy, Innovation, and Finance” session at Borsa Italiana in Milan, part of the Conference of Italian Ambassadors organized by the Ministry of Foreign Affairs. “Rules are extremely important; today we talk about this constantly: rules governing the operation of artificial intelligen",
@@ -456,15 +420,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’"
-        },
-        {
-          "title": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise",
-          "link": "https://allafrica.com/stories/202612180133.html",
-          "description": "[Nyasa Times] Malawi has not signed any agreement with Zimbabwe to buy 800,000 litres of fuel a day, Energy Minister Jean Mathanga has said. Talks are at an early stage, focused on securing access to Zimbabwe's fuel importation system.",
-          "pubDate": "Fri, 18 Dec 2026 06:21:01 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise"
         },
         {
           "title": "Russian-Linked Military Base Attacked in Mali's Gao",
@@ -521,15 +476,6 @@
           "titleIt": "Tajani Signs Memorandum of Understanding with Confapi on Training and the Internationalization of SMEs"
         },
         {
-          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
-          "link": "https://allafrica.com/stories/202612170109.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
-        },
-        {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
           "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
@@ -548,33 +494,68 @@
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         },
         {
-          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
-          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
-          "source": "africa-newsroom.com",
-          "pubDate": "2026-12-16T07:30:00Z",
+          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
+          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
+          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
+          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "description": "",
-          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
+          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
+        },
+        {
+          "title": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha",
+          "link": "https://hornobserver.com/articles/3823/Somalia-Qatar-Discuss-Infrastructure-Cooperation-in-Doha",
+          "description": "The meeting focused on opportunities to expand cooperation between Somalia and Qatar, particularly through exchanging technical expertise and experience in urban planning, municipal administration and infrastructure development. The discussions also addressed the potential for broader partnerships to support Somalia's reconstruction priorities and sustainable development objectives. Minister Ayub Ismail Yusuf described the discussions as part of continuing efforts to strengthen relations between the two countries. The Somali minister also welcomed the continued development of relations between",
+          "pubDate": "Mon, 14 Dec 2026 20:58:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Business news: Egitto, Parlamento approva finanziamenti Bers per 202 milioni di euro per rete elettrica",
-          "link": "https://www.agenzianova.com/a/0/8151776/2026-12-20/business-news-egitto-parlamento-approva-finanziamenti-bers-per-202-milioni-di-euro-per-rete-elettrica",
-          "description": "20 dic 04:00 - (Agenzia Nova) - Il Parlamento egiziano ha approvato accordi di finanziamento per complessivi 202 milioni di euro con la Banca... (Cae)",
-          "pubDate": "2026-12-20T04:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Egitto, Parlamento approva finanziamenti Bers per 202 milioni di euro per rete elettrica"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
         {
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
@@ -583,15 +564,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
-        },
-        {
-          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-          "link": "https://allafrica.com/stories/202612180292.html",
-          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
-          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
         },
         {
           "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
@@ -619,6 +591,51 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
+        },
+        {
+          "title": "Foreign Boats Face Trade Ban in Ethiopia",
+          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
+        },
+        {
+          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
+          "link": "https://allafrica.com/stories/202611130515.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-13T18:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
+        },
+        {
+          "title": "Egypt Regions and Provinces Explained",
+          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Regions and Provinces Explained"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
+          "link": "https://allafrica.com/stories/202611100043.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-10T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
         }
       ]
     }
