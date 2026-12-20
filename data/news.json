@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-19T23:07:20.885Z",
+  "generatedAt": "2026-12-20T05:10:49.269Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Business news: Egitto, spesa per importazioni di Gnl sale del 50 per cento a 13,2 miliardi di dollari",
+          "link": "https://www.agenzianova.com/a/0/8151782/2026-12-20/business-news-egitto-spesa-per-importazioni-di-gnl-sale-del-50-per-cento-a-13-2-miliardi-di-dollari",
+          "description": "20 dic 05:00 - (Agenzia Nova) - Il valore delle importazioni egiziane di gas naturale liquefatto (Gnl) dovrebbe raggiungere i 13,2 miliardi... (Cae)",
+          "pubDate": "2026-12-20T05:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Egitto, spesa per importazioni di Gnl sale del 50 per cento a 13,2 miliardi di dollari"
+        },
+        {
+          "title": "Business news: Egitto, intesa con sette societa' estere per 14 pozzi di petrolio e gas",
+          "link": "https://www.agenzianova.com/a/0/8151507/2026-12-20/business-news-egitto-intesa-con-sette-societa-estere-per-14-pozzi-di-petrolio-e-gas",
+          "description": "20 dic 02:00 - (Agenzia Nova) - Il ministero egiziano del Petrolio ha raggiunto un'intesa con sette societa' straniere, tra cui Eni, per perforare... (Cae)",
+          "pubDate": "2026-12-20T02:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Egitto, intesa con sette societa' estere per 14 pozzi di petrolio e gas"
+        },
         {
           "title": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu",
           "link": "https://hornobserver.com/articles/3833/Somali-President-Inaugurates-Rebuilt-26-June-Road-in-Mogadishu",
@@ -41,6 +59,15 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
+        },
+        {
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -165,6 +192,24 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Business news: Emirati siglano accordo da 11 milioni di dollari con agenzia Onu affari umanitari",
+          "link": "https://www.agenzianova.com/a/0/8151515/2026-12-20/business-news-emirati-siglano-accordo-da-11-milioni-di-dollari-con-agenzia-onu-affari-umanitari",
+          "description": "20 dic 03:00 - (Agenzia Nova) - L'Agenzia degli aiuti degli Emirati Arabi Uniti ha siglato un accordo con l'Ufficio delle Nazioni Unite per... (Res)",
+          "pubDate": "2026-12-20T03:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Emirati siglano accordo da 11 milioni di dollari con agenzia Onu affari umanitari"
+        },
+        {
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+          "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
+          "source": "BBC World",
+          "lang": "en",
+          "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
+        },
+        {
           "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
           "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
           "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
@@ -183,22 +228,31 @@
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
         },
         {
-          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
-          "link": "https://allafrica.com/stories/202612180407.html",
-          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
-          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
         },
         {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
+        },
+        {
+          "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
+          "link": "https://allafrica.com/stories/202612180227.html",
+          "description": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race, with 68% support. But Infotrak's poll verification tool flagged it as fake, and we found no record of the poll.",
+          "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -316,24 +370,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
-        },
-        {
-          "title": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash",
-          "link": "https://hornobserver.com/articles/3816/Somalia-Loses-13-Lives-in-Fatal-Bell-412-Helicopter-Crash",
-          "description": "The aircraft, registered as SAF-348, departed Baidoa Airport at 4:10 p.m. East Africa Time (EAT), according to the Somali Civil Aviation Authority (SCAA). Its destination was the Somali capital, where the helicopter was expected to complete its journey. The aviation authority said the pilot contacted air traffic control during the flight and reported an engine-related technical malfunction. Communication with the aircraft was lost at approximately 4:20 p.m., just 10 minutes after take-off. The helicopter subsequently went down in an area east of Baidoa. The Ministry of Defence confirmed that n",
-          "pubDate": "Fri, 11 Dec 2026 23:18:15 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash"
-        },
-        {
-          "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
-          "link": "https://hornobserver.com/articles/3815/EU-Signs-30-Million-Deal-to-Modernise-Key-Djibouti-Ethiopia-Road-Corridor",
-          "description": "The agreement was signed by Djibouti's Minister of Economy and Finance, in charge of Industry, Ilyas Moussa Dawaleh, and the European Union Ambassador to Djibouti and the Intergovernmental Authority on Development (IGAD), Denisa-Elena Ionete, during an official ceremony at the Ministry of Economy and Finance. The funding will support the reconstruction and expansion of the RN1 section between Iskoutir and Doudoubalala, transforming the existing road into a dual carriageway with two lanes in each direction. The Djibouti Roads Agency (ADR), which operates under the Ministry of Infrastructure and",
-          "pubDate": "Fri, 11 Dec 2026 00:28:25 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
         }
       ]
     },
@@ -341,22 +377,22 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: India, accordo con Ue da' accesso preferenziale al 99 per cento delle esportazioni",
-          "link": "https://www.agenzianova.com/a/0/8151216/2026-12-20/business-news-india-accordo-con-ue-da-accesso-preferenziale-al-99-per-cento-delle-esportazioni",
-          "description": "20 dic 00:00 - (Agenzia Nova) - L'accordo di libero scambio tra l'India e l'Unione europea offre un accesso preferenziale a oltre il 99 per... (Inn)",
-          "pubDate": "2026-12-20T00:00:12+01:00",
+          "title": "Business news: Nigeria, concluso accordo con consorzio cinese per riattivare raffinerie di Warri e Port Harcourt",
+          "link": "https://www.agenzianova.com/a/0/8151287/2026-12-20/business-news-nigeria-concluso-accordo-con-consorzio-cinese-per-riattivare-raffinerie-di-warri-e-port-harcourt",
+          "description": "20 dic 06:00 - (Agenzia Nova) - La compagnia petrolifera statale nigeriana Nnpc Ltd. ha firmato un accordo con un consorzio cinese per riattivare... (Cay)",
+          "pubDate": "2026-12-20T06:00:00+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: India, accordo con Ue da' accesso preferenziale al 99 per cento delle esportazioni"
+          "titleIt": "Business news: Nigeria, concluso accordo con consorzio cinese per riattivare raffinerie di Warri e Port Harcourt"
         },
         {
-          "title": "Business news: Giappone: accordo per la riapertura a inizio 2027 dell'export di prosciutto crudo italiano",
-          "link": "https://www.agenzianova.com/a/0/8151152/2026-12-19/business-news-giappone-accordo-per-la-riapertura-a-inizio-2027-dell-export-di-prosciutto-crudo-italiano",
-          "description": "19 dic 22:00 - (Agenzia Nova) - Su impulso della presidente del Consiglio Giorgia Meloni e della prima ministra del Giappone Sanae Takaichi,... (Com)",
-          "pubDate": "2026-12-19T22:00:15+01:00",
+          "title": "Business news: Mozambico, la disputa sui diritti di esclusiva nel porto di Pemba minaccia lo sviluppo della logistica locale",
+          "link": "https://www.agenzianova.com/a/0/8151286/2026-12-20/business-news-mozambico-la-disputa-sui-diritti-di-esclusiva-nel-porto-di-pemba-minaccia-lo-sviluppo-della-logistica-locale",
+          "description": "20 dic 06:00 - (Agenzia Nova) - La controversia riguardante i diritti di esclusiva e di prelazione concessi alla societa' Enh Integrated Logistics... (Mom)",
+          "pubDate": "2026-12-20T06:00:00+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: Giappone: accordo per la riapertura a inizio 2027 dell'export di prosciutto crudo italiano"
+          "titleIt": "Business news: Mozambico, la disputa sui diritti di esclusiva nel porto di Pemba minaccia lo sviluppo della logistica locale"
         },
         {
           "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
@@ -386,24 +422,6 @@
           "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
         },
         {
-          "title": "Africa: They Need a Runway",
-          "link": "https://allafrica.com/stories/202612180416.html",
-          "description": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm, World Knits, will receive USD 95 million in upgrades and a 100 MW solar installation. A Mauritian lender, Loinette Capital, secured USD 20 million to finance equipment for SMEs across Africa.",
-          "pubDate": "Fri, 18 Dec 2026 16:20:11 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: They Need a Runway"
-        },
-        {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
-        },
-        {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
           "link": "https://allafrica.com/stories/202612180397.html",
           "description": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
@@ -413,6 +431,24 @@
           "titleIt": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027"
         },
         {
+          "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+          "link": "https://allafrica.com/stories/202612180310.html",
+          "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+          "pubDate": "Fri, 18 Dec 2026 10:41:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab"
+        },
+        {
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
+        },
+        {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/18/varricchio-ai-and-microchips-are-a-new-battlegroundwe-need-rules_39309e79-eb23-4ea6-88bc-dd79775c9d3a.html",
           "description": "(ANSA) - MILANO, 18 DIC - “Artificial intelligence and microchips are the new battleground—though I don’t necessarily mean a conflict. What is being done? We need rules.” This was stated by Armando Varricchio, Special Envoy of the Minister of Foreign Affairs for Innovation and New Technologies, speaking at the “Diplomacy, Innovation, and Finance” session at Borsa Italiana in Milan, part of the Conference of Italian Ambassadors organized by the Ministry of Foreign Affairs. “Rules are extremely important; today we talk about this constantly: rules governing the operation of artificial intelligen",
@@ -420,6 +456,15 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’"
+        },
+        {
+          "title": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise",
+          "link": "https://allafrica.com/stories/202612180133.html",
+          "description": "[Nyasa Times] Malawi has not signed any agreement with Zimbabwe to buy 800,000 litres of fuel a day, Energy Minister Jean Mathanga has said. Talks are at an early stage, focused on securing access to Zimbabwe's fuel importation system.",
+          "pubDate": "Fri, 18 Dec 2026 06:21:01 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise"
         },
         {
           "title": "Russian-Linked Military Base Attacked in Mali's Gao",
@@ -510,15 +555,6 @@
           "lang": "en",
           "description": "",
           "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
-        },
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
         }
       ]
     },
@@ -526,199 +562,19 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
-          "title": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica",
-          "link": "https://www.agenzianova.com/a/0/8155042/2026-12-19/egitto-banca-africana-di-sviluppo-approva-prestito-per-rafforzare-resilienza-economica",
-          "description": "19 dic 18:31 - (Agenzia Nova) - Il Consiglio di amministrazione del Gruppo della Banca africana di sviluppo (AfDB) ha approvato un prestito... (Cae)",
-          "pubDate": "2026-12-19T18:31:03+01:00",
+          "title": "Business news: Egitto, Parlamento approva finanziamenti Bers per 202 milioni di euro per rete elettrica",
+          "link": "https://www.agenzianova.com/a/0/8151776/2026-12-20/business-news-egitto-parlamento-approva-finanziamenti-bers-per-202-milioni-di-euro-per-rete-elettrica",
+          "description": "20 dic 04:00 - (Agenzia Nova) - Il Parlamento egiziano ha approvato accordi di finanziamento per complessivi 202 milioni di euro con la Banca... (Cae)",
+          "pubDate": "2026-12-20T04:00:00+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
-        {
-          "title": "15 of the best last - minute holidays for winter sun",
-          "link": "https://www.aol.com/articles/15-best-last-minute-holidays-081409000.html",
-          "source": "aol.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "15 of the best last - minute holidays for winter sun"
-        },
-        {
-          "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
-          "link": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
-          "source": "kvia.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?"
-        },
-        {
-          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
-          "link": "https://allafrica.com/stories/202612170109.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
-        },
-        {
-          "title": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong",
-          "link": "http://www.newzealandstar.com/news/279508188/china-supports-aalco-role-in-global-governance-calls-for-stronger-asia-africa-cooperation-chinese-envoy-to-india-feihong",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-16T21:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong"
-        },
-        {
-          "title": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session",
-          "link": "http://www.greekherald.com/news/279506744/chinese-ambassador-to-india-xu-feihong-joins-asian-african-legal-consultative-organization-64th-session",
-          "source": "greekherald.com",
-          "pubDate": "2026-12-16T07:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session"
-        },
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
-        },
-        {
-          "title": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria",
-          "link": "https://thesun.ng/phycon-2026-attracts-over-6000-youths-awards-scholarships-grants/",
-          "source": "thesun.ng",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria"
-        },
-        {
-          "title": "Egypt Plans US$50 Million Battery Factory",
-          "link": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Plans US$50 Million Battery Factory"
-        },
-        {
-          "title": "Race for Next UN Secretary - General and Battle for its Future",
-          "link": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-          "source": "thenewsnigeria.com.ng",
-          "pubDate": "2026-12-13T16:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Race for Next UN Secretary - General and Battle for its Future"
-        },
-        {
-          "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
-          "link": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-13T03:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Who Owns The Riches Beneath The Oceans ? - Analysis"
-        },
-        {
-          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
-          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
-          "source": "businessghana.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "clevelandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
-          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "australiannews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+          "titleIt": "Business news: Egitto, Parlamento approva finanziamenti Bers per 202 milioni di euro per rete elettrica"
         }
       ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
         {
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
@@ -727,6 +583,15 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
+        },
+        {
+          "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+          "link": "https://allafrica.com/stories/202612180292.html",
+          "description": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held accountable? Former South West State President Abdiaziz Hassan Mohamed Laftagareen has accused Turkish aircraft of striking Baidoa. Reports from Buurhakaba have described further air operations and possible damage to civilian homes.",
+          "pubDate": "Fri, 18 Dec 2026 10:37:56 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
         },
         {
           "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
@@ -754,51 +619,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
-        },
-        {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
-        },
-        {
-          "title": "Egypt Regions and Provinces Explained",
-          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Regions and Provinces Explained"
-        },
-        {
-          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
-          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
-        },
-        {
-          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
-          "link": "https://allafrica.com/stories/202611100043.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-10T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
         }
       ]
     }
