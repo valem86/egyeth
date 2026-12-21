@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:48:30.463Z",
+  "generatedAt": "2026-12-21T15:34:06.640Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,22 +7,31 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions",
-          "link": "https://allafrica.com/stories/202612210148.html",
-          "description": "[Shabelle] Mogadishu, Somalia -- The Federal Government of Somalia is closely monitoring hostile activities and plans being orchestrated from outside the country, targeting national security institutions, particularly the Somali National Army.",
-          "pubDate": "Mon, 21 Dec 2026 05:30:16 GMT",
-          "source": "AllAfrica",
+          "title": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72",
+          "link": "http://www.africanews.com/2026/12/21/music-icon-mohamed-mounir-who-revolutionised-egyptian-pop-dies-at-72/",
+          "description": "Egyptian music legend Mohamed Mounir has died at the age of 72, leaving behind a legacy that spanned generations and crossed borders.",
+          "pubDate": "Mon, 21 Dec 2026 12:12:16 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions"
+          "titleIt": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72"
         },
         {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
+          "title": "Somalia: Somali President Says Security Forces Have Made Progress in Improving National Security",
+          "link": "https://allafrica.com/stories/202612210500.html",
+          "description": "[Shabelle] Mogadishu -- Somali President Hassan Sheikh Mohamud said the country's security agencies had made progress in improving national security, highlighting government efforts to strengthen and develop the country's security institutions.",
+          "pubDate": "Mon, 21 Dec 2026 11:39:33 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+          "titleIt": "Somalia: Somali President Says Security Forces Have Made Progress in Improving National Security"
+        },
+        {
+          "title": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation",
+          "link": "https://allafrica.com/stories/202612210455.html",
+          "description": "[SNA] Khartoum, (SUNA) - The Sudanese Civil Aviation Authority and the Egyptian Civil Aviation Authority on Sunday, signed a memorandum of understanding (MoU) on technical cooperation aimed at supporting efforts to rehabilitate and develop Sudan's civil aviation sector and strengthen its technical, operational and regulatory capabilities in accordance with international standards.",
+          "pubDate": "Mon, 21 Dec 2026 11:13:27 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -176,15 +185,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
@@ -192,40 +192,22 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (3)",
-          "link": "https://www.agenzianova.com/a/0/8156106/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento-3",
-          "description": "21 dic 06:28 - (Agenzia Nova) - L'Arabia Saudita si e' confermata il principale fornitore della Cina, con spedizioni in aumento del 59,5 per... (Cip)",
-          "pubDate": "2026-12-21T06:28:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (3)"
-        },
-        {
-          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (2)",
-          "link": "https://www.agenzianova.com/a/0/8156105/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento-2",
-          "description": "21 dic 06:28 - (Agenzia Nova) - A novembre, il prezzo medio del Brent e' sceso a 96 dollari al barile, 28 dollari in meno rispetto a ottobre,... (Cip)",
-          "pubDate": "2026-12-21T06:28:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (2)"
-        },
-        {
-          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento",
-          "link": "https://www.agenzianova.com/a/0/8156104/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento",
-          "description": "21 dic 06:28 - (Agenzia Nova) - La Cina ha accelerato a novembre gli acquisti di petrolio greggio dai Paesi del Golfo Persico, toccando un... (Cip)",
-          "pubDate": "2026-12-21T06:28:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento"
-        },
-        {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
-          "source": "AllAfrica",
+          "title": "Female genital cutting shows signs of resurgence in Kenya",
+          "link": "http://www.africanews.com/2026/12/21/female-genital-cutting-shows-signs-of-resurgence-in-kenya/",
+          "description": "A global fight against female genital mutilation is losing ground as donor funding dries up. NGOs warn the cuts have dealt a major blow, particularly following the shutdown of USAID.",
+          "pubDate": "Mon, 21 Dec 2026 13:36:51 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+          "titleIt": "Female genital cutting shows signs of resurgence in Kenya"
+        },
+        {
+          "title": "Kenyan aviation workers suspend strike notice until January",
+          "link": "http://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+          "description": "Aviation workers in Kenya have suspended a previously issued strike notice until January 8, following an agreement to pursue negotiations with management over several labour disputes.",
+          "pubDate": "Mon, 21 Dec 2026 10:14:09 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Kenyan aviation workers suspend strike notice until January"
         },
         {
           "title": "Somalia: Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
@@ -309,15 +291,6 @@
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
         },
         {
-          "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-          "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-          "description": "Somalia condemned on Thursday the appointment of a new United Arab Emirates representative to the breakaway region of Somaliland, calling it a \"flagrant violation\" of its sovereignty.",
-          "pubDate": "Thu, 17 Dec 2026 18:39:01 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Somalia denounces UAE's appointment of new envoy to Somaliland"
-        },
-        {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
           "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
           "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
@@ -370,6 +343,33 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
@@ -377,58 +377,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court",
-          "link": "https://allafrica.com/stories/202612210145.html",
-          "description": "[Premium Times] The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her.",
-          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court"
-        },
-        {
-          "title": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State",
-          "link": "https://allafrica.com/stories/202612210146.html",
-          "description": "[SNA] Khartoum, (SUNA) - International expert and investigator Dr. Ahmed Al-Tom Salem, Director of the Euro-African Centre for Research Development and a specialist in international law, migration and asylum, said regional and international ambitions over Sudan's strategic location, resources and seaports were among the factors behind efforts to target the Sudanese state.",
-          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State"
-        },
-        {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
-        },
-        {
-          "title": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)",
-          "link": "https://www.agenzianova.com/a/0/8156060/2026-12-21/cina-uzbekistan-wang-yi-pronti-ad-ampliare-cooperazione-nella-lotta-al-terrorismo-3",
-          "description": "21 dic 05:20 - (Agenzia Nova) - Da parte sua, Saidov ha definito la Cina \"un'amica e un partner strategico\" dell'Uzbekistan, ribadendo l'adesione... (Cip)",
-          "pubDate": "2026-12-21T05:20:33+01:00",
+          "title": "Speciale infrastrutture: Cina-Kirghizistan, Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027",
+          "link": "https://www.agenzianova.com/a/0/8157870/2026-12-21/speciale-infrastrutture-cina-kirghizistan-wang-yi-promuovere-cooperazione-strategica-e-progetti-infrastrutturali-nel-2027",
+          "description": "21 dic 16:15 - (Agenzia Nova) - Rafforzare la cooperazione strategica, accelerare i progetti infrastrutturali e consolidare i rapporti politici... (Cip)",
+          "pubDate": "2026-12-21T16:15:00+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)"
-        },
-        {
-          "title": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)",
-          "link": "https://www.agenzianova.com/a/0/8156056/2026-12-21/cina-kazakistan-wang-yi-rafforzare-il-partenariato-strategico-e-la-cooperazione-economica-3",
-          "description": "21 dic 05:14 - (Agenzia Nova) - Da parte sua, Tileuberdi ha definito la Cina \"un vicino amichevole permanente e un partner importante\" per... (Cip)",
-          "pubDate": "2026-12-21T05:14:31+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)"
-        },
-        {
-          "title": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027",
-          "link": "https://www.agenzianova.com/a/0/8156051/2026-12-21/cina-kirghizistan-wang-yi-promuovere-cooperazione-strategica-e-progetti-infrastrutturali-nel-2027",
-          "description": "21 dic 04:51 - (Agenzia Nova) - Rafforzare la cooperazione strategica, accelerare i progetti infrastrutturali e consolidare i rapporti politici... (Cip)",
-          "pubDate": "2026-12-21T04:51:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027"
+          "titleIt": "Speciale infrastrutture: Cina-Kirghizistan, Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -555,25 +510,242 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
+        },
+        {
+          "title": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha",
+          "link": "https://hornobserver.com/articles/3823/Somalia-Qatar-Discuss-Infrastructure-Cooperation-in-Doha",
+          "description": "The meeting focused on opportunities to expand cooperation between Somalia and Qatar, particularly through exchanging technical expertise and experience in urban planning, municipal administration and infrastructure development. The discussions also addressed the potential for broader partnerships to support Somalia's reconstruction priorities and sustainable development objectives. Minister Ayub Ismail Yusuf described the discussions as part of continuing efforts to strengthen relations between the two countries. The Somali minister also welcomed the continued development of relations between",
+          "pubDate": "Mon, 14 Dec 2026 20:58:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Drum - Tidbit - Post Courier",
+          "link": "https://www.postcourier.com.pg/drum21-12-26/",
+          "source": "postcourier.com.pg",
+          "pubDate": "2026-12-20T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Drum - Tidbit - Post Courier"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "15 of the best last - minute holidays for winter sun",
+          "link": "https://www.aol.com/articles/15-best-last-minute-holidays-081409000.html",
+          "source": "aol.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "15 of the best last - minute holidays for winter sun"
+        },
+        {
+          "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
+          "link": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+          "source": "kvia.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?"
+        },
+        {
+          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+          "link": "https://allafrica.com/stories/202612170109.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
+        },
+        {
+          "title": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong",
+          "link": "http://www.newzealandstar.com/news/279508188/china-supports-aalco-role-in-global-governance-calls-for-stronger-asia-africa-cooperation-chinese-envoy-to-india-feihong",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-16T21:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong"
+        },
+        {
+          "title": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session",
+          "link": "http://www.greekherald.com/news/279506744/chinese-ambassador-to-india-xu-feihong-joins-asian-african-legal-consultative-organization-64th-session",
+          "source": "greekherald.com",
+          "pubDate": "2026-12-16T07:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session"
+        },
+        {
+          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+          "link": "https://allafrica.com/stories/202612160131.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-16T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
+        },
+        {
+          "title": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria",
+          "link": "https://thesun.ng/phycon-2026-attracts-over-6000-youths-awards-scholarships-grants/",
+          "source": "thesun.ng",
+          "pubDate": "2026-12-14T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria"
+        },
+        {
+          "title": "Egypt Plans US$50 Million Battery Factory",
+          "link": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-14T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Plans US$50 Million Battery Factory"
+        },
+        {
+          "title": "Race for Next UN Secretary - General and Battle for its Future",
+          "link": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
+          "source": "thenewsnigeria.com.ng",
+          "pubDate": "2026-12-13T16:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Race for Next UN Secretary - General and Battle for its Future"
+        },
+        {
+          "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
+          "link": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-12-13T03:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Who Owns The Riches Beneath The Oceans ? - Analysis"
+        },
+        {
+          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
+          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
+          "source": "businessghana.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "clevelandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
+          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "australiannews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme",
-          "link": "https://allafrica.com/stories/202612210155.html",
-          "description": "[Nile Post] Agricultural extension officers and district technical personnel in Kayunga have undergone sensitisation and capacity-building training on regenerative agriculture and the productive use of renewable energy, particularly solar power, as part of efforts to improve food production, restore soil fertility and strengthen household incomes.",
-          "pubDate": "Mon, 21 Dec 2026 05:31:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme"
-        },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
