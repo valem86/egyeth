@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-20T23:39:18.762Z",
+  "generatedAt": "2026-12-21T05:48:30.463Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions",
+          "link": "https://allafrica.com/stories/202612210148.html",
+          "description": "[Shabelle] Mogadishu, Somalia -- The Federal Government of Somalia is closely monitoring hostile activities and plans being orchestrated from outside the country, targeting national security institutions, particularly the Somali National Army.",
+          "pubDate": "Mon, 21 Dec 2026 05:30:16 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions"
+        },
+        {
+          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
+          "link": "https://allafrica.com/stories/202612210127.html",
+          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
+          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+        },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
           "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
@@ -174,6 +192,51 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (3)",
+          "link": "https://www.agenzianova.com/a/0/8156106/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento-3",
+          "description": "21 dic 06:28 - (Agenzia Nova) - L'Arabia Saudita si e' confermata il principale fornitore della Cina, con spedizioni in aumento del 59,5 per... (Cip)",
+          "pubDate": "2026-12-21T06:28:57+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (3)"
+        },
+        {
+          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (2)",
+          "link": "https://www.agenzianova.com/a/0/8156105/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento-2",
+          "description": "21 dic 06:28 - (Agenzia Nova) - A novembre, il prezzo medio del Brent e' sceso a 96 dollari al barile, 28 dollari in meno rispetto a ottobre,... (Cip)",
+          "pubDate": "2026-12-21T06:28:57+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento (2)"
+        },
+        {
+          "title": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento",
+          "link": "https://www.agenzianova.com/a/0/8156104/2026-12-21/cina-importazioni-di-greggio-dal-golfo-persico-hanno-toccato-nuovo-massimo-mensile-a-novembre-29-per-cento",
+          "description": "21 dic 06:28 - (Agenzia Nova) - La Cina ha accelerato a novembre gli acquisti di petrolio greggio dai Paesi del Golfo Persico, toccando un... (Cip)",
+          "pubDate": "2026-12-21T06:28:57+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina: importazioni di greggio dal Golfo Persico hanno toccato nuovo massimo mensile a novembre, +29 per cento"
+        },
+        {
+          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
+          "link": "https://allafrica.com/stories/202612210127.html",
+          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
+          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+        },
+        {
+          "title": "Somalia: Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
+          "link": "https://allafrica.com/stories/202612210082.html",
+          "description": "[Horn Diplomat] Hargeisa -- Taiwan's representative office in Somaliland on Sunday denied a claim circulating on social media that Taiwan had shipped battle tanks to Somaliland.",
+          "pubDate": "Mon, 21 Dec 2026 04:55:16 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Taiwan Denies Social Media Claim It Sent Tanks to Somaliland"
+        },
+        {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
           "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
           "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
@@ -235,24 +298,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
-        },
-        {
-          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
-          "link": "https://allafrica.com/stories/202612180407.html",
-          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
-          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
-        },
-        {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -325,39 +370,66 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court",
+          "link": "https://allafrica.com/stories/202612210145.html",
+          "description": "[Premium Times] The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her.",
+          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court"
+        },
+        {
+          "title": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State",
+          "link": "https://allafrica.com/stories/202612210146.html",
+          "description": "[SNA] Khartoum, (SUNA) - International expert and investigator Dr. Ahmed Al-Tom Salem, Director of the Euro-African Centre for Research Development and a specialist in international law, migration and asylum, said regional and international ambitions over Sudan's strategic location, resources and seaports were among the factors behind efforts to target the Sudanese state.",
+          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State"
+        },
+        {
+          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
+          "link": "https://allafrica.com/stories/202612210127.html",
+          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
+          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+        },
+        {
+          "title": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)",
+          "link": "https://www.agenzianova.com/a/0/8156060/2026-12-21/cina-uzbekistan-wang-yi-pronti-ad-ampliare-cooperazione-nella-lotta-al-terrorismo-3",
+          "description": "21 dic 05:20 - (Agenzia Nova) - Da parte sua, Saidov ha definito la Cina \"un'amica e un partner strategico\" dell'Uzbekistan, ribadendo l'adesione... (Cip)",
+          "pubDate": "2026-12-21T05:20:33+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)"
+        },
+        {
+          "title": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)",
+          "link": "https://www.agenzianova.com/a/0/8156056/2026-12-21/cina-kazakistan-wang-yi-rafforzare-il-partenariato-strategico-e-la-cooperazione-economica-3",
+          "description": "21 dic 05:14 - (Agenzia Nova) - Da parte sua, Tileuberdi ha definito la Cina \"un vicino amichevole permanente e un partner importante\" per... (Cip)",
+          "pubDate": "2026-12-21T05:14:31+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)"
+        },
+        {
+          "title": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027",
+          "link": "https://www.agenzianova.com/a/0/8156051/2026-12-21/cina-kirghizistan-wang-yi-promuovere-cooperazione-strategica-e-progetti-infrastrutturali-nel-2027",
+          "description": "21 dic 04:51 - (Agenzia Nova) - Rafforzare la cooperazione strategica, accelerare i progetti infrastrutturali e consolidare i rapporti politici... (Cip)",
+          "pubDate": "2026-12-21T04:51:57+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027"
+        },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
           "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
@@ -393,42 +465,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
-        },
-        {
-          "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
-          "link": "https://allafrica.com/stories/202612180442.html",
-          "description": "[State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state, 47 ministers from 30 African countries, and executives from 101 U.S. companies and 500 African companies.",
-          "pubDate": "Fri, 18 Dec 2026 19:18:44 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
-        },
-        {
-          "title": "Africa: They Need a Runway",
-          "link": "https://allafrica.com/stories/202612180416.html",
-          "description": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm, World Knits, will receive USD 95 million in upgrades and a 100 MW solar installation. A Mauritian lender, Loinette Capital, secured USD 20 million to finance equipment for SMEs across Africa.",
-          "pubDate": "Fri, 18 Dec 2026 16:20:11 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: They Need a Runway"
-        },
-        {
-          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-          "link": "https://allafrica.com/stories/202612180405.html",
-          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
-          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
-        },
-        {
-          "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
-          "link": "https://allafrica.com/stories/202612180397.html",
-          "description": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
-          "pubDate": "Fri, 18 Dec 2026 12:05:38 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027"
         },
         {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
@@ -519,24 +555,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
-        },
-        {
-          "title": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha",
-          "link": "https://hornobserver.com/articles/3823/Somalia-Qatar-Discuss-Infrastructure-Cooperation-in-Doha",
-          "description": "The meeting focused on opportunities to expand cooperation between Somalia and Qatar, particularly through exchanging technical expertise and experience in urban planning, municipal administration and infrastructure development. The discussions also addressed the potential for broader partnerships to support Somalia's reconstruction priorities and sustainable development objectives. Minister Ayub Ismail Yusuf described the discussions as part of continuing efforts to strengthen relations between the two countries. The Somali minister also welcomed the continued development of relations between",
-          "pubDate": "Mon, 14 Dec 2026 20:58:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
         }
       ]
     },
@@ -548,6 +566,15 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
+          "title": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme",
+          "link": "https://allafrica.com/stories/202612210155.html",
+          "description": "[Nile Post] Agricultural extension officers and district technical personnel in Kayunga have undergone sensitisation and capacity-building training on regenerative agriculture and the productive use of renewable energy, particularly solar power, as part of efforts to improve food production, restore soil fertility and strengthen household incomes.",
+          "pubDate": "Mon, 21 Dec 2026 05:31:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme"
+        },
+        {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
           "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
@@ -555,15 +582,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
         },
         {
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
@@ -591,51 +609,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UNICEF: Record 8.7 Million People in South Sudan Face Severe Hunger as Food Crisis Set to Worsen in 2027"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
-        },
-        {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
-        },
-        {
-          "title": "Egypt Regions and Provinces Explained",
-          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Regions and Provinces Explained"
-        },
-        {
-          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
-          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
-        },
-        {
-          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
-          "link": "https://allafrica.com/stories/202611100043.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-10T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
         }
       ]
     }
