@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-22T06:49:17.809Z",
-  "feedsChecked": 9,
+  "generatedAt": "2026-12-22T15:57:04.154Z",
+  "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Panic grips Minnesota's Somali community as deportations loom",
+          "link": "http://www.africanews.com/2026/12/22/panic-grips-minnesotas-somali-community-as-deportations-loom/",
+          "description": "Friday's decision by Secretary of State Marco Rubio clears the way for the Department of Homeland Security to begin the deportation proceedings against more than 4,000 Somalis admitted to the United States as refugees, who are yet to obtain permanent residency",
+          "pubDate": "Tue, 22 Dec 2026 12:16:08 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Panic grips Minnesota's Somali community as deportations loom"
+        },
         {
           "title": "Somalia accuses foreign powers of trying to undermine national security",
           "link": "http://www.africanews.com/2026/12/21/somalia-accuses-foreign-powers-of-trying-to-undermine-national-security/",
@@ -77,24 +86,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "US moves to deport more than 4,400 Somali refugees"
-        },
-        {
-          "title": "US says thousands of Somali refugees could be deported",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-          "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "US says thousands of Somali refugees could be deported"
-        },
-        {
-          "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
-          "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
-          "description": "Egypt has signed a deal to help train civilian police recruits in Gaza, the US-created Board of Peace announced on Thursday. The agreement is part of a plan to demilitarise the territory and restore law and order, a Board official said.",
-          "pubDate": "Fri, 18 Dec 2026 14:32:11 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -185,12 +176,30 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+          "link": "https://allafrica.com/stories/202612220221.html",
+          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
+          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
+        },
         {
           "title": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation",
           "link": "http://www.asiabulletin.com/news/279516084/jetours-return-of-the-cheetah-horn-of-africa-wins-aaca-award-for-its-long-term-conservation",
@@ -361,21 +370,30 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Italy-Japan: Agreement Between the Expo 2027 Commission and CDP",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/22/italy-japan-agreement-between-the-expo-2027-commission-and-cdp_d92aa6c8-d01e-4fea-a194-2d7ad0f26ba1.html",
+          "description": "(ANSA) - TOKYO, 23 DIC - Strengthening industrial and technological cooperation with Japan, creating new opportunities for Italian companies in preparation for GREEN×EXPO 2027. This is the objective of the memorandum of cooperation signed in Milan by Mario Vattani, Italy’s ambassador to Tokyo and commissioner for Italy at the exposition, and Andrea Nuzzi, Business Director of Cassa Depositi e Prestiti (CDP). The signing took place on the sidelines of the fourth National Conference on Exports and Business Internationalization, chaired by Deputy Prime Minister and Foreign Minister Antonio Tajani",
+          "pubDate": "Tue, 22 Dec 2026 16:14:13 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy-Japan: Agreement Between the Expo 2027 Commission and CDP"
+        },
+        {
+          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+          "link": "https://allafrica.com/stories/202612220221.html",
+          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
+          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
+        },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
           "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
@@ -438,24 +456,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Tajani: Raw materials are a key issue; we must create an alternative market to China",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/17/tajani-raw-materials-are-a-key-issue-we-must-create-an-alternative-market_c8302772-5f71-4125-8156-71be91e8590a.html",
-          "description": "(ANSA) - MILANO, 17 DIC - “The issue of raw materials is of fundamental importance to us. We are an industrial nation and we need raw materials. The competitiveness of our products also depends on the cost of raw materials—I’m thinking in particular of rare earth elements. But if the price of raw materials is too high—because China decides, in its own interest, how much they cost—our products will be less competitive. So we must create an alternative market, and we are working toward this by focusing on Africa—having already reached agreements with the United States, Argentina, and Azerbaijan—",
-          "pubDate": "Thu, 17 Dec 2026 17:03:27 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Tajani: Raw materials are a key issue; we must create an alternative market to China"
-        },
-        {
-          "title": "Meloni: We Made Our Voice Heard and Defended the National Interest at the G20 and the European Council",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/17/meloni-we-made-our-voice-heard-and-defended-the-national-interest_611c4077-4417-4ecd-9259-752751aff792.html",
-          "description": "(ANSA) - MILANO, 17 DIC - At the G20 and the European Council, “Italy has made its voice heard and defended the national interest,” said Prime Minister Giorgia Meloni in a video message to the National Export Conference in Milan. “We are living in a time when wars, energy crises, trade tensions, and hybrid threats feed off one another. A new era that requires us to view the entire chessboard. It is a time when we cannot afford to react only to emergencies. We must have a clear vision of what is happening and where we want to take our nation, and that is what Italy has done over the past four y",
-          "pubDate": "Thu, 17 Dec 2026 17:03:27 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Meloni: We Made Our Voice Heard and Defended the National Interest at the G20 and the European Council"
         },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
@@ -539,6 +539,42 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
+          "title": "Ethiopia: News - TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action",
+          "link": "https://allafrica.com/stories/202612220505.html",
+          "description": "[Addis Standard] Addis Abeba -- The Tigray People's Liberation Front (TPLF) has warned that a severe El Niño-linked drought threatens to push Tigray into a catastrophic famine, calling on the international community to take immediate action and establish independent humanitarian aid delivery mechanisms to avert widespread loss of life.",
+          "pubDate": "Tue, 22 Dec 2026 15:53:46 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: News - TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action"
+        },
+        {
+          "title": "Death toll of Lampedusa wreck up to 20 after child's body recovered",
+          "link": "https://www.ansa.it/english/news/general_news/2026/12/22/death-toll-of-lampedusa-wreck-up-to-20-after-childs-body-recovered_e02226d1-3232-4ef4-baaa-8deac92f0ff9.html",
+          "description": "(ANSA) - ROME, 22 DIC - The death toll of last Thursday's migrant-boat wreck off Lampedusa has climbed to 20 after a Coast Guard patrol boat found the body of a child in waters close to the southern Italian island on Tuesday All of the victims of the disaster that ensued when a rubber dinghy capsized after crashing into the rocks at Lampedua's Cala Maluk bay were minors or women. Two other people who were thought to be on the boat remain unaccounted for in addition to a 21-year-old Sudanese man who fell overboard during the crossing from north Africa. (ANSA). Read article...",
+          "pubDate": "Tue, 22 Dec 2026 13:28:06 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Death toll of Lampedusa wreck up to 20 after child's body recovered"
+        },
+        {
+          "title": "Death toll of Lampedusa wreck up to 20 after child's body recovered",
+          "link": "https://www.ansa.it/english/news/2026/12/22/death-toll-of-lampedusa-wreck-up-to-20-after-childs-body-recovered_43a506ca-2889-43d9-a499-d6cd75a4615d.html",
+          "description": "(ANSA) - ROME, 22 DIC - The death toll of last Thursday's migrant-boat wreck off Lampedusa has climbed to 20 after a Coast Guard patrol boat found the body of a child in waters close to the southern Italian island on Tuesday All of the victims of the disaster that ensued when a rubber dinghy capsized after crashing into the rocks at Lampedua's Cala Maluk bay were minors or women. Two other people who were thought to be on the boat remain unaccounted for in addition to a 21-year-old Sudanese man who fell overboard during the crossing from north Africa. (ANSA). Read article...",
+          "pubDate": "Tue, 22 Dec 2026 13:14:11 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Death toll of Lampedusa wreck up to 20 after child's body recovered"
+        },
+        {
+          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+          "link": "https://allafrica.com/stories/202612220221.html",
+          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
+          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
+        },
+        {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
           "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
@@ -546,15 +582,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
-        },
-        {
-          "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
-          "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
-          "description": "Egypt has signed a deal to help train civilian police recruits in Gaza, the US-created Board of Peace announced on Thursday. The agreement is part of a plan to demilitarise the territory and restore law and order, a Board official said.",
-          "pubDate": "Fri, 18 Dec 2026 14:32:11 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Egypt signs deal with US-backed Board of Peace to train Gaza police"
         },
         {
           "title": "UNICEF: Record 8.7 Million People in South Sudan Face Severe Hunger as Food Crisis Set to Worsen in 2027",
