@@ -1,20 +1,11 @@
 {
-  "generatedAt": "2026-12-22T21:31:52.044Z",
+  "generatedAt": "2026-12-23T02:29:18.830Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
-        {
-          "title": "Usa: oltre 4.400 rifugiati somali senza residenza permanente invitati a lasciare il Paese entro il 15 febbraio",
-          "link": "https://www.agenzianova.com/a/0/8163449/2026-12-22/usa-oltre-4-400-rifugiati-somali-senza-residenza-permanente-invitati-a-lasciare-il-paese-entro-il-15-febbraio",
-          "description": "22 dic 21:50 - (Agenzia Nova) - Il dipartimento per la Sicurezza interna degli Stati Uniti ha concesso a oltre 4.400 rifugiati somali privi... (Was)",
-          "pubDate": "2026-12-22T21:50:55+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Usa: oltre 4.400 rifugiati somali senza residenza permanente invitati a lasciare il Paese entro il 15 febbraio"
-        },
         {
           "title": "Panic grips Minnesota's Somali community as deportations loom",
           "link": "http://www.africanews.com/2026/12/22/panic-grips-minnesotas-somali-community-as-deportations-loom/",
@@ -185,12 +176,30 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Iran: Centcom, disabilitata nave mercantile nel Golfo dell'Oman per violazione del blocco navale",
+          "link": "https://www.agenzianova.com/a/0/8163491/2026-12-22/iran-centcom-disabilitata-nave-mercantile-nel-golfo-dell-oman-per-violazione-del-blocco-navale",
+          "description": "22 dic 23:48 - (Agenzia Nova) - Le forze armate statunitensi hanno disabilitato il 22 dicembre una nave mercantile battente bandiera panamense,... (Was)",
+          "pubDate": "2026-12-22T23:48:27+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Iran: Centcom, disabilitata nave mercantile nel Golfo dell'Oman per violazione del blocco navale"
+        },
         {
           "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
           "link": "https://allafrica.com/stories/202612220221.html",
@@ -515,17 +524,7 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Energia: l'Egitto sta valutando la realizzazione di un sistema di stoccaggio di gas",
-          "link": "https://www.agenzianova.com/a/0/8163436/2026-12-22/energia-l-egitto-sta-valutando-la-realizzazione-di-un-sistema-di-stoccaggio-di-gas",
-          "description": "22 dic 21:39 - (Agenzia Nova) - Funzionari della societa' internazionale SLB hanno esaminato uno studio sulla creazione di un sistema strategico... (Cae)",
-          "pubDate": "2026-12-22T21:39:03+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Energia: l'Egitto sta valutando la realizzazione di un sistema di stoccaggio di gas"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
