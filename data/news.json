@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-23T02:29:18.830Z",
+  "generatedAt": "2026-12-23T11:34:09.287Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+          "link": "https://allafrica.com/stories/202612230026.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it described as anti-peace forces.",
+          "pubDate": "Wed, 23 Dec 2026 04:50:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects"
+        },
+        {
+          "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+          "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+          "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+          "pubDate": "Wed, 23 Dec 2026 00:23:56 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "Somalia's national airline is back, but for how long can it stay airborne?"
+        },
         {
           "title": "Panic grips Minnesota's Somali community as deportations loom",
           "link": "http://www.africanews.com/2026/12/22/panic-grips-minnesotas-somali-community-as-deportations-loom/",
@@ -167,24 +185,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
@@ -192,22 +192,13 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Iran: Centcom, disabilitata nave mercantile nel Golfo dell'Oman per violazione del blocco navale",
-          "link": "https://www.agenzianova.com/a/0/8163491/2026-12-22/iran-centcom-disabilitata-nave-mercantile-nel-golfo-dell-oman-per-violazione-del-blocco-navale",
-          "description": "22 dic 23:48 - (Agenzia Nova) - Le forze armate statunitensi hanno disabilitato il 22 dicembre una nave mercantile battente bandiera panamense,... (Was)",
-          "pubDate": "2026-12-22T23:48:27+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Iran: Centcom, disabilitata nave mercantile nel Golfo dell'Oman per violazione del blocco navale"
-        },
-        {
-          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
-          "link": "https://allafrica.com/stories/202612220221.html",
-          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
-          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
+          "title": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+          "link": "https://allafrica.com/stories/202612230026.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it described as anti-peace forces.",
+          "pubDate": "Wed, 23 Dec 2026 04:50:28 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
+          "titleIt": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects"
         },
         {
           "title": "Female genital cutting shows signs of resurgence in Kenya",
@@ -377,6 +368,42 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Woman stabbed to death on street near Pescara",
+          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_5c30b076-526f-40cb-9c98-39558629dd26.html",
+          "description": "(ANSA) - ROME, 23 DIC - - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reporte",
+          "pubDate": "Wed, 23 Dec 2026 12:16:13 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Woman stabbed to death on street near Pescara"
+        },
+        {
+          "title": "Woman stabbed to death on street near Pescara",
+          "link": "https://www.ansa.it/english/news/general_news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_a560235e-c970-4583-9a24-88b2588b9457.html",
+          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
+          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Woman stabbed to death on street near Pescara"
+        },
+        {
+          "title": "Woman stabbed to death on street near Pescara",
+          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_dd622e15-24cc-45f0-93b0-10faf634afe8.html",
+          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
+          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Woman stabbed to death on street near Pescara"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+          "link": "https://allafrica.com/stories/202612230026.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it described as anti-peace forces.",
+          "pubDate": "Wed, 23 Dec 2026 04:50:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects"
+        },
+        {
           "title": "Italy-Japan: Agreement Between the Expo 2027 Commission and CDP",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/22/italy-japan-agreement-between-the-expo-2027-commission-and-cdp_d92aa6c8-d01e-4fea-a194-2d7ad0f26ba1.html",
           "description": "(ANSA) - TOKYO, 23 DIC - Strengthening industrial and technological cooperation with Japan, creating new opportunities for Italian companies in preparation for GREEN×EXPO 2027. This is the objective of the memorandum of cooperation signed in Milan by Mario Vattani, Italy’s ambassador to Tokyo and commissioner for Italy at the exposition, and Andrea Nuzzi, Business Director of Cassa Depositi e Prestiti (CDP). The signing took place on the sidelines of the fourth National Conference on Exports and Business Internationalization, chaired by Deputy Prime Minister and Foreign Minister Antonio Tajani",
@@ -384,15 +411,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Italy-Japan: Agreement Between the Expo 2027 Commission and CDP"
-        },
-        {
-          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
-          "link": "https://allafrica.com/stories/202612220221.html",
-          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
-          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -524,11 +542,39 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+          "link": "https://allafrica.com/stories/202612230026.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it described as anti-peace forces.",
+          "pubDate": "Wed, 23 Dec 2026 04:50:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+          "link": "https://allafrica.com/stories/202612230026.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it described as anti-peace forces.",
+          "pubDate": "Wed, 23 Dec 2026 04:50:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects"
+        },
+        {
+          "title": "Sudan: IOM Sudan Displacement - November Marks Third-Highest Monthly Toll Since War Began",
+          "link": "https://allafrica.com/stories/202612230003.html",
+          "description": "[Dabanga] Amsterdam -- Sudan recorded 44 incidents that triggered displacement in November, forcing 84,971 people from their homes, the third-highest monthly total since the war began in April 2023. Conflict-related violence, attacks and fears of further violence accounted for most of the incidents, according to the International Organisation for Migration (IOM).",
+          "pubDate": "Wed, 23 Dec 2026 04:37:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: IOM Sudan Displacement - November Marks Third-Highest Monthly Toll Since War Began"
+        },
         {
           "title": "Ethiopia: News - TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action",
           "link": "https://allafrica.com/stories/202612220505.html",
@@ -555,15 +601,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Death toll of Lampedusa wreck up to 20 after child's body recovered"
-        },
-        {
-          "title": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
-          "link": "https://allafrica.com/stories/202612220221.html",
-          "description": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
-          "pubDate": "Tue, 22 Dec 2026 10:20:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility"
         },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
