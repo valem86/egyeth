@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:19:41.318Z",
+  "generatedAt": "2026-12-24T23:01:16.338Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,6 +32,24 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
+        },
+        {
+          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
+          "link": "https://allafrica.com/stories/202612240296.html",
+          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
+          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
+        },
+        {
+          "title": "Somalia: Somalia and Russia Hold High-Level Talks in Moscow to Strengthen Bilateral Relations",
+          "link": "https://allafrica.com/stories/202612240295.html",
+          "description": "[Shabelle] Moscow, Russia -- Somalia and Russia have held high-level bilateral talks in Moscow aimed at strengthening their longstanding diplomatic relations and expanding cooperation in economic and legal affairs.",
+          "pubDate": "Thu, 24 Dec 2026 10:28:41 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somalia and Russia Hold High-Level Talks in Moscow to Strengthen Bilateral Relations"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -167,39 +185,12 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
-        },
-        {
-          "title": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha",
-          "link": "https://hornobserver.com/articles/3823/Somalia-Qatar-Discuss-Infrastructure-Cooperation-in-Doha",
-          "description": "The meeting focused on opportunities to expand cooperation between Somalia and Qatar, particularly through exchanging technical expertise and experience in urban planning, municipal administration and infrastructure development. The discussions also addressed the potential for broader partnerships to support Somalia's reconstruction priorities and sustainable development objectives. Minister Ayub Ismail Yusuf described the discussions as part of continuing efforts to strengthen relations between the two countries. The Somali minister also welcomed the continued development of relations between",
-          "pubDate": "Mon, 14 Dec 2026 20:58:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
-        {
-          "title": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026",
-          "link": "http://www.africaleader.com/news/279522488/uae-gsu-completes-six-solar-plants-totalling-80-mw-in-africa-in-2026",
-          "source": "africaleader.com",
-          "pubDate": "2026-12-24T16:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026"
-        },
         {
           "title": "Speciale infrastrutture: Etiopia, ambasciatori in visita al cantiere del nuovo aeroporto internazionale di Bishoftu",
           "link": "https://www.agenzianova.com/a/0/8169005/2026-12-24/speciale-infrastrutture-etiopia-ambasciatori-in-visita-al-cantiere-del-nuovo-aeroporto-internazionale-di-bishoftu",
@@ -226,24 +217,6 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
-        },
-        {
-          "title": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation",
-          "link": "http://www.asiabulletin.com/news/279516084/jetours-return-of-the-cheetah-horn-of-africa-wins-aaca-award-for-its-long-term-conservation",
-          "source": "asiabulletin.com",
-          "pubDate": "2026-12-21T23:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation"
-        },
-        {
-          "title": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
-          "link": "https://allafrica.com/stories/202612210082.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-21T06:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -370,6 +343,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
@@ -575,6 +557,15 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Cairo tops global pollution ranking as thick haze blankets capital",
+          "link": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
+          "description": "A thick blanket of dust hung over Cairo on Thursday as the Egyptian capital ranked the world's most polluted major city for a second straight day, according to Swiss monitoring company IQAir",
+          "pubDate": "Thu, 24 Dec 2026 17:15:37 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Cairo tops global pollution ranking as thick haze blankets capital"
+        },
         {
           "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
           "link": "http://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
