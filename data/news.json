@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:55:11.702Z",
+  "generatedAt": "2026-12-26T00:07:20.140Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,24 +32,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
-        },
-        {
-          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
-          "link": "https://allafrica.com/stories/202612240296.html",
-          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
-          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
-        },
-        {
-          "title": "Somalia: Somalia and Russia Hold High-Level Talks in Moscow to Strengthen Bilateral Relations",
-          "link": "https://allafrica.com/stories/202612240295.html",
-          "description": "[Shabelle] Moscow, Russia -- Somalia and Russia have held high-level bilateral talks in Moscow aimed at strengthening their longstanding diplomatic relations and expanding cooperation in economic and legal affairs.",
-          "pubDate": "Thu, 24 Dec 2026 10:28:41 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somalia and Russia Hold High-Level Talks in Moscow to Strengthen Bilateral Relations"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -185,12 +167,39 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+          "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
+          "pubDate": "Fri, 25 Dec 2026 20:24:41 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
+        },
         {
           "title": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya",
           "link": "https://hornobserver.com/articles/3839/Two-Chinese-nationals-arrested-over-alleged-Sh918-million-M-Pesa-fraud-in-Kenya",
@@ -359,6 +368,15 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+          "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
+          "pubDate": "Fri, 25 Dec 2026 20:24:41 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
+        },
+        {
           "title": "'Important milestone': Libya's Tripoli airport reopens after 12 years",
           "link": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
           "description": "Libya on Thursday reopened Tripoli airport, which had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of Muammar Gaddafi.",
@@ -384,6 +402,15 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+        },
+        {
+          "title": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief",
+          "link": "https://allafrica.com/stories/202612240009.html",
+          "description": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+          "pubDate": "Thu, 24 Dec 2026 04:45:53 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief"
         },
         {
           "title": "Baboon influx fuels human-wildlife conflict in southern Ethiopian city",
@@ -519,120 +546,12 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
       "items": [
-        {
-          "title": "Egypt unveils 2027 - 2030 economic plan to boost manufacturing , private investment",
-          "link": "http://www.bignewsnetwork.com/news/279523134/egypt-unveils-2027-2030-economic-plan-to-boost-manufacturing-private-investment",
-          "source": "bignewsnetwork.com",
-          "pubDate": "2026-12-24T16:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt unveils 2027 - 2030 economic plan to boost manufacturing , private investment"
-        },
-        {
-          "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
-          "link": "https://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
-          "source": "africanews.com",
-          "pubDate": "2026-12-24T16:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia wants Egypt to pay billions for blocked River Nile projects"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "philippinetimes.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.mexicostar.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "mexicostar.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.neworleanssun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "neworleanssun.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.cincinnatisun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "cincinnatisun.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.albuquerqueexpress.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "albuquerqueexpress.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.srilankasource.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "srilankasource.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-          "link": "http://www.israelherald.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-          "source": "israelherald.com",
-          "pubDate": "2026-12-24T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
-        },
-        {
-          "title": "East Africa : Uganda Targets 89 Million FMD Vaccine Doses Annually As Nakyesasa Factory Breaks Ground",
-          "link": "https://allafrica.com/stories/202612230634.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-23T21:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "East Africa : Uganda Targets 89 Million FMD Vaccine Doses Annually As Nakyesasa Factory Breaks Ground"
-        },
         {
           "title": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey",
           "link": "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/",
@@ -641,87 +560,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey"
-        },
-        {
-          "title": "Let grow wealth with local rice",
-          "link": "https://thebftonline.com/article/let-s-grow-wealth-with-local-rice",
-          "source": "thebftonline.com",
-          "pubDate": "2026-12-23T14:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Let grow wealth with local rice"
-        },
-        {
-          "title": "Promoting Illegal Aliens Above American Citizens",
-          "link": "https://patriotpost.us/articles/1003745-promoting-illegal-aliens-above-american-citizens",
-          "source": "patriotpost.us",
-          "pubDate": "2026-12-22T18:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Promoting Illegal Aliens Above American Citizens"
-        },
-        {
-          "title": "The Heroes That Molded Me : Cheikh Anta Diop – Ghanamma . com",
-          "link": "https://www.ghanamma.com/2026/12/22/the-heroes-that-molded-me-cheikh-anta-diop/",
-          "source": "ghanamma.com",
-          "pubDate": "2026-12-22T18:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Heroes That Molded Me : Cheikh Anta Diop – Ghanamma . com"
-        },
-        {
-          "title": "From de Chirico to Paolini :  The Ancient Body  traces a century of Italian classicism",
-          "link": "https://artdaily.com/story/1049",
-          "source": "artdaily.com",
-          "pubDate": "2026-12-22T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "From de Chirico to Paolini :  The Ancient Body  traces a century of Italian classicism"
-        },
-        {
-          "title": "the temperate region of the world cannot do without importing a range of commodities ....",
-          "link": "https://yourdemocracy.net/drupal/node/62301",
-          "source": "yourdemocracy.net",
-          "pubDate": "2026-12-22T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "the temperate region of the world cannot do without importing a range of commodities ...."
-        },
-        {
-          "title": "Behold , the Lamb ! – Endtime Ministries | The Endtime Show",
-          "link": "https://www.endtime.com/urgent-questions/behold-the-lamb/",
-          "source": "endtime.com",
-          "pubDate": "2026-12-22T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Behold , the Lamb ! – Endtime Ministries | The Endtime Show"
-        },
-        {
-          "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
-          "link": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-22T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Nasdaq climbs 129 points Monday in hesitant start to new week"
-        },
-        {
-          "title": "U . S . stock markets kick off new week with moderate gains",
-          "link": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-          "source": "philippinetimes.com",
-          "pubDate": "2026-12-22T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stock markets kick off new week with moderate gains"
-        },
-        {
-          "title": "U . S . stock markets kick off new week with moderate gains",
-          "link": "http://www.argentinastar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-          "source": "argentinastar.com",
-          "pubDate": "2026-12-22T01:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stock markets kick off new week with moderate gains"
         }
       ]
     },
