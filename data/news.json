@@ -1,20 +1,11 @@
 {
-  "generatedAt": "2026-12-26T18:55:44.754Z",
+  "generatedAt": "2026-12-26T23:44:08.110Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
-        {
-          "title": "Africa: il Gruppo Dangote punta sui porti e sfida i colossi Msc e Dp World",
-          "link": "https://www.agenzianova.com/a/0/8162073/2026-12-26/africa-il-gruppo-dangote-punta-sui-porti-e-sfida-i-colossi-msc-e-dp-world",
-          "description": "26 dic 18:00 - (Agenzia Nova) - Una raffineria in Nigeria destinata a raddoppiare la propria capacita', nuovi progetti industriali in Egitto... (Res)",
-          "pubDate": "2026-12-26T18:00:05+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Africa: il Gruppo Dangote punta sui porti e sfida i colossi Msc e Dp World"
-        },
         {
           "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
           "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
@@ -41,15 +32,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
-        },
-        {
-          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
-          "link": "https://allafrica.com/stories/202612240296.html",
-          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
-          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -185,12 +167,39 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Business news: Cina, a novembre nuovo record mensile per importazioni di greggio dal Golfo",
+          "link": "https://www.agenzianova.com/a/0/8168156/2026-12-26/business-news-cina-a-novembre-nuovo-record-mensile-per-importazioni-di-greggio-dal-golfo",
+          "description": "26 dic 22:00 - (Agenzia Nova) - La Cina ha accelerato a novembre gli acquisti di petrolio greggio dai Paesi del Golfo Persico, toccando un... (Cip)",
+          "pubDate": "2026-12-26T22:00:36+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Cina, a novembre nuovo record mensile per importazioni di greggio dal Golfo"
+        },
         {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
@@ -219,15 +228,6 @@
           "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
         },
         {
-          "title": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026",
-          "link": "http://www.africaleader.com/news/279522488/uae-gsu-completes-six-solar-plants-totalling-80-mw-in-africa-in-2026",
-          "source": "africaleader.com",
-          "pubDate": "2026-12-24T16:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026"
-        },
-        {
           "title": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027",
           "link": "https://allafrica.com/stories/202612240509.html",
           "description": "[Horn Diplomat] Hargeisa -- Somaliland's cabinet unanimously approved a proposed national budget of 5.12 trillion Somaliland shillings (about $463.4 million) for 2027 on Wednesday, prioritising national security, social services, infrastructure development and economic stability, the presidency said.",
@@ -244,24 +244,6 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
-        },
-        {
-          "title": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation",
-          "link": "http://www.asiabulletin.com/news/279516084/jetours-return-of-the-cheetah-horn-of-africa-wins-aaca-award-for-its-long-term-conservation",
-          "source": "asiabulletin.com",
-          "pubDate": "2026-12-21T23:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation"
-        },
-        {
-          "title": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
-          "link": "https://allafrica.com/stories/202612210082.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-21T06:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -370,6 +352,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
@@ -411,6 +411,15 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+        },
+        {
+          "title": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief",
+          "link": "https://allafrica.com/stories/202612240009.html",
+          "description": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+          "pubDate": "Thu, 24 Dec 2026 04:45:53 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief"
         },
         {
           "title": "Woman stabbed to death on street near Pescara",
@@ -546,15 +555,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
