@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:01:51.993Z",
+  "generatedAt": "2026-12-26T13:16:16.926Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,15 +32,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
-        },
-        {
-          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
-          "link": "https://allafrica.com/stories/202612240296.html",
-          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
-          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -185,6 +176,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
         }
       ]
     },
@@ -368,15 +368,6 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: Portogallo, CaixaBank rileva Cetelem e punta alla leadership nel credito al consumo",
-          "link": "https://www.agenzianova.com/a/0/8169047/2026-12-26/business-news-portogallo-caixabank-rileva-cetelem-e-punta-alla-leadership-nel-credito-al-consumo",
-          "description": "26 dic 04:00 - (Agenzia Nova) - La spagnola CaixaBank ha raggiunto un accordo in esclusiva con il gruppo francese Bnp Paribas per acquisire... (Rum)",
-          "pubDate": "2026-12-26T04:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Portogallo, CaixaBank rileva Cetelem e punta alla leadership nel credito al consumo"
-        },
-        {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
           "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
@@ -411,6 +402,15 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+        },
+        {
+          "title": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief",
+          "link": "https://allafrica.com/stories/202612240009.html",
+          "description": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+          "pubDate": "Thu, 24 Dec 2026 04:45:53 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief"
         },
         {
           "title": "Baboon influx fuels human-wildlife conflict in southern Ethiopian city",
@@ -553,6 +553,105 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
+          "title": "From Kumasi to Africa : Women graduates set sights on the future of modest fashion – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/26/from-kumasi-to-africa-women-graduates-set-sights-on-the-future-of-modest-fashion-2/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-26T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From Kumasi to Africa : Women graduates set sights on the future of modest fashion – Ghanamma . com"
+        },
+        {
+          "title": "Egypt unveils 2027 - 2030 economic plan to boost manufacturing , private investment",
+          "link": "http://www.bignewsnetwork.com/news/279523134/egypt-unveils-2027-2030-economic-plan-to-boost-manufacturing-private-investment",
+          "source": "bignewsnetwork.com",
+          "pubDate": "2026-12-24T16:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt unveils 2027 - 2030 economic plan to boost manufacturing , private investment"
+        },
+        {
+          "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
+          "link": "https://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
+          "source": "africanews.com",
+          "pubDate": "2026-12-24T16:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia wants Egypt to pay billions for blocked River Nile projects"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "philippinetimes.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.mexicostar.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "mexicostar.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.neworleanssun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "neworleanssun.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.cincinnatisun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "cincinnatisun.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.albuquerqueexpress.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "albuquerqueexpress.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.srilankasource.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "srilankasource.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "link": "http://www.israelherald.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "source": "israelherald.com",
+          "pubDate": "2026-12-24T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data"
+        },
+        {
+          "title": "East Africa : Uganda Targets 89 Million FMD Vaccine Doses Annually As Nakyesasa Factory Breaks Ground",
+          "link": "https://allafrica.com/stories/202612230634.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-23T21:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "East Africa : Uganda Targets 89 Million FMD Vaccine Doses Annually As Nakyesasa Factory Breaks Ground"
+        },
+        {
           "title": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey",
           "link": "http://www.africanews.com/2026/12/23/egypts-poverty-rate-rises-to-366-driven-by-high-inflation-survey/",
           "description": "Egypt's poverty rate rose to 36.6% in 2023/2024 from 33.5% in 2021/22, according to figures released by the state statistics agency on Monday and reported by Reuters.",
@@ -560,6 +659,78 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egypt's poverty rate rises to 36.6%, driven by high inflation: survey"
+        },
+        {
+          "title": "Let grow wealth with local rice",
+          "link": "https://thebftonline.com/article/let-s-grow-wealth-with-local-rice",
+          "source": "thebftonline.com",
+          "pubDate": "2026-12-23T14:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Let grow wealth with local rice"
+        },
+        {
+          "title": "Promoting Illegal Aliens Above American Citizens",
+          "link": "https://patriotpost.us/articles/1003745-promoting-illegal-aliens-above-american-citizens",
+          "source": "patriotpost.us",
+          "pubDate": "2026-12-22T18:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Promoting Illegal Aliens Above American Citizens"
+        },
+        {
+          "title": "The Heroes That Molded Me : Cheikh Anta Diop – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/22/the-heroes-that-molded-me-cheikh-anta-diop/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-22T18:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Heroes That Molded Me : Cheikh Anta Diop – Ghanamma . com"
+        },
+        {
+          "title": "From de Chirico to Paolini :  The Ancient Body  traces a century of Italian classicism",
+          "link": "https://artdaily.com/story/1049",
+          "source": "artdaily.com",
+          "pubDate": "2026-12-22T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From de Chirico to Paolini :  The Ancient Body  traces a century of Italian classicism"
+        },
+        {
+          "title": "the temperate region of the world cannot do without importing a range of commodities ....",
+          "link": "https://yourdemocracy.net/drupal/node/62301",
+          "source": "yourdemocracy.net",
+          "pubDate": "2026-12-22T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "the temperate region of the world cannot do without importing a range of commodities ...."
+        },
+        {
+          "title": "Behold , the Lamb ! – Endtime Ministries | The Endtime Show",
+          "link": "https://www.endtime.com/urgent-questions/behold-the-lamb/",
+          "source": "endtime.com",
+          "pubDate": "2026-12-22T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Behold , the Lamb ! – Endtime Ministries | The Endtime Show"
+        },
+        {
+          "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
+          "link": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-22T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Nasdaq climbs 129 points Monday in hesitant start to new week"
+        },
+        {
+          "title": "U . S . stock markets kick off new week with moderate gains",
+          "link": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+          "source": "philippinetimes.com",
+          "pubDate": "2026-12-22T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stock markets kick off new week with moderate gains"
         }
       ]
     },
