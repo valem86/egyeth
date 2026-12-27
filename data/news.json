@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-27T05:53:44.266Z",
+  "generatedAt": "2026-12-27T13:28:03.048Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
+          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
+          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
+          "pubDate": "2026-12-27T13:34:54+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
+        },
         {
           "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
           "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
@@ -32,15 +41,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
-        },
-        {
-          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
-          "link": "https://allafrica.com/stories/202612240296.html",
-          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
-          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -167,24 +167,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
         }
       ]
     },
@@ -192,22 +174,22 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Business news: Kenya-Marocco, avviata consultazione pubblica su accordo contro doppia imposizione",
-          "link": "https://www.agenzianova.com/a/0/8165623/2026-12-27/business-news-kenya-marocco-avviata-consultazione-pubblica-su-accordo-contro-doppia-imposizione",
-          "description": "27 dic 06:00 - (Agenzia Nova) - Il Kenya ha avviato una consultazione pubblica su un progetto di accordo con il Marocco volto a evitare la... (Tut)",
-          "pubDate": "2026-12-27T06:00:00+01:00",
+          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
+          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
+          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
+          "pubDate": "2026-12-27T13:34:54+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: Kenya-Marocco, avviata consultazione pubblica su accordo contro doppia imposizione"
+          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
         },
         {
-          "title": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica",
-          "link": "https://www.agenzianova.com/a/0/8165622/2026-12-27/business-news-etiopia-accordo-tecnico-da-804-milioni-di-dollari-con-l-fmi-focus-su-resilienza-climatica",
-          "description": "27 dic 06:00 - (Agenzia Nova) - L'Etiopia ha raggiunto un accordo a livello tecnico con il Fondo monetario internazionale (Fmi) per nuovi finanziamenti... (Suk)",
-          "pubDate": "2026-12-27T06:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica"
+          "title": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence",
+          "link": "https://hornobserver.com/articles/3840/SJS-Somali-Media-Urged-to-Defend-Press-Freedom-and-Democratic-Values-Amid-Expanding-Chinese-Influence",
+          "description": "At a time when independent Somali media are struggling with declining funding, shrinking advertising revenues and threats of censorship, a new set of challenges is emerging. These include the growing use of sponsored media engagement, online influence activities, training journalists in solicitation of communist party ideologies, and spreading political communication messaging that could undermine editorial independence, critical journalism and media pluralism in Somalia that advocates for human rights and democracy. Throughout 2025 and 2026, the Chinese Embassy in Somalia intensified its enga",
+          "pubDate": "Sun, 27 Dec 2026 09:34:21 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence"
         },
         {
           "title": "Ethiopia in the Next World Order : Player or Pawn ?",
@@ -226,15 +208,6 @@
           "lang": "en",
           "description": "",
           "titleIt": "Somalia : Irro Says Self - Declared Somaliland Is  Not an Enemy to Anyone"
-        },
-        {
-          "title": "Business news: Cina, a novembre nuovo record mensile per importazioni di greggio dal Golfo",
-          "link": "https://www.agenzianova.com/a/0/8168156/2026-12-26/business-news-cina-a-novembre-nuovo-record-mensile-per-importazioni-di-greggio-dal-golfo",
-          "description": "26 dic 22:00 - (Agenzia Nova) - La Cina ha accelerato a novembre gli acquisti di petrolio greggio dai Paesi del Golfo Persico, toccando un... (Cip)",
-          "pubDate": "2026-12-26T22:00:36+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Cina, a novembre nuovo record mensile per importazioni di greggio dal Golfo"
         },
         {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
@@ -370,6 +343,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
+        },
+        {
+          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
+          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
+          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
+          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
@@ -377,13 +359,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica",
-          "link": "https://www.agenzianova.com/a/0/8165622/2026-12-27/business-news-etiopia-accordo-tecnico-da-804-milioni-di-dollari-con-l-fmi-focus-su-resilienza-climatica",
-          "description": "27 dic 06:00 - (Agenzia Nova) - L'Etiopia ha raggiunto un accordo a livello tecnico con il Fondo monetario internazionale (Fmi) per nuovi finanziamenti... (Suk)",
-          "pubDate": "2026-12-27T06:00:00+01:00",
+          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
+          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
+          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
+          "pubDate": "2026-12-27T13:34:54+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica"
+          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
         },
         {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
@@ -420,6 +402,15 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+        },
+        {
+          "title": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief",
+          "link": "https://allafrica.com/stories/202612240009.html",
+          "description": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+          "pubDate": "Thu, 24 Dec 2026 04:45:53 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief"
         },
         {
           "title": "Woman stabbed to death on street near Pescara",
@@ -537,24 +528,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
         }
       ]
     },
@@ -565,24 +538,6 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica",
-          "link": "https://www.agenzianova.com/a/0/8165622/2026-12-27/business-news-etiopia-accordo-tecnico-da-804-milioni-di-dollari-con-l-fmi-focus-su-resilienza-climatica",
-          "description": "27 dic 06:00 - (Agenzia Nova) - L'Etiopia ha raggiunto un accordo a livello tecnico con il Fondo monetario internazionale (Fmi) per nuovi finanziamenti... (Suk)",
-          "pubDate": "2026-12-27T06:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Etiopia, accordo tecnico da 804 milioni di dollari con l'Fmi, focus su resilienza climatica"
-        },
-        {
-          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
-          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
-          "source": "capitalethiopia.com",
-          "pubDate": "2026-12-27T03:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
-        },
         {
           "title": "Cairo tops global pollution ranking as thick haze blankets capital",
           "link": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
@@ -627,33 +582,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
-        },
-        {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
         }
       ]
     }
