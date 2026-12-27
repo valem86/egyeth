@@ -1,20 +1,11 @@
 {
-  "generatedAt": "2026-12-27T13:28:03.048Z",
+  "generatedAt": "2026-12-27T18:54:45.134Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
-        {
-          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
-          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
-          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
-          "pubDate": "2026-12-27T13:34:54+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
-        },
         {
           "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
           "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
@@ -41,6 +32,15 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027"
+        },
+        {
+          "title": "Somalia: UN Extends African Union Force in Somalia for Another Year",
+          "link": "https://allafrica.com/stories/202612240296.html",
+          "description": "[Shabelle] New York -- The UN Security Council on Wednesday extended the mandate for the African Union force in Somalia until the end of next year, while outlining an expected final departure by 2029.",
+          "pubDate": "Thu, 24 Dec 2026 10:28:42 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: UN Extends African Union Force in Somalia for Another Year"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -174,13 +174,31 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
-          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
-          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
-          "pubDate": "2026-12-27T13:34:54+01:00",
+          "title": "Sudan: Ue; escalation ostilita' lungo confine con Etiopia rischia di destabilizzare ulteriormente regione",
+          "link": "https://www.agenzianova.com/a/0/8171426/2026-12-27/sudan-ue-escalation-ostilita-lungo-confine-con-etiopia-rischia-di-destabilizzare-ulteriormente-regione",
+          "description": "27 dic 18:59 - (Agenzia Nova) - L'escalation delle ostilita' che coinvolgono le Forze di supporto rapido e le Forze armate sudanesi lungo il... (Beb)",
+          "pubDate": "2026-12-27T18:59:05+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
+          "titleIt": "Sudan: Ue; escalation ostilita' lungo confine con Etiopia rischia di destabilizzare ulteriormente regione"
+        },
+        {
+          "title": "Sudan: dichiarazione congiunta di sei Paesi contro incursioni Rsf dal territorio etiope (2)",
+          "link": "https://www.agenzianova.com/a/0/8171368/2026-12-27/sudan-dichiarazione-congiunta-di-sei-paesi-contro-incursioni-rsf-dal-territorio-etiope-2",
+          "description": "27 dic 18:20 - (Agenzia Nova) - Nella nota si evidenzia anche \"l'importanza della cooperazione tra i Paesi vicini del Sudan affinche' adottino... (Inn)",
+          "pubDate": "2026-12-27T18:20:28+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan: dichiarazione congiunta di sei Paesi contro incursioni Rsf dal territorio etiope (2)"
+        },
+        {
+          "title": "Somalia : Year in Review 2026 | Garowe Online",
+          "link": "https://www.garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-27T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Year in Review 2026 | Garowe Online"
         },
         {
           "title": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence",
@@ -334,24 +352,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
-          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
-          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
-          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
@@ -359,13 +359,22 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido",
-          "link": "https://www.agenzianova.com/a/0/8170833/2026-12-27/sudan-egitto-accusa-etiopia-di-sostenere-forze-supporto-rapido",
-          "description": "27 dic 13:34 - (Agenzia Nova) - L'Egitto ha accusato l'Etiopia di sostenere le Forze di supporto rapido (Rsf), il gruppo paramilitare guidato... (Res)",
-          "pubDate": "2026-12-27T13:34:54+01:00",
+          "title": "Sudan: Ue; escalation ostilita' lungo confine con Etiopia rischia di destabilizzare ulteriormente regione",
+          "link": "https://www.agenzianova.com/a/0/8171426/2026-12-27/sudan-ue-escalation-ostilita-lungo-confine-con-etiopia-rischia-di-destabilizzare-ulteriormente-regione",
+          "description": "27 dic 18:59 - (Agenzia Nova) - L'escalation delle ostilita' che coinvolgono le Forze di supporto rapido e le Forze armate sudanesi lungo il... (Beb)",
+          "pubDate": "2026-12-27T18:59:05+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Sudan: Egitto accusa Etiopia di sostenere Forze supporto rapido"
+          "titleIt": "Sudan: Ue; escalation ostilita' lungo confine con Etiopia rischia di destabilizzare ulteriormente regione"
+        },
+        {
+          "title": "Sudan: dichiarazione congiunta di sei Paesi contro incursioni Rsf dal territorio etiope (2)",
+          "link": "https://www.agenzianova.com/a/0/8171368/2026-12-27/sudan-dichiarazione-congiunta-di-sei-paesi-contro-incursioni-rsf-dal-territorio-etiope-2",
+          "description": "27 dic 18:20 - (Agenzia Nova) - Nella nota si evidenzia anche \"l'importanza della cooperazione tra i Paesi vicini del Sudan affinche' adottino... (Inn)",
+          "pubDate": "2026-12-27T18:20:28+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan: dichiarazione congiunta di sei Paesi contro incursioni Rsf dal territorio etiope (2)"
         },
         {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
@@ -402,15 +411,6 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
-        },
-        {
-          "title": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief",
-          "link": "https://allafrica.com/stories/202612240009.html",
-          "description": "[UN News] \"Peace is not a seasonal gesture,\" Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-          "pubDate": "Thu, 24 Dec 2026 04:45:53 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: 'Choose Peace' As Millions Face War This Holiday Season - UN Chief"
         },
         {
           "title": "Woman stabbed to death on street near Pescara",
@@ -533,7 +533,188 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "The new £9 . 8bn mega airport with its own gardens set to be 3 times bigger than Heathrow | World | News",
+          "link": "https://www.express.co.uk/news/world/2277290/new-Bishoftu-International-Airport-latest",
+          "source": "express.co.uk",
+          "pubDate": "2026-12-27T18:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The new £9 . 8bn mega airport with its own gardens set to be 3 times bigger than Heathrow | World | News"
+        },
+        {
+          "title": "Pakistan on brink of turmoil as terrorism threatens state from all directions : Report",
+          "link": "https://ianslive.in/pakistan-on-brink-of-turmoil-as-terrorism-threatens-state-from-all-directions-report--20261227175357",
+          "source": "ianslive.in",
+          "pubDate": "2026-12-27T18:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Pakistan on brink of turmoil as terrorism threatens state from all directions : Report"
+        },
+        {
+          "title": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/27/from-ruin-to-republic-south-sudans-hard-won-sovereignty-and-the-unfinished-struggle-for-governance-5/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-27T16:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com"
+        },
+        {
+          "title": "Hezbollah halts Beirut airport protests to bury military chief killed by IDF",
+          "link": "https://www.jpost.com/middle-east/article-919497",
+          "source": "jpost.com",
+          "pubDate": "2026-12-27T15:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Hezbollah halts Beirut airport protests to bury military chief killed by IDF"
+        },
+        {
+          "title": "How they voted : Ryan , Riley on computer exports , forest sale",
+          "link": "https://www.dailyfreeman.com/2026/12/27/how-they-voted-ryan-riley-on-computer-exports-forest-sale/",
+          "source": "dailyfreeman.com",
+          "pubDate": "2026-12-27T15:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "How they voted : Ryan , Riley on computer exports , forest sale"
+        },
+        {
+          "title": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/27/from-ruin-to-republic-south-sudans-hard-won-sovereignty-and-the-unfinished-struggle-for-governance-4/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-27T15:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com"
+        },
+        {
+          "title": "Somalia : Year in Review 2026 | Garowe Online",
+          "link": "https://www.garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-27T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Year in Review 2026 | Garowe Online"
+        },
+        {
+          "title": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/27/from-ruin-to-republic-south-sudans-hard-won-sovereignty-and-the-unfinished-struggle-for-governance-3/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-27T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From Ruin to Republic : South Sudan Hard - Won Sovereignty and the Unfinished Struggle for Governance – Ghanamma . com"
+        },
+        {
+          "title": "1 Year Later : How A Deadly Crackdown and US War Ended Iran Nationwide Protests",
+          "link": "https://eaworldview.com/2026/12/1-year-after-irans-nationwide-protests/",
+          "source": "eaworldview.com",
+          "pubDate": "2026-12-27T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "1 Year Later : How A Deadly Crackdown and US War Ended Iran Nationwide Protests"
+        },
+        {
+          "title": "World Business | The Peninsula Qatar",
+          "link": "https://thepeninsulaqatar.com/category/World-Business",
+          "source": "thepeninsulaqatar.com",
+          "pubDate": "2026-12-27T12:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "World Business | The Peninsula Qatar"
+        },
+        {
+          "title": "Africa | The Peninsula Qatar",
+          "link": "https://thepeninsulaqatar.com/category/Africa",
+          "source": "thepeninsulaqatar.com",
+          "pubDate": "2026-12-27T12:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Africa | The Peninsula Qatar"
+        },
+        {
+          "title": "Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026",
+          "link": "https://en.people.cn/n3/2026/1227/c90000-20533371.html",
+          "source": "en.people.cn",
+          "pubDate": "2026-12-27T10:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026"
+        },
+        {
+          "title": "Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026",
+          "link": "http://en.people.cn/n3/2026/1227/c90000-20533371.html",
+          "source": "en.people.cn",
+          "pubDate": "2026-12-27T10:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026"
+        },
+        {
+          "title": "Mideast seeks way out of turmoil",
+          "link": "https://pmnewsnigeria.com/2026/12/27/mideast-seeks-way-out-of-turmoil/",
+          "source": "pmnewsnigeria.com",
+          "pubDate": "2026-12-27T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Mideast seeks way out of turmoil"
+        },
+        {
+          "title": "A Year ago , Protests rocked Iran – despite a Turbulent 12 months , Islamic Republic exudes Control",
+          "link": "https://www.juancole.com/2026/12/protests-turbulent-republic.html",
+          "source": "juancole.com",
+          "pubDate": "2026-12-27T08:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "A Year ago , Protests rocked Iran – despite a Turbulent 12 months , Islamic Republic exudes Control"
+        },
+        {
+          "title": "BJP Bengal Sweep , BRICS Diplomacy , Women Quota Law , Trade Deals Mark 2026 For PM Modi",
+          "link": "https://www.dailyexcelsior.com/bjps-bengal-sweep-brics-diplomacy-womens-quota-law-trade-deals-mark-2026-for-pm-modi/",
+          "source": "dailyexcelsior.com",
+          "pubDate": "2026-12-27T08:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "BJP Bengal Sweep , BRICS Diplomacy , Women Quota Law , Trade Deals Mark 2026 For PM Modi"
+        },
+        {
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "link": "https://www.asiaone.com/asia/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed",
+          "source": "asiaone.com",
+          "pubDate": "2026-12-27T08:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed"
+        },
+        {
+          "title": "Why Europe next migration crisis may come from its eastern border",
+          "link": "https://www.euronews.com/2026/12/27/why-europes-next-migration-crisis-may-come-from-its-eastern-border",
+          "source": "euronews.com",
+          "pubDate": "2026-12-27T07:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Why Europe next migration crisis may come from its eastern border"
+        },
+        {
+          "title": "Syria unveils $26bn Damascus Gateway project , selects Qatar - Egypt - Türkiye consortium",
+          "link": "https://tradearabia.com:443/News/491802/Syria-unveils-$26bn-Damascus-Gateway-project-selects-Qatar-Egypt-T%C3%BCrkiye-consortium",
+          "source": "tradearabia.com",
+          "pubDate": "2026-12-27T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Syria unveils $26bn Damascus Gateway project , selects Qatar - Egypt - Türkiye consortium"
+        },
+        {
+          "title": "Syria unveils $26bn Damascus Gateway project , selects Qatar - Egypt - Türkiye consortium",
+          "link": "https://tradearabia.com:443/News/491802/Syria-unveils-%2426bn-Damascus-Gateway-project-selects-Qatar-Egypt-T%C3%BCrkiye-consortium",
+          "source": "tradearabia.com",
+          "pubDate": "2026-12-27T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Syria unveils $26bn Damascus Gateway project , selects Qatar - Egypt - Türkiye consortium"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
