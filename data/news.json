@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:01:31.086Z",
+  "generatedAt": "2026-12-29T12:40:38.535Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,24 +32,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
-        },
-        {
-          "title": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget",
-          "link": "https://allafrica.com/stories/202612280191.html",
-          "description": "[Shabelle] Dhuusamareeb -- Galmudug regional leader Liibaan Ahmed Hassan has signed three laws and approved the regional government's 2027 annual budget following their passage by the Galmudug Parliament.",
-          "pubDate": "Mon, 28 Dec 2026 10:23:20 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget"
-        },
-        {
-          "title": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander",
-          "link": "https://allafrica.com/stories/202612280189.html",
-          "description": "[Shabelle] Mogadishu, Somalia -- Somali President Hassan Sheikh Mohamud has appointed Major General Mohamed Tahliil Bihi as the new commander of the Somali National Army's (SNA) Ground Forces.",
-          "pubDate": "Mon, 28 Dec 2026 10:23:19 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -183,6 +165,42 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+        },
+        {
+          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
+          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
+        },
+        {
+          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
+          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
+          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
+          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
+        },
+        {
+          "title": "America war - fighting footprint in Africa",
+          "link": "https://www.nationofchange.org/2017/04/28/americas-war-fighting-footprint-africa/",
+          "source": "nationofchange.org",
+          "pubDate": "2026-12-29T05:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "America war - fighting footprint in Africa"
+        },
+        {
           "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
           "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
           "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
@@ -190,15 +208,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Mon, 28 Dec 2026 16:51:14 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme"
         },
         {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
@@ -219,6 +228,33 @@
           "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
         },
         {
+          "title": "Somalia : Somaliland President Pardons 681 Prisoners to Mark Recognition Anniversary",
+          "link": "https://allafrica.com/stories/202612280046.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-28T07:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Somaliland President Pardons 681 Prisoners to Mark Recognition Anniversary"
+        },
+        {
+          "title": "Somalia : Somaliland President Pardons 681 Prisoners Ahead of December 26 Celebrations",
+          "link": "https://allafrica.com/stories/202612280097.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-28T07:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Somaliland President Pardons 681 Prisoners Ahead of December 26 Celebrations"
+        },
+        {
+          "title": "Somalia : Year in Review 2026 | Garowe Online",
+          "link": "https://www.garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-27T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Year in Review 2026 | Garowe Online"
+        },
+        {
           "title": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence",
           "link": "https://hornobserver.com/articles/3840/SJS-Somali-Media-Urged-to-Defend-Press-Freedom-and-Democratic-Values-Amid-Expanding-Chinese-Influence",
           "description": "At a time when independent Somali media are struggling with declining funding, shrinking advertising revenues and threats of censorship, a new set of challenges is emerging. These include the growing use of sponsored media engagement, online influence activities, training journalists in solicitation of communist party ideologies, and spreading political communication messaging that could undermine editorial independence, critical journalism and media pluralism in Somalia that advocates for human rights and democracy. Throughout 2025 and 2026, the Chinese Embassy in Somalia intensified its enga",
@@ -226,6 +262,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence"
+        },
+        {
+          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
+          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
+          "source": "capitalethiopia.com",
+          "pubDate": "2026-12-27T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
+        },
+        {
+          "title": "Somalia : Irro Says Self - Declared Somaliland Is  Not an Enemy to Anyone",
+          "link": "https://www.garoweonline.com/en/news/somaliland/somalia-irro-says-self-declared-somaliland-is-not-an-enemy-to-anyone",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-27T01:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Irro Says Self - Declared Somaliland Is  Not an Enemy to Anyone"
         },
         {
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
@@ -255,6 +309,15 @@
           "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
         },
         {
+          "title": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026",
+          "link": "http://www.africaleader.com/news/279522488/uae-gsu-completes-six-solar-plants-totalling-80-mw-in-africa-in-2026",
+          "source": "africaleader.com",
+          "pubDate": "2026-12-24T16:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "UAE GSU completes six solar plants totalling 80 MW in Africa in 2026"
+        },
+        {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
           "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
           "description": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
@@ -264,94 +327,22 @@
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
         },
         {
-          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
-          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
-          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
-          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
-          "source": "Horn Observer",
+          "title": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation",
+          "link": "http://www.asiabulletin.com/news/279516084/jetours-return-of-the-cheetah-horn-of-africa-wins-aaca-award-for-its-long-term-conservation",
+          "source": "asiabulletin.com",
+          "pubDate": "2026-12-21T23:15:00Z",
           "lang": "en",
-          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
+          "description": "",
+          "titleIt": "JETOUR Return of the Cheetah : Horn of Africa Wins AACA Award For Its Long - term Conservation"
         },
         {
-          "title": "Somalia Warns of Foreign Interference in National Army",
-          "link": "https://hornobserver.com/articles/3834/Somalia-Warns-of-Foreign-Interference-in-National-Army",
-          "description": "In a press statement issued on 20 December, the Office of National Security said it was closely monitoring what it described as hostile plans targeting the country's security institutions. It alleged that the efforts were intended to divide the national army, weaken its cohesion and undermine the foundations of the Somali state. The office said the alleged activities involved political and clan-based mobilisation, including the use of politicians and social media platforms to encourage soldiers to leave military bases and frontline positions. It described such appeals as unlawful interference ",
-          "pubDate": "Sun, 20 Dec 2026 17:39:34 +0300",
-          "source": "Horn Observer",
+          "title": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
+          "link": "https://allafrica.com/stories/202612210082.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-21T06:15:00Z",
           "lang": "en",
-          "titleIt": "Somalia Warns of Foreign Interference in National Army"
-        },
-        {
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-          "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
-        },
-        {
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
-        },
-        {
-          "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
-          "link": "https://hornobserver.com/articles/3830/UAE-Facilitates-Potential-Meeting-Between-Lapid-and-Irro",
-          "description": "The reported efforts come amid heightened tensions between Somalia and Israel following Israel's illegal recognition of the Somaliland Administration as an independent state on December 26, 2025. The Federal Government of Somalia strongly rejects the decision, maintaining that the territory remains an integral part of the Federal Republic of Somalia. According to security sources, the UAE is working to bring Israel closer to the Somaliland Administration, allegedly using its influence with the Israeli government to strengthen the administration's position and undermine the authority of the Fed",
-          "pubDate": "Thu, 17 Dec 2026 23:01:39 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
-          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
-          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
-          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
-        },
-        {
-          "title": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say",
-          "link": "https://hornobserver.com/articles/3826/Somalias-Information-Minister-Threatens-Journalists-with-Arrests-and-Media-Closures-Over-Baidoa-Conflict-Reporting-SJS-Say",
-          "description": "On 11 December 2026, during an event held in Mogadishu, Minister of Information, Culture and Tourism, Abdulfatah Kasim Mohamud, delivered a speech in which he adopted a strongly confrontational tone, threatening journalists and media organizations with government action, including closure of media outlets, revocation of licenses and possible arrest. His remarks targeted media outlets that he accused of opposing the Somali Federal Government's actions in Southwest State. He also made unsubstantiated allegations linking independent media coverage of the armed conflict in Southwest State to the U",
-          "pubDate": "Wed, 16 Dec 2026 21:42:53 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
+          "description": "",
+          "titleIt": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland"
         }
       ]
     },
@@ -359,184 +350,184 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Mon, 28 Dec 2026 16:51:14 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme"
+          "title": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh",
+          "link": "https://www.agenzianova.com/a/0/8178852/2026-12-29/speciale-difesa-turchia-accordo-per-esportazione-di-sei-elicotteri-militari-atak-in-bangladesh",
+          "description": "29 dic 13:30 - (Agenzia Nova) - La Turchia ha siglato un accordo che prevede l'esportazione di sei elicotteri T129 Atak in Bangladesh. Secondo... (Tua)",
+          "pubDate": "2026-12-29T13:30:20+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh"
         },
         {
-          "title": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement",
-          "link": "https://allafrica.com/stories/202612280230.html",
-          "description": "[Darfur Network for Human Rights] The Darfur Network for Human Rights (DNHR) is alarmed by renewed reports of civilian deaths, injuries and displacement in West Kordofan, Gedaref, Blue Nile and Central Darfur. We call on all parties to the conflict to protect civilians, allow humanitarian teams to reach affected communities and cooperate with independent investigations into reported violations.",
-          "pubDate": "Mon, 28 Dec 2026 13:03:50 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement"
-        },
-        {
-          "title": "Nigeria: Expired Military Clearance Threatens Humanitarian Cargo Movements in North-East",
-          "link": "https://allafrica.com/stories/202612280225.html",
-          "description": "[This Day] Group wants temporary military authorisationEmmanuel Addeh in AbujaThe movement of humanitarian supplies to conflict-affected communities in Nigeria's North-east could face disruptions following the expiration of military clearance required for the transportation of humanitarian cargo, according to a document detailing a coordination meeting of humanitarian organisations in Maiduguri.",
-          "pubDate": "Mon, 28 Dec 2026 13:01:46 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Nigeria: Expired Military Clearance Threatens Humanitarian Cargo Movements in North-East"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
-        },
-        {
-          "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
-          "link": "https://hornobserver.com/articles/3843/Trumps-Fixation-on-Somalis-Why-Target-Less-Than-01-of-America",
-          "description": "On 27 December 2026, Trump took to Truth Social to announce that his administration would prohibit remittances from the United States to Somalia. Invoking national security, the president alleged that money transferred by Somali immigrants routinely reaches criminals and terrorist organisations. Reuters reported that Trump provided no evidence in his announcement to substantiate that sweeping allegation. Consider the numbers. According to Associated Press reporting based on the American Community Survey, approximately 260,000 people of Somali descent lived in the United States in 2024, against",
-          "pubDate": "Mon, 28 Dec 2026 11:09:11 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
-        },
-        {
-          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-          "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
-          "pubDate": "Fri, 25 Dec 2026 20:24:41 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
-        },
-        {
-          "title": "'Important milestone': Libya's Tripoli airport reopens after 12 years",
-          "link": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
-          "description": "Libya on Thursday reopened Tripoli airport, which had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of Muammar Gaddafi.",
-          "pubDate": "Fri, 25 Dec 2026 13:00:43 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "'Important milestone': Libya's Tripoli airport reopens after 12 years"
-        },
-        {
-          "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
-          "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
-          "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
-          "pubDate": "Fri, 25 Dec 2026 13:21:28 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
-        },
-        {
-          "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-          "description": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
-          "pubDate": "Thu, 24 Dec 2026 08:40:13 GMT",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
           "source": "BBC Africa",
           "lang": "en",
-          "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
         },
         {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_5c30b076-526f-40cb-9c98-39558629dd26.html",
-          "description": "(ANSA) - ROME, 23 DIC - - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reporte",
-          "pubDate": "Wed, 23 Dec 2026 12:16:13 +0100",
-          "source": "ANSA English",
+          "title": "Sudan Ethiopia border shut as Khartoum recalls envoy",
+          "link": "https://www.newdelhitimes.com/sudan-ethiopia-aggressor-state-gallabat-border-closed-rsf/",
+          "source": "newdelhitimes.com",
+          "pubDate": "2026-12-29T11:15:00Z",
           "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
+          "description": "",
+          "titleIt": "Sudan Ethiopia border shut as Khartoum recalls envoy"
         },
         {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/general_news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_a560235e-c970-4583-9a24-88b2588b9457.html",
-          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
-          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
-          "source": "ANSA English",
+          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+          "link": "https://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+          "source": "africanews.com",
+          "pubDate": "2026-12-29T10:45:00Z",
           "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
+          "description": "",
+          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
         },
         {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_dd622e15-24cc-45f0-93b0-10faf634afe8.html",
-          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
-          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
-          "source": "ANSA English",
+          "title": "UN Security Council Discusses Sudan - Ethiopia Border Tensions",
+          "link": "https://english.globalarabnetwork.com/2026/12/29/un-security-council-discusses-sudan-ethiopia-border-tensions/",
+          "source": "english.globalarabnetwork.com",
+          "pubDate": "2026-12-29T10:00:00Z",
           "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
+          "description": "",
+          "titleIt": "UN Security Council Discusses Sudan - Ethiopia Border Tensions"
         },
         {
-          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
-          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
-          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
-          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
-          "source": "Horn Observer",
+          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
+          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
+          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
         },
         {
-          "title": "EUCAP Trains Somali Officials in Maritime Law Enforcement",
-          "link": "https://hornobserver.com/articles/3835/EUCAP-Trains-Somali-Officials-in-Maritime-Law-Enforcement",
-          "description": "The programme focused on helping Somali authorities translate international maritime commitments into practical legal, administrative and operational measures. It brought together relevant areas of maritime governance, with an emphasis on improving institutional capacity to apply international standards within Somalia's maritime sector. Participants took part in practical exercises and examined real-world case studies covering maritime safety and security, environmental protection, search and rescue operations, wreck removal, maritime liability, admiralty law and maritime law enforcement. The ",
-          "pubDate": "Sun, 20 Dec 2026 20:40:55 +0300",
-          "source": "Horn Observer",
+          "title": "Best Places to Live in Ethiopia for Expats 2026",
+          "link": "https://www.riotimesonline.com/best-places-to-live-in-ethiopia-for-expats-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-29T08:00:00Z",
           "lang": "en",
-          "titleIt": "EUCAP Trains Somali Officials in Maritime Law Enforcement"
+          "description": "",
+          "titleIt": "Best Places to Live in Ethiopia for Expats 2026"
         },
         {
-          "title": "Russian-Linked Military Base Attacked in Mali's Gao",
-          "link": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao",
-          "description": "The attack reportedly targeted Camp Firhoun Ag Al-Ansar, a military installation used by Malian forces and Russian personnel involved in operations across northern Mali and areas bordering Niger and Burkina Faso. Local sources said the attackers used unmanned aerial vehicles and projectiles to strike the strategic military facility. Initial reports alleged that a Russian Africa Corps Su-24 fighter aircraft and two helicopters belonging to the Malian military were destroyed. The reported losses have not been independently verified. Neither Mali's military authorities nor Russia's Africa Corps h",
-          "pubDate": "Thu, 17 Dec 2026 23:13:31 +0300",
-          "source": "Horn Observer",
+          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
+          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
+          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
+          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Russian-Linked Military Base Attacked in Mali's Gao"
+          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
         },
         {
-          "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
-          "link": "https://hornobserver.com/articles/3830/UAE-Facilitates-Potential-Meeting-Between-Lapid-and-Irro",
-          "description": "The reported efforts come amid heightened tensions between Somalia and Israel following Israel's illegal recognition of the Somaliland Administration as an independent state on December 26, 2025. The Federal Government of Somalia strongly rejects the decision, maintaining that the territory remains an integral part of the Federal Republic of Somalia. According to security sources, the UAE is working to bring Israel closer to the Somaliland Administration, allegedly using its influence with the Israeli government to strengthen the administration's position and undermine the authority of the Fed",
-          "pubDate": "Thu, 17 Dec 2026 23:01:39 +0300",
-          "source": "Horn Observer",
+          "title": "A Shield Against Emerging Threats : Bangladesh Acquisition Of MRCA And Indigenous UAV Capabilities - OpEd",
+          "link": "https://www.eurasiareview.com/28122026-a-shield-against-emerging-threats-bangladeshs-acquisition-of-mrca-and-indigenous-uav-capabilities-oped/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-12-29T06:15:00Z",
           "lang": "en",
-          "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
+          "description": "",
+          "titleIt": "A Shield Against Emerging Threats : Bangladesh Acquisition Of MRCA And Indigenous UAV Capabilities - OpEd"
         },
         {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
+          "title": "Eswatini to Tax Fuel at the Border",
+          "link": "https://www.riotimesonline.com/eswatini-fuel-tax-importation-1-january-2027/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-29T06:15:00Z",
           "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
+          "description": "",
+          "titleIt": "Eswatini to Tax Fuel at the Border"
         },
         {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
+          "title": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa",
+          "link": "https://allafrica.com/stories/202612290070.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
           "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
+          "description": "",
+          "titleIt": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa"
         },
         {
-          "title": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say",
-          "link": "https://hornobserver.com/articles/3826/Somalias-Information-Minister-Threatens-Journalists-with-Arrests-and-Media-Closures-Over-Baidoa-Conflict-Reporting-SJS-Say",
-          "description": "On 11 December 2026, during an event held in Mogadishu, Minister of Information, Culture and Tourism, Abdulfatah Kasim Mohamud, delivered a speech in which he adopted a strongly confrontational tone, threatening journalists and media organizations with government action, including closure of media outlets, revocation of licenses and possible arrest. His remarks targeted media outlets that he accused of opposing the Somali Federal Government's actions in Southwest State. He also made unsubstantiated allegations linking independent media coverage of the armed conflict in Southwest State to the U",
-          "pubDate": "Wed, 16 Dec 2026 21:42:53 +0300",
-          "source": "Horn Observer",
+          "title": "Ethiopia : Political and Civil Forces - Scope of Sudan - Ethiopia Fighting Could Widen",
+          "link": "https://allafrica.com/stories/202612290031.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
           "lang": "en",
-          "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
+          "description": "",
+          "titleIt": "Ethiopia : Political and Civil Forces - Scope of Sudan - Ethiopia Fighting Could Widen"
         },
         {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
+          "title": "Morning Brief : Puntland Rejects Fartaag Sudan Troops Claim",
+          "link": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-puntland-rejects-security-minister-fartaags-accusation-it-sent-troops-to-sudan-cuba-cuts-ties-with-us",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-29T06:00:00Z",
           "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
+          "description": "",
+          "titleIt": "Morning Brief : Puntland Rejects Fartaag Sudan Troops Claim"
+        },
+        {
+          "title": "America war - fighting footprint in Africa",
+          "link": "https://www.nationofchange.org/2017/04/28/americas-war-fighting-footprint-africa/",
+          "source": "nationofchange.org",
+          "pubDate": "2026-12-29T05:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "America war - fighting footprint in Africa"
+        },
+        {
+          "title": "The year Kenya made history with first crude oil production and Dangote refinery project",
+          "link": "https://www.the-star.co.ke/news/2026-12-29-the-year-kenya-made-history-with-first-crude-oil-production",
+          "source": "the-star.co.ke",
+          "pubDate": "2026-12-29T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The year Kenya made history with first crude oil production and Dangote refinery project"
+        },
+        {
+          "title": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?",
+          "link": "https://news.az/news/could-escalating-tensions-between-sudan-and-ethiopia-trigger-a-wider-regional-war",
+          "source": "news.az",
+          "pubDate": "2026-12-29T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?"
+        },
+        {
+          "title": "Cuba real blockade is in Havana | Dominican Today",
+          "link": "https://dominicantoday.com/cubas-real-blockade-is-in-havana/",
+          "source": "dominicantoday.com",
+          "pubDate": "2026-12-29T04:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Cuba real blockade is in Havana | Dominican Today"
+        },
+        {
+          "title": "2026 : The Year That Was And Wasnt – THISDAYLIVE",
+          "link": "https://www.thisdaylive.com/2026/12/29/2026-the-year-that-was-and-wasnt/",
+          "source": "thisdaylive.com",
+          "pubDate": "2026-12-29T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "2026 : The Year That Was And Wasnt – THISDAYLIVE"
+        },
+        {
+          "title": "Nigeria Port Vehicles Triple in Third Quarter",
+          "link": "https://www.riotimesonline.com/nigeria-ports-vehicle-traffic-third-quarter/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-29T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Nigeria Port Vehicles Triple in Third Quarter"
+        },
+        {
+          "title": "Global Reactions to U . S . Strikes in Cuba",
+          "link": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/?tpcc=recirc_trending062921",
+          "source": "foreignpolicy.com",
+          "pubDate": "2026-12-29T01:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Global Reactions to U . S . Strikes in Cuba"
         }
       ]
     },
@@ -547,6 +538,15 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Syria and Egypt condemn regional tensions and Israeli violations",
+          "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
+          "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
+          "pubDate": "Tue, 29 Dec 2026 11:44:16 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
+        },
         {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
           "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
