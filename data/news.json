@@ -1,29 +1,11 @@
 {
-  "generatedAt": "2026-12-31T17:56:58.865Z",
+  "generatedAt": "2026-12-31T23:41:39.431Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
-        {
-          "title": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa",
-          "link": "https://www.agenzianova.com/a/0/8183640/2026-12-31/speciale-infrastrutture-egitto-russia-protocollo-d-intesa-per-impianto-desalinizzazione-presso-centrale-nucleare-el-dabaa",
-          "description": "31 dic 16:00 - (Agenzia Nova) - L'Egitto e la Russia hanno siglato un protocollo d'intesa per lo sviluppo di un impianto di desalinizzazione... (Cae)",
-          "pubDate": "2026-12-31T16:00:25+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa"
-        },
-        {
-          "title": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan",
-          "link": "https://www.agenzianova.com/a/0/8184960/2026-12-31/speciale-porti-egitto-eritrea-oggi-incontro-tra-ministri-esteri-focus-su-relazioni-bilaterali-e-sudan",
-          "description": "31 dic 15:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano Badr Abdelatty ricevero' oggi l'omologo dell'Eritrea, Osman Saleh, nella... (Cae)",
-          "pubDate": "2026-12-31T15:00:34+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan"
-        },
         {
           "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
           "link": "https://allafrica.com/stories/202612310395.html",
@@ -185,12 +167,48 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
+        },
+        {
+          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
+          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
+          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
+          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Somaliland police fire shots to disperse journalists , press group says 120 detained",
+          "link": "https://wardheernews.com/somaliland-police-fire-shots-to-disperse-journalists-press-group-says-120-detained/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-12-31T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somaliland police fire shots to disperse journalists , press group says 120 detained"
+        },
+        {
+          "title": "Somaliland police fire shots to disperse journalists , press group says 120 detained – Winnipeg Free Press",
+          "link": "https://www.winnipegfreepress.com/world/2026/12/31/somaliland-police-fire-shots-to-disperse-journalists-press-group-says-120-detained",
+          "source": "winnipegfreepress.com",
+          "pubDate": "2026-12-31T19:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somaliland police fire shots to disperse journalists , press group says 120 detained – Winnipeg Free Press"
+        },
+        {
+          "title": "Somalia : Garad Jama Rejects Decisions From Garowe and Hargeisa , Criticizes Hassan Sheikh on Somaliland",
+          "link": "https://www.garoweonline.com/en/news/somalia/politics/somalia-garad-jama-rejects-decisions-from-garowe-and-hargeisa-criticizes-hassan-sheikh-on-somaliland",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-31T18:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Garad Jama Rejects Decisions From Garowe and Hargeisa , Criticizes Hassan Sheikh on Somaliland"
+        },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
           "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
@@ -199,6 +217,15 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens",
+          "link": "https://www.garoweonline.com/en/news/somalia/security/somalia-turkey-installs-radar-in-mogadishu-as-naval-air-role-deepens",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-31T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens"
         },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
@@ -237,6 +264,15 @@
           "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
+          "title": "Eastern Sudan … A Conflict Beyond Borders",
+          "link": "https://english.aawsat.com/opinion/5358790-eastern-sudan%E2%80%A6-conflict-beyond-borders",
+          "source": "english.aawsat.com",
+          "pubDate": "2026-12-31T11:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Eastern Sudan … A Conflict Beyond Borders"
+        },
+        {
           "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
           "link": "http://www.africanews.com/2026/12/31/ethiopia-rejects-arab-league-resolution-condemning-aggression-in-sudan/",
           "description": "Ethiopia on Wednesday rejected an Arab League resolution that unanimously condemned what it described as Ethiopia’s “aggression” in Sudan. The resolution was passed after Khartoum called for an emergency session to discuss recent cross-border attacks in eastern Sudan.",
@@ -246,6 +282,15 @@
           "titleIt": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan"
         },
         {
+          "title": "Morning Brief : Puntland Probes Fishing Vessels Off Raas Casayr",
+          "link": "https://www.garoweonline.com/en/news/somalia/morning-brief-puntland-probes-fishing-vessels-off-raas-casayr",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-31T09:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Morning Brief : Puntland Probes Fishing Vessels Off Raas Casayr"
+        },
+        {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
           "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
@@ -253,6 +298,15 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+        },
+        {
+          "title": "Somaliland president Abdullahi set for 2029 nomination after Israeli recognition",
+          "link": "https://www.jpost.com:443/international/article-919854",
+          "source": "jpost.com",
+          "pubDate": "2026-12-30T20:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somaliland president Abdullahi set for 2029 nomination after Israeli recognition"
         },
         {
           "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
@@ -282,94 +336,31 @@
           "titleIt": "Somalis fear impact of Trump's plan to ban US money transfers"
         },
         {
-          "title": "When the Job Is Posted Online, but Decided Offline",
-          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
-          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
-          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
-          "source": "Horn Observer",
+          "title": "Somalia : Somaliland Launches Direct Shipping Service Between Berbera and UAE",
+          "link": "https://allafrica.com/stories/202612300021.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-30T06:15:00Z",
           "lang": "en",
-          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+          "description": "",
+          "titleIt": "Somalia : Somaliland Launches Direct Shipping Service Between Berbera and UAE"
         },
         {
-          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
-          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
-          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
-          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
-          "source": "Africanews",
+          "title": "Somalia : One Government , Conflicting Voices on Kenya and Ethiopia",
+          "link": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-one-government-conflicting-voices-on-kenya-and-ethiopia",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-30T00:30:00Z",
           "lang": "en",
-          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
+          "description": "",
+          "titleIt": "Somalia : One Government , Conflicting Voices on Kenya and Ethiopia"
         },
         {
-          "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
-          "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
-          "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
-          "pubDate": "Mon, 28 Dec 2026 21:06:06 +0000",
-          "source": "Africanews",
+          "title": "China - Somalia trade surpasses $1b in 2025 as strategic partnership gains momentum",
+          "link": "https://www.globaltimes.cn/page/202612/1377139.shtml",
+          "source": "globaltimes.cn",
+          "pubDate": "2026-12-29T17:00:00Z",
           "lang": "en",
-          "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
-          "link": "https://hornobserver.com/articles/3843/Trumps-Fixation-on-Somalis-Why-Target-Less-Than-01-of-America",
-          "description": "On 27 December 2026, Trump took to Truth Social to announce that his administration would prohibit remittances from the United States to Somalia. Invoking national security, the president alleged that money transferred by Somali immigrants routinely reaches criminals and terrorist organisations. Reuters reported that Trump provided no evidence in his announcement to substantiate that sweeping allegation. Consider the numbers. According to Associated Press reporting based on the American Community Survey, approximately 260,000 people of Somali descent lived in the United States in 2024, against",
-          "pubDate": "Mon, 28 Dec 2026 11:09:11 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
-        },
-        {
-          "title": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence",
-          "link": "https://hornobserver.com/articles/3840/SJS-Somali-Media-Urged-to-Defend-Press-Freedom-and-Democratic-Values-Amid-Expanding-Chinese-Influence",
-          "description": "At a time when independent Somali media are struggling with declining funding, shrinking advertising revenues and threats of censorship, a new set of challenges is emerging. These include the growing use of sponsored media engagement, online influence activities, training journalists in solicitation of communist party ideologies, and spreading political communication messaging that could undermine editorial independence, critical journalism and media pluralism in Somalia that advocates for human rights and democracy. Throughout 2025 and 2026, the Chinese Embassy in Somalia intensified its enga",
-          "pubDate": "Sun, 27 Dec 2026 09:34:21 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence"
-        },
-        {
-          "title": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya",
-          "link": "https://hornobserver.com/articles/3839/Two-Chinese-nationals-arrested-over-alleged-Sh918-million-M-Pesa-fraud-in-Kenya",
-          "description": "The suspects, identified as Zhao Bo and Ma Qian, were arrested by detectives in Gigiri following an investigation into unauthorized access to the company's mobile money accounts, Kenya's Directorate of Criminal Investigations said. The company, which specializes in foreign exchange and international money transfers, reported that its M-Pesa accounts had been compromised. Investigators said the company's payment short codes were accessed without authorization between Nov. 26 and 28, 2026. The money was then transferred to more than 200 M-Pesa numbers. Detectives obtained court orders requiring ",
-          "pubDate": "Fri, 25 Dec 2026 13:48:58 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya"
-        },
-        {
-          "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
-          "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
-          "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
-          "pubDate": "Fri, 25 Dec 2026 13:21:28 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
-        },
-        {
-          "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-          "description": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
-          "pubDate": "Thu, 24 Dec 2026 08:40:13 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
-        },
-        {
-          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
-          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
-          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
-          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
-        },
-        {
-          "title": "Somalia Warns of Foreign Interference in National Army",
-          "link": "https://hornobserver.com/articles/3834/Somalia-Warns-of-Foreign-Interference-in-National-Army",
-          "description": "In a press statement issued on 20 December, the Office of National Security said it was closely monitoring what it described as hostile plans targeting the country's security institutions. It alleged that the efforts were intended to divide the national army, weaken its cohesion and undermine the foundations of the Somali state. The office said the alleged activities involved political and clan-based mobilisation, including the use of politicians and social media platforms to encourage soldiers to leave military bases and frontline positions. It described such appeals as unlawful interference ",
-          "pubDate": "Sun, 20 Dec 2026 17:39:34 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Warns of Foreign Interference in National Army"
+          "description": "",
+          "titleIt": "China - Somalia trade surpasses $1b in 2025 as strategic partnership gains momentum"
         }
       ]
     },
@@ -377,13 +368,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione",
-          "link": "https://www.agenzianova.com/a/0/8184955/2026-12-31/speciale-porti-italia-tunisia-nel-2026-rafforzato-partenariato-strategico-focus-su-energia-e-innovazione",
-          "description": "31 dic 15:00 - (Agenzia Nova) - Sul piano economico, l'Italia si conferma uno dei principali partner commerciali della Tunisia, secondo partner... (Tut)",
-          "pubDate": "2026-12-31T15:00:34+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione"
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+          "pubDate": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "source": "BBC World",
+          "lang": "en",
+          "titleIt": "'The toughest year for Cubans' - BBC reports from Havana"
         },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
@@ -562,184 +553,184 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
-          "title": "BILKULONLINE – THE DAILY NEWS WRAP - Bilkul Online",
-          "link": "https://bilkulonline.com/2026/12/31/bilkulonline-the-daily-news-wrap-3/",
-          "source": "bilkulonline.com",
-          "pubDate": "2026-12-31T16:30:00Z",
+          "title": "Egypt GDP reaches 123 bln USD in Q1 of FY 2026 / 27 - Xinhua",
+          "link": "https://english.news.cn/africa/20270101/743ac4c19fea4f05bcf8308857a75df3/c.html",
+          "source": "english.news.cn",
+          "pubDate": "2026-12-31T23:30:00Z",
           "lang": "en",
           "description": "",
-          "titleIt": "BILKULONLINE – THE DAILY NEWS WRAP - Bilkul Online"
+          "titleIt": "Egypt GDP reaches 123 bln USD in Q1 of FY 2026 / 27 - Xinhua"
         },
         {
-          "title": "Remembering influential figures and stars who have died in 2026",
-          "link": "https://www.wilx.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
-          "source": "wilx.com",
-          "pubDate": "2026-12-31T16:30:00Z",
+          "title": "Egypt Suez Canal activity surges as economy grows 4 . 9 % – Ghanamma . com",
+          "link": "https://www.ghanamma.com/2026/12/31/egypts-suez-canal-activity-surges-as-economy-grows-4-9-2/",
+          "source": "ghanamma.com",
+          "pubDate": "2026-12-31T23:30:00Z",
           "lang": "en",
           "description": "",
-          "titleIt": "Remembering influential figures and stars who have died in 2026"
+          "titleIt": "Egypt Suez Canal activity surges as economy grows 4 . 9 % – Ghanamma . com"
         },
         {
-          "title": "Emerging Russia - Africa Summit Realities : From Political Declarations to Practical Cooperation - By Kestér Kenn Klomegâh",
-          "link": "https://www.opinionnigeria.com/emerging-russia-africa-summit-realities-from-political-declarations-to-practical-cooperation-by-kester-kenn-klomegah/",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "link": "https://www.odt.co.nz/news/world/world-welcomes-2027-with-fireworks-and-hopes-for-peace-abpa4dfn",
+          "source": "odt.co.nz",
+          "pubDate": "2026-12-31T23:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "World welcomes 2027 with fireworks and hopes for peace"
+        },
+        {
+          "title": "Bangladeshi industries | Why Bangladesh industries thrive at home but struggle abroad | The Daily Star",
+          "link": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-industries-thrive-home-struggle-abroad-4374791",
+          "source": "thedailystar.net",
+          "pubDate": "2026-12-31T23:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Bangladeshi industries | Why Bangladesh industries thrive at home but struggle abroad | The Daily Star"
+        },
+        {
+          "title": "Lapid thanks Trump , US lawmakers for Eastern Mediterranean Gateway Act",
+          "link": "https://www.jns.org/news/u-s-news/lapid-thanks-trump-us-lawmakers-for-eastern-mediterranean-gateway-act",
+          "source": "jns.org",
+          "pubDate": "2026-12-31T23:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Lapid thanks Trump , US lawmakers for Eastern Mediterranean Gateway Act"
+        },
+        {
+          "title": "The year in review : Influential people who have died in 2026",
+          "link": "https://www.texarkanagazette.com/news/2026/dec/31/the-year-in-review-influential-people-who-have/",
+          "source": "texarkanagazette.com",
+          "pubDate": "2026-12-31T23:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The year in review : Influential people who have died in 2026"
+        },
+        {
+          "title": "False logic and kumbaya",
+          "link": "https://www.jns.org/opinion/column/melanie-phillips/false-logic-and-kumbaya",
+          "source": "jns.org",
+          "pubDate": "2026-12-31T23:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "False logic and kumbaya"
+        },
+        {
+          "title": "From fake landlords to fraudulent tolls : 7 On Your Side recovers nearly $1 million for consumers , sparks call for change",
+          "link": "https://abc7news.com/post/fake-landlords-fraudulent-tolls-7-side-recovers-1-million-consumers-sparks-call-change/20188584/",
+          "source": "abc7news.com",
+          "pubDate": "2026-12-31T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From fake landlords to fraudulent tolls : 7 On Your Side recovers nearly $1 million for consumers , sparks call for change"
+        },
+        {
+          "title": "Sudan Burhan promoted to field marshal",
+          "link": "https://www.radiotamazuj.org/en/news/article/sudans-burhan-promoted-to-field-marshal",
+          "source": "radiotamazuj.org",
+          "pubDate": "2026-12-31T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan Burhan promoted to field marshal"
+        },
+        {
+          "title": "The Houthis Are Turning Saudi Arabia Ports Into Weapons of Economic Pressure ; Israel Is Next",
+          "link": "https://www.algemeiner.com/2026/12/31/houthis-turning-saudi-arabias-ports-weapons-economic-pressure-israel-next/",
+          "source": "algemeiner.com",
+          "pubDate": "2026-12-31T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Houthis Are Turning Saudi Arabia Ports Into Weapons of Economic Pressure ; Israel Is Next"
+        },
+        {
+          "title": "Egypt Stock Value Up 22 % in US$ in 2026",
+          "link": "https://www.riotimesonline.com/egypt-stock-market-value-up-22-percent-in-dollars-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Stock Value Up 22 % in US$ in 2026"
+        },
+        {
+          "title": "Egypt cabinet reviews seven new free zones targeting $7 . 2bln in investment",
+          "link": "https://www.zawya.com/en/economy/construction/egypts-cabinet-reviews-seven-new-free-zones-targeting-7.2bln-in-investment-3380873",
+          "source": "zawya.com",
+          "pubDate": "2026-12-31T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt cabinet reviews seven new free zones targeting $7 . 2bln in investment"
+        },
+        {
+          "title": "Egypt Debt Draws US$5 . 4B in December",
+          "link": "https://www.riotimesonline.com/egypt-treasury-bills-december-2026-foreign-inflows/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Debt Draws US$5 . 4B in December"
+        },
+        {
+          "title": "Egypt Bank Dollar Cushion Falls 85 % in Nov",
+          "link": "https://www.riotimesonline.com/egypt-commercial-banks-foreign-assets-november-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Bank Dollar Cushion Falls 85 % in Nov"
+        },
+        {
+          "title": "Egypt Extends Property Tax Filing to March",
+          "link": "https://www.riotimesonline.com/egypt-extends-property-tax-filing-march-2027/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Extends Property Tax Filing to March"
+        },
+        {
+          "title": "Baloch Rebel New Economic Warfare Strategy – OpEd",
+          "link": "https://www.eurasiareview.com/31122026-baloch-rebels-new-economic-warfare-strategy-oped/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-12-31T21:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Baloch Rebel New Economic Warfare Strategy – OpEd"
+        },
+        {
+          "title": "When Political Hostility Against Obi Becomes Unintended Publicity - By Isaac Asabor",
+          "link": "https://www.opinionnigeria.com/when-political-hostility-against-obi-becomes-unintended-publicity-by-isaac-asabor/",
           "source": "opinionnigeria.com",
-          "pubDate": "2026-12-31T16:30:00Z",
+          "pubDate": "2026-12-31T21:00:00Z",
           "lang": "en",
           "description": "",
-          "titleIt": "Emerging Russia - Africa Summit Realities : From Political Declarations to Practical Cooperation - By Kestér Kenn Klomegâh"
+          "titleIt": "When Political Hostility Against Obi Becomes Unintended Publicity - By Isaac Asabor"
+        },
+        {
+          "title": "Egypt GDP reaches 123 bln USD in Q1 of FY 2026 / 27",
+          "link": "http://www.bignewsnetwork.com/news/279536045/egypt-gdp-reaches-123-bln-usd-in-q1-of-fy-202627",
+          "source": "bignewsnetwork.com",
+          "pubDate": "2026-12-31T20:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt GDP reaches 123 bln USD in Q1 of FY 2026 / 27"
+        },
+        {
+          "title": "World in 2027 : Donald Trump next Cuba move , fourth term as China leader expected for Xi Jinping , Nvidia scandal fallout to roll on",
+          "link": "https://www.watoday.com.au/world/north-america/from-cuba-to-ukraine-ai-to-el-nino-what-to-expect-around-the-world-in-2027-20270101-p61khn.html",
+          "source": "watoday.com.au",
+          "pubDate": "2026-12-31T20:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "World in 2027 : Donald Trump next Cuba move , fourth term as China leader expected for Xi Jinping , Nvidia scandal fallout to roll on"
         },
         {
           "title": "Remembering influential figures and stars who have died in 2026",
-          "link": "https://www.wafb.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
-          "source": "wafb.com",
-          "pubDate": "2026-12-31T16:15:00Z",
+          "link": "https://www.ktiv.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
+          "source": "ktiv.com",
+          "pubDate": "2026-12-31T19:30:00Z",
           "lang": "en",
           "description": "",
           "titleIt": "Remembering influential figures and stars who have died in 2026"
-        },
-        {
-          "title": "Israel Cannot Afford To Leave Swaida Out Of A Syria Deal - Report",
-          "link": "https://www.i24news.tv/en/news/analysis-opinion/artc-israel-cannot-afford-to-leave-swaida-out-of-a-syria-deal-report",
-          "source": "i24news.tv",
-          "pubDate": "2026-12-31T16:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Israel Cannot Afford To Leave Swaida Out Of A Syria Deal - Report"
-        },
-        {
-          "title": "Egypt Ends Price Support for Fintech Stock",
-          "link": "https://www.riotimesonline.com/egypt-mnt-halan-price-support-account-sold-december-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Ends Price Support for Fintech Stock"
-        },
-        {
-          "title": "Egypt Silver Falls 38 % in 2026",
-          "link": "https://www.riotimesonline.com/egypt-silver-ends-2026-38-percent-lower/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Silver Falls 38 % in 2026"
-        },
-        {
-          "title": "Egypt September - Quarter Growth Slows to 4 . 9 %",
-          "link": "https://www.riotimesonline.com/egypt-gdp-growth-slows-to-4-9-suez-canal-jumps-47-5-percent/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt September - Quarter Growth Slows to 4 . 9 %"
-        },
-        {
-          "title": "Egypt Stocks Gain 22 . 7 % in 2026 , 9 % in US$",
-          "link": "https://www.riotimesonline.com/egypt-stocks-gain-22-7-percent-in-2026-9-percent-in-dollars/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Stocks Gain 22 . 7 % in 2026 , 9 % in US$"
-        },
-        {
-          "title": "Egypt Seeks Cheaper Food Before Ramadan",
-          "link": "https://www.riotimesonline.com/egypt-government-plan-cut-food-prices-before-ramadan-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Seeks Cheaper Food Before Ramadan"
-        },
-        {
-          "title": "Islam , Shariah , and the Political Landscape of America",
-          "link": "https://patriotpost.us/opinion/1003944-islam-shariah-and-the-political-landscape-of-america",
-          "source": "patriotpost.us",
-          "pubDate": "2026-12-31T15:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Islam , Shariah , and the Political Landscape of America"
-        },
-        {
-          "title": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti",
-          "link": "https://www.agenzianova.com/a/0/8184981/2026-12-31/speciale-infrastrutture-egitto-governo-punta-a-sette-nuove-zone-franche-per-attrarre-investimenti",
-          "description": "31 dic 16:15 - (Agenzia Nova) - Il governo egiziano punta a investimenti per 7,2 miliardi di dollari attraverso la creazione di sette nuove... (Cae)",
-          "pubDate": "2026-12-31T16:15:25+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti"
-        },
-        {
-          "title": "Opinion : The U . S . and Iran are at a stalemate . Here a solution .",
-          "link": "https://www.sltrib.com/opinion/commentary/2026/12/31/opinion-us-iran-are-stalemate/",
-          "source": "sltrib.com",
-          "pubDate": "2026-12-31T15:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Opinion : The U . S . and Iran are at a stalemate . Here a solution ."
-        },
-        {
-          "title": "US Gateway Act  strengthens Cypru strategic energy role",
-          "link": "https://cyprus-mail.com/2026/12/31/us-gateway-act-strengthens-cyprus-strategic-energy-role",
-          "source": "cyprus-mail.com",
-          "pubDate": "2026-12-31T14:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "US Gateway Act  strengthens Cypru strategic energy role"
-        },
-        {
-          "title": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens",
-          "link": "https://www.garoweonline.com/en/news/somalia/security/somalia-turkey-installs-radar-in-mogadishu-as-naval-air-role-deepens",
-          "source": "garoweonline.com",
-          "pubDate": "2026-12-31T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens"
-        },
-        {
-          "title": "Arab News | Saudi Arabia to turn investment into economic returns in 2027 , experts say",
-          "link": "https://www.arabnews.com/business/saudi-arabia-to-turn-investment-into-economic-returns-in-2027-experts-say-3018414",
-          "source": "arabnews.com",
-          "pubDate": "2026-12-31T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Arab News | Saudi Arabia to turn investment into economic returns in 2027 , experts say"
-        },
-        {
-          "title": "Regional vaccine manufacturing gains momentum with Egypt - Saudi MoU",
-          "link": "https://technicalreviewmiddleeast.com/manufacturing/regional-vaccine-manufacturing-gains-momentum-with-egypt-saudi-mou",
-          "source": "technicalreviewmiddleeast.com",
-          "pubDate": "2026-12-31T13:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Regional vaccine manufacturing gains momentum with Egypt - Saudi MoU"
-        },
-        {
-          "title": "Remembering influential figures and stars who have died in 2026",
-          "link": "https://www.ky3.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
-          "source": "ky3.com",
-          "pubDate": "2026-12-31T13:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Remembering influential figures and stars who have died in 2026"
-        },
-        {
-          "title": "Lakshadweep : The Ebb and Tide of Exaggerated Government Claims",
-          "link": "https://kashmirtimes.com/article/lakshadweep-the-ebb-and-tide-of-exaggerated-government-claims-part-iii",
-          "source": "kashmirtimes.com",
-          "pubDate": "2026-12-31T13:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Lakshadweep : The Ebb and Tide of Exaggerated Government Claims"
-        },
-        {
-          "title": "The Last Stage Revisited : Kwame Nkrumah , the Global South , and the Twenty - First Century Struggle Against Neo - Colonialism",
-          "link": "https://countercurrents.org/2026/12/the-last-stage-revisited-kwame-nkrumah-the-global-south-and-the-twenty-first-century-struggle-against-neo-colonialism/",
-          "source": "countercurrents.org",
-          "pubDate": "2026-12-31T12:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Last Stage Revisited : Kwame Nkrumah , the Global South , and the Twenty - First Century Struggle Against Neo - Colonialism"
         }
       ]
     },
@@ -756,60 +747,6 @@
           "titleIt": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'"
         },
         {
-          "title": "Eastern Sudan … A Conflict Beyond Borders",
-          "link": "https://english.aawsat.com/opinion/5358790-eastern-sudan%E2%80%A6-conflict-beyond-borders",
-          "source": "english.aawsat.com",
-          "pubDate": "2026-12-31T11:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Eastern Sudan … A Conflict Beyond Borders"
-        },
-        {
-          "title": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations",
-          "link": "https://allafrica.com/stories/202612310076.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-31T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations"
-        },
-        {
-          "title": "Egypt : Will Egypt Allow Sudan to Get Peace ?",
-          "link": "https://allafrica.com/stories/202612310077.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-31T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt : Will Egypt Allow Sudan to Get Peace ?"
-        },
-        {
-          "title": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy",
-          "link": "https://www.thereporterethiopia.com/54351/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-31T00:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy"
-        },
-        {
-          "title": "POWER 2026 Year in Review : Defining Stories",
-          "link": "https://www.powermag.com/extraordinary-year-in-power-2026/",
-          "source": "powermag.com",
-          "pubDate": "2026-12-30T21:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "POWER 2026 Year in Review : Defining Stories"
-        },
-        {
-          "title": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise",
-          "link": "https://sana.sy/en/international/2372383/",
-          "source": "sana.sy",
-          "pubDate": "2026-12-29T14:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise"
-        },
-        {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
           "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
@@ -819,78 +756,6 @@
           "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
         },
         {
-          "title": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions",
-          "link": "https://allafrica.com/stories/202612290065.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-29T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions"
-        },
-        {
-          "title": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa",
-          "link": "https://allafrica.com/stories/202612290070.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-29T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa"
-        },
-        {
-          "title": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?",
-          "link": "https://news.az/news/could-escalating-tensions-between-sudan-and-ethiopia-trigger-a-wider-regional-war",
-          "source": "news.az",
-          "pubDate": "2026-12-29T04:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?"
-        },
-        {
-          "title": "How Can Africa Design A New Paradigm for Development",
-          "link": "http://www.asiabulletin.com/news/279522363/how-can-africa-design-a-new-paradigm-for-development",
-          "source": "asiabulletin.com",
-          "pubDate": "2026-12-28T16:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "How Can Africa Design A New Paradigm for Development"
-        },
-        {
-          "title": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?",
-          "link": "https://www.middleeasteye.net/opinion/2027-year-sudans-forgotten-war-becomes-everybody-problem",
-          "source": "middleeasteye.net",
-          "pubDate": "2026-12-28T13:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?"
-        },
-        {
-          "title": "Sudan and Ethiopia edge towards a war neither can afford",
-          "link": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
-          "source": "garoweonline.com",
-          "pubDate": "2026-12-28T11:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan and Ethiopia edge towards a war neither can afford"
-        },
-        {
-          "title": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts",
-          "link": "https://allafrica.com/stories/202612280042.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-28T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts"
-        },
-        {
-          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
-          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
-          "source": "capitalethiopia.com",
-          "pubDate": "2026-12-27T03:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
-        },
-        {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
           "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
@@ -898,24 +763,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
         }
       ]
     }
