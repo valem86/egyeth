@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:31:51.400Z",
+  "generatedAt": "2026-12-31T17:56:58.865Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,13 +7,31 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani",
-          "link": "https://www.agenzianova.com/a/0/8184498/2026-12-31/terrorismo-fonti-nova-soddisfazione-in-egitto-e-golfo-per-mosse-occidentali-contro-fratelli-musulmani",
-          "description": "31 dic 10:09 - (Agenzia Nova) - Funzionari della sicurezza in Egitto e negli Stati arabi del Golfo hanno espresso \"grande soddisfazione\" per... (Cae)",
-          "pubDate": "2026-12-31T10:09:04+01:00",
+          "title": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa",
+          "link": "https://www.agenzianova.com/a/0/8183640/2026-12-31/speciale-infrastrutture-egitto-russia-protocollo-d-intesa-per-impianto-desalinizzazione-presso-centrale-nucleare-el-dabaa",
+          "description": "31 dic 16:00 - (Agenzia Nova) - L'Egitto e la Russia hanno siglato un protocollo d'intesa per lo sviluppo di un impianto di desalinizzazione... (Cae)",
+          "pubDate": "2026-12-31T16:00:25+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani"
+          "titleIt": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa"
+        },
+        {
+          "title": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan",
+          "link": "https://www.agenzianova.com/a/0/8184960/2026-12-31/speciale-porti-egitto-eritrea-oggi-incontro-tra-ministri-esteri-focus-su-relazioni-bilaterali-e-sudan",
+          "description": "31 dic 15:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano Badr Abdelatty ricevero' oggi l'omologo dell'Eritrea, Osman Saleh, nella... (Cae)",
+          "pubDate": "2026-12-31T15:00:34+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan"
+        },
+        {
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -68,24 +86,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met",
-          "link": "https://www.ansa.it/english/news/2026/12/28/new-york-prosecutors-office-returns-seven-artifacts-to-italy-five-from_0d7d9cc1-6695-4806-bcda-2deb71c091be.html",
-          "description": "(ANSA) - ROME, 28 DIC - A new collaboration between the Manhattan District Attorney's Office and the Carabinieri's TPC art cops Cultural Heritage Protection Unit has led to the return of seven ancient artifacts to Italy. These include a mosaic from the 4th-3rd century BC depicting a leopard, and a fragment of an Egyptian statue dating back over three thousand years, which had been recovered by tomb raiders in the port of Ostia. Five of the seven items were seized from the Metropolitan Museum of Art in New York. This repatriation—with a total value exceeding $435,000—marks the twentieth such re",
-          "pubDate": "Mon, 28 Dec 2026 16:12:32 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
-        },
-        {
-          "title": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met",
-          "link": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/28/new-york-prosecutors-office-returns-seven-artifacts-to-italy-five-from_d5d36386-5682-4f42-9941-00e79c0b4266.html",
-          "description": "(ANSA) - ROME, 28 DIC - A new collaboration between the Manhattan District Attorney's Office and the Carabinieri's TPC art cops Cultural Heritage Protection Unit has led to the return of seven ancient artifacts to Italy. These include a mosaic from the 4th-3rd century BC depicting a leopard, and a fragment of an Egyptian statue dating back over three thousand years, which had been recovered by tomb raiders in the port of Ostia. Five of the seven items were seized from the Metropolitan Museum of Art in New York. This repatriation—with a total value exceeding $435,000—marks the twentieth such re",
-          "pubDate": "Mon, 28 Dec 2026 16:05:13 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -192,6 +192,60 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:51:13 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/sports/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_777d2ae4-f7d8-4ef2-a046-93d002dedebc.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:44:16 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
+          "link": "https://allafrica.com/stories/202612310437.html",
+          "description": "[Horn Diplomat] Hargeisa, Somaliland -- Somaliland's ruling Waddani Party on Thursday re-elected Hersi Ali Haji Hassan as its chairman, while President Abdirahman Mohamed Abdullahi (Irro) announced his intention to seek a second term in the 2029 presidential election.",
+          "pubDate": "Thu, 31 Dec 2026 12:39:37 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
+          "link": "https://allafrica.com/stories/202612310403.html",
+          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
+        },
+        {
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
+        },
+        {
+          "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
+          "link": "http://www.africanews.com/2026/12/31/ethiopia-rejects-arab-league-resolution-condemning-aggression-in-sudan/",
+          "description": "Ethiopia on Wednesday rejected an Arab League resolution that unanimously condemned what it described as Ethiopia’s “aggression” in Sudan. The resolution was passed after Khartoum called for an emergency session to discuss recent cross-border attacks in eastern Sudan.",
+          "pubDate": "Thu, 31 Dec 2026 10:55:53 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan"
+        },
+        {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
           "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
@@ -237,15 +291,6 @@
           "titleIt": "When the Job Is Posted Online, but Decided Offline"
         },
         {
-          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
-        },
-        {
           "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
           "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
           "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
@@ -262,15 +307,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -334,48 +370,75 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Warns of Foreign Interference in National Army"
-        },
-        {
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-          "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
-        },
-        {
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
-        },
-        {
-          "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
-          "link": "https://hornobserver.com/articles/3830/UAE-Facilitates-Potential-Meeting-Between-Lapid-and-Irro",
-          "description": "The reported efforts come amid heightened tensions between Somalia and Israel following Israel's illegal recognition of the Somaliland Administration as an independent state on December 26, 2025. The Federal Government of Somalia strongly rejects the decision, maintaining that the territory remains an integral part of the Federal Republic of Somalia. According to security sources, the UAE is working to bring Israel closer to the Somaliland Administration, allegedly using its influence with the Israeli government to strengthen the administration's position and undermine the authority of the Fed",
-          "pubDate": "Thu, 17 Dec 2026 23:01:39 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione",
+          "link": "https://www.agenzianova.com/a/0/8184955/2026-12-31/speciale-porti-italia-tunisia-nel-2026-rafforzato-partenariato-strategico-focus-su-energia-e-innovazione",
+          "description": "31 dic 15:00 - (Agenzia Nova) - Sul piano economico, l'Italia si conferma uno dei principali partner commerciali della Tunisia, secondo partner... (Tut)",
+          "pubDate": "2026-12-31T15:00:34+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:51:13 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/sports/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_777d2ae4-f7d8-4ef2-a046-93d002dedebc.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:44:16 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+          "link": "https://allafrica.com/stories/202612310433.html",
+          "description": "[Nile Post] US President Donald Trump has signed a proclamation removing Rwanda and South Africa from the African Growth and Opportunity Act (AGOA), ending the two countries' eligibility for preferential access to the US market effective January 1, 2027.",
+          "pubDate": "Thu, 31 Dec 2026 12:35:14 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
+          "link": "https://allafrica.com/stories/202612310403.html",
+          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
+        },
+        {
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
+        },
+        {
+          "title": "South Africa and Rwanda brace for loss of access to US free-trade deal",
+          "link": "http://www.africanews.com/2026/12/31/south-africa-and-rwanda-brace-for-loss-of-access-to-us-free-trade-deal/",
+          "description": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded.",
+          "pubDate": "Thu, 31 Dec 2026 09:43:31 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "South Africa and Rwanda brace for loss of access to US free-trade deal"
+        },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
@@ -422,15 +485,6 @@
           "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
         },
         {
-          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
-        },
-        {
           "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
           "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
           "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
@@ -438,15 +492,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -510,24 +555,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
@@ -535,13 +562,184 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
-          "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
-          "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
-          "pubDate": "Wed, 30 Dec 2026 22:50:44 +0100",
-          "source": "ANSA English",
+          "title": "BILKULONLINE – THE DAILY NEWS WRAP - Bilkul Online",
+          "link": "https://bilkulonline.com/2026/12/31/bilkulonline-the-daily-news-wrap-3/",
+          "source": "bilkulonline.com",
+          "pubDate": "2026-12-31T16:30:00Z",
           "lang": "en",
-          "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+          "description": "",
+          "titleIt": "BILKULONLINE – THE DAILY NEWS WRAP - Bilkul Online"
+        },
+        {
+          "title": "Remembering influential figures and stars who have died in 2026",
+          "link": "https://www.wilx.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
+          "source": "wilx.com",
+          "pubDate": "2026-12-31T16:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Remembering influential figures and stars who have died in 2026"
+        },
+        {
+          "title": "Emerging Russia - Africa Summit Realities : From Political Declarations to Practical Cooperation - By Kestér Kenn Klomegâh",
+          "link": "https://www.opinionnigeria.com/emerging-russia-africa-summit-realities-from-political-declarations-to-practical-cooperation-by-kester-kenn-klomegah/",
+          "source": "opinionnigeria.com",
+          "pubDate": "2026-12-31T16:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Emerging Russia - Africa Summit Realities : From Political Declarations to Practical Cooperation - By Kestér Kenn Klomegâh"
+        },
+        {
+          "title": "Remembering influential figures and stars who have died in 2026",
+          "link": "https://www.wafb.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
+          "source": "wafb.com",
+          "pubDate": "2026-12-31T16:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Remembering influential figures and stars who have died in 2026"
+        },
+        {
+          "title": "Israel Cannot Afford To Leave Swaida Out Of A Syria Deal - Report",
+          "link": "https://www.i24news.tv/en/news/analysis-opinion/artc-israel-cannot-afford-to-leave-swaida-out-of-a-syria-deal-report",
+          "source": "i24news.tv",
+          "pubDate": "2026-12-31T16:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Israel Cannot Afford To Leave Swaida Out Of A Syria Deal - Report"
+        },
+        {
+          "title": "Egypt Ends Price Support for Fintech Stock",
+          "link": "https://www.riotimesonline.com/egypt-mnt-halan-price-support-account-sold-december-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Ends Price Support for Fintech Stock"
+        },
+        {
+          "title": "Egypt Silver Falls 38 % in 2026",
+          "link": "https://www.riotimesonline.com/egypt-silver-ends-2026-38-percent-lower/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Silver Falls 38 % in 2026"
+        },
+        {
+          "title": "Egypt September - Quarter Growth Slows to 4 . 9 %",
+          "link": "https://www.riotimesonline.com/egypt-gdp-growth-slows-to-4-9-suez-canal-jumps-47-5-percent/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt September - Quarter Growth Slows to 4 . 9 %"
+        },
+        {
+          "title": "Egypt Stocks Gain 22 . 7 % in 2026 , 9 % in US$",
+          "link": "https://www.riotimesonline.com/egypt-stocks-gain-22-7-percent-in-2026-9-percent-in-dollars/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Stocks Gain 22 . 7 % in 2026 , 9 % in US$"
+        },
+        {
+          "title": "Egypt Seeks Cheaper Food Before Ramadan",
+          "link": "https://www.riotimesonline.com/egypt-government-plan-cut-food-prices-before-ramadan-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Seeks Cheaper Food Before Ramadan"
+        },
+        {
+          "title": "Islam , Shariah , and the Political Landscape of America",
+          "link": "https://patriotpost.us/opinion/1003944-islam-shariah-and-the-political-landscape-of-america",
+          "source": "patriotpost.us",
+          "pubDate": "2026-12-31T15:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Islam , Shariah , and the Political Landscape of America"
+        },
+        {
+          "title": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti",
+          "link": "https://www.agenzianova.com/a/0/8184981/2026-12-31/speciale-infrastrutture-egitto-governo-punta-a-sette-nuove-zone-franche-per-attrarre-investimenti",
+          "description": "31 dic 16:15 - (Agenzia Nova) - Il governo egiziano punta a investimenti per 7,2 miliardi di dollari attraverso la creazione di sette nuove... (Cae)",
+          "pubDate": "2026-12-31T16:15:25+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti"
+        },
+        {
+          "title": "Opinion : The U . S . and Iran are at a stalemate . Here a solution .",
+          "link": "https://www.sltrib.com/opinion/commentary/2026/12/31/opinion-us-iran-are-stalemate/",
+          "source": "sltrib.com",
+          "pubDate": "2026-12-31T15:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Opinion : The U . S . and Iran are at a stalemate . Here a solution ."
+        },
+        {
+          "title": "US Gateway Act  strengthens Cypru strategic energy role",
+          "link": "https://cyprus-mail.com/2026/12/31/us-gateway-act-strengthens-cyprus-strategic-energy-role",
+          "source": "cyprus-mail.com",
+          "pubDate": "2026-12-31T14:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "US Gateway Act  strengthens Cypru strategic energy role"
+        },
+        {
+          "title": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens",
+          "link": "https://www.garoweonline.com/en/news/somalia/security/somalia-turkey-installs-radar-in-mogadishu-as-naval-air-role-deepens",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-31T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Turkey Installs Radar in Mogadishu as Naval , Air Role Deepens"
+        },
+        {
+          "title": "Arab News | Saudi Arabia to turn investment into economic returns in 2027 , experts say",
+          "link": "https://www.arabnews.com/business/saudi-arabia-to-turn-investment-into-economic-returns-in-2027-experts-say-3018414",
+          "source": "arabnews.com",
+          "pubDate": "2026-12-31T13:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab News | Saudi Arabia to turn investment into economic returns in 2027 , experts say"
+        },
+        {
+          "title": "Regional vaccine manufacturing gains momentum with Egypt - Saudi MoU",
+          "link": "https://technicalreviewmiddleeast.com/manufacturing/regional-vaccine-manufacturing-gains-momentum-with-egypt-saudi-mou",
+          "source": "technicalreviewmiddleeast.com",
+          "pubDate": "2026-12-31T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Regional vaccine manufacturing gains momentum with Egypt - Saudi MoU"
+        },
+        {
+          "title": "Remembering influential figures and stars who have died in 2026",
+          "link": "https://www.ky3.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
+          "source": "ky3.com",
+          "pubDate": "2026-12-31T13:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Remembering influential figures and stars who have died in 2026"
+        },
+        {
+          "title": "Lakshadweep : The Ebb and Tide of Exaggerated Government Claims",
+          "link": "https://kashmirtimes.com/article/lakshadweep-the-ebb-and-tide-of-exaggerated-government-claims-part-iii",
+          "source": "kashmirtimes.com",
+          "pubDate": "2026-12-31T13:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Lakshadweep : The Ebb and Tide of Exaggerated Government Claims"
+        },
+        {
+          "title": "The Last Stage Revisited : Kwame Nkrumah , the Global South , and the Twenty - First Century Struggle Against Neo - Colonialism",
+          "link": "https://countercurrents.org/2026/12/the-last-stage-revisited-kwame-nkrumah-the-global-south-and-the-twenty-first-century-struggle-against-neo-colonialism/",
+          "source": "countercurrents.org",
+          "pubDate": "2026-12-31T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Last Stage Revisited : Kwame Nkrumah , the Global South , and the Twenty - First Century Struggle Against Neo - Colonialism"
         }
       ]
     },
@@ -549,22 +747,67 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Sudan: attaccato con droni un hotel a Gedaref, ucciso cameraman di Al Jazeera (2)",
-          "link": "https://www.agenzianova.com/a/0/8184556/2026-12-31/sudan-attaccato-con-droni-un-hotel-a-gedaref-ucciso-cameraman-di-al-jazeera-2",
-          "description": "31 dic 10:20 - (Agenzia Nova) - L'attacco contro l'hotel si inserisce in un quadro di crescente tensione militare nell'est del Sudan, al confine... (Suk)",
-          "pubDate": "2026-12-31T10:20:35+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Sudan: attaccato con droni un hotel a Gedaref, ucciso cameraman di Al Jazeera (2)"
-        },
-        {
-          "title": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni",
-          "link": "https://allafrica.com/stories/202612310247.html",
-          "description": "[Nile Post] President Museveni has said Uganda's first oil will start flowing in January, 2027.",
-          "pubDate": "Thu, 31 Dec 2026 09:18:50 GMT",
+          "title": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'",
+          "link": "https://allafrica.com/stories/202612310406.html",
+          "description": "[Nile Post] Singer-turned-politician Robert Kyagulanyi, alias Bobi Wine, is set to make a return to music with a new song titled Foot Soldier, scheduled for release in early January 2027.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:41 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni"
+          "titleIt": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'"
+        },
+        {
+          "title": "Eastern Sudan … A Conflict Beyond Borders",
+          "link": "https://english.aawsat.com/opinion/5358790-eastern-sudan%E2%80%A6-conflict-beyond-borders",
+          "source": "english.aawsat.com",
+          "pubDate": "2026-12-31T11:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Eastern Sudan … A Conflict Beyond Borders"
+        },
+        {
+          "title": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations",
+          "link": "https://allafrica.com/stories/202612310076.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-31T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations"
+        },
+        {
+          "title": "Egypt : Will Egypt Allow Sudan to Get Peace ?",
+          "link": "https://allafrica.com/stories/202612310077.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-31T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt : Will Egypt Allow Sudan to Get Peace ?"
+        },
+        {
+          "title": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy",
+          "link": "https://www.thereporterethiopia.com/54351/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-31T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy"
+        },
+        {
+          "title": "POWER 2026 Year in Review : Defining Stories",
+          "link": "https://www.powermag.com/extraordinary-year-in-power-2026/",
+          "source": "powermag.com",
+          "pubDate": "2026-12-30T21:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "POWER 2026 Year in Review : Defining Stories"
+        },
+        {
+          "title": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise",
+          "link": "https://sana.sy/en/international/2372383/",
+          "source": "sana.sy",
+          "pubDate": "2026-12-29T14:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise"
         },
         {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
@@ -576,13 +819,76 @@
           "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
         },
         {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
+          "title": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions",
+          "link": "https://allafrica.com/stories/202612290065.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
           "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
+          "description": "",
+          "titleIt": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions"
+        },
+        {
+          "title": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa",
+          "link": "https://allafrica.com/stories/202612290070.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa"
+        },
+        {
+          "title": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?",
+          "link": "https://news.az/news/could-escalating-tensions-between-sudan-and-ethiopia-trigger-a-wider-regional-war",
+          "source": "news.az",
+          "pubDate": "2026-12-29T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?"
+        },
+        {
+          "title": "How Can Africa Design A New Paradigm for Development",
+          "link": "http://www.asiabulletin.com/news/279522363/how-can-africa-design-a-new-paradigm-for-development",
+          "source": "asiabulletin.com",
+          "pubDate": "2026-12-28T16:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "How Can Africa Design A New Paradigm for Development"
+        },
+        {
+          "title": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?",
+          "link": "https://www.middleeasteye.net/opinion/2027-year-sudans-forgotten-war-becomes-everybody-problem",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-12-28T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?"
+        },
+        {
+          "title": "Sudan and Ethiopia edge towards a war neither can afford",
+          "link": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-28T11:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan and Ethiopia edge towards a war neither can afford"
+        },
+        {
+          "title": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts",
+          "link": "https://allafrica.com/stories/202612280042.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-28T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts"
+        },
+        {
+          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
+          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
+          "source": "capitalethiopia.com",
+          "pubDate": "2026-12-27T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
         },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
@@ -592,6 +898,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "Foreign Boats Face Trade Ban in Ethiopia",
+          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
         }
       ]
     }
