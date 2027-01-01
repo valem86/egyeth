@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:46:45.146Z",
-  "feedsChecked": 8,
+  "generatedAt": "2027-01-01T23:47:04.476Z",
+  "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
@@ -25,6 +25,15 @@
           "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
         },
         {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
+        },
+        {
           "title": "Somalis fear impact of Trump's plan to ban US money transfers",
           "link": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
           "description": "As 2026 draws to a close, Somalia is facing multiple crises. More than 5 million people face extreme hunger, with conflict and drought threatening to make the situation worse. Now a US plan to ban cash transfers from to Somalia could cut off a vital safety net for many.",
@@ -32,6 +41,42 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's plan to ban US money transfers"
+        },
+        {
+          "title": "Somalia Appeals to U.S. to Keep Money Transfers Flowing as IGAD Calls for Talks",
+          "link": "https://hornobserver.com/articles/3845/Somalia-Appeals-to-US-to-Keep-Money-Transfers-Flowing-as-IGAD-Calls-for-Talks",
+          "description": "The appeal was made by Somalia's Ministry of Foreign Affairs and International Cooperation in a statement released Tuesday. The ministry said money sent home by Somalis living abroad, particularly in the United States, helps families pay for food, rent, education and health care. For many households, these transfers are more than extra income. They are often what keeps families going when work is scarce, livestock have died or crops have failed. The government warned that restricting remittances could worsen the situation for already vulnerable communities and place further pressure on the cou",
+          "pubDate": "Tue, 29 Dec 2026 17:07:21 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Appeals to U.S. to Keep Money Transfers Flowing as IGAD Calls for Talks"
+        },
+        {
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
+        {
+          "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
+          "link": "https://hornobserver.com/articles/3843/Trumps-Fixation-on-Somalis-Why-Target-Less-Than-01-of-America",
+          "description": "On 27 December 2026, Trump took to Truth Social to announce that his administration would prohibit remittances from the United States to Somalia. Invoking national security, the president alleged that money transferred by Somali immigrants routinely reaches criminals and terrorist organisations. Reuters reported that Trump provided no evidence in his announcement to substantiate that sweeping allegation. Consider the numbers. According to Associated Press reporting based on the American Community Survey, approximately 260,000 people of Somali descent lived in the United States in 2024, against",
+          "pubDate": "Mon, 28 Dec 2026 11:09:11 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
+        },
+        {
+          "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
+          "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
+          "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
+          "pubDate": "Fri, 25 Dec 2026 13:21:28 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
         },
         {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
@@ -50,12 +95,93 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "Somalia's national airline is back, but for how long can it stay airborne?"
+        },
+        {
+          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
+          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
+          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
+          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
+        },
+        {
+          "title": "EUCAP Trains Somali Officials in Maritime Law Enforcement",
+          "link": "https://hornobserver.com/articles/3835/EUCAP-Trains-Somali-Officials-in-Maritime-Law-Enforcement",
+          "description": "The programme focused on helping Somali authorities translate international maritime commitments into practical legal, administrative and operational measures. It brought together relevant areas of maritime governance, with an emphasis on improving institutional capacity to apply international standards within Somalia's maritime sector. Participants took part in practical exercises and examined real-world case studies covering maritime safety and security, environmental protection, search and rescue operations, wreck removal, maritime liability, admiralty law and maritime law enforcement. The ",
+          "pubDate": "Sun, 20 Dec 2026 20:40:55 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "EUCAP Trains Somali Officials in Maritime Law Enforcement"
+        },
+        {
+          "title": "Somalia Warns of Foreign Interference in National Army",
+          "link": "https://hornobserver.com/articles/3834/Somalia-Warns-of-Foreign-Interference-in-National-Army",
+          "description": "In a press statement issued on 20 December, the Office of National Security said it was closely monitoring what it described as hostile plans targeting the country's security institutions. It alleged that the efforts were intended to divide the national army, weaken its cohesion and undermine the foundations of the Somali state. The office said the alleged activities involved political and clan-based mobilisation, including the use of politicians and social media platforms to encourage soldiers to leave military bases and frontline positions. It described such appeals as unlawful interference ",
+          "pubDate": "Sun, 20 Dec 2026 17:39:34 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Warns of Foreign Interference in National Army"
+        },
+        {
+          "title": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu",
+          "link": "https://hornobserver.com/articles/3833/Somali-President-Inaugurates-Rebuilt-26-June-Road-in-Mogadishu",
+          "description": "The road, which plays an important role in connecting communities and facilitating traffic in the capital, was reconstructed under the administration of the Benadir Regional Administration (BRA) as part of broader efforts to improve Mogadishu's urban infrastructure and public facilities. The project includes newly constructed reinforced concrete drainage channels designed to carry rainwater and surface runoff into the Sigale Water Reservoir in Hodan district. The covered drainage structures feature reinforced concrete walls and a durable roof, allowing large volumes of water to flow towards th",
+          "pubDate": "Sat, 19 Dec 2026 22:53:52 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu"
+        },
+        {
+          "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
+          "link": "https://hornobserver.com/articles/3830/UAE-Facilitates-Potential-Meeting-Between-Lapid-and-Irro",
+          "description": "The reported efforts come amid heightened tensions between Somalia and Israel following Israel's illegal recognition of the Somaliland Administration as an independent state on December 26, 2025. The Federal Government of Somalia strongly rejects the decision, maintaining that the territory remains an integral part of the Federal Republic of Somalia. According to security sources, the UAE is working to bring Israel closer to the Somaliland Administration, allegedly using its influence with the Israeli government to strengthen the administration's position and undermine the authority of the Fed",
+          "pubDate": "Thu, 17 Dec 2026 23:01:39 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
+        },
+        {
+          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
+          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
+          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
+          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
+        },
+        {
+          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
+          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
+          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
+          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
+          "link": "https://allafrica.com/stories/202701010197.html",
+          "description": "[African Union] Addis Ababa -- The Chairperson of the African Union Commission, H.E. Mahmoud Ali Youssouf, welcomes the joint announcement by the Government of the Democratic Republic of the Congo (DRC) and the Front for the Refoundation of the Nation (FRN) of a one-month humanitarian pause, from 31 December 2026 to 31 January 2027.",
+          "pubDate": "Fri, 01 Jan 2027 15:28:04 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo"
+        },
+        {
+          "title": "Somaliland police briefly detain 114 journalists after raiding journalists' union leadership election conference",
+          "link": "https://hornobserver.com/articles/3847/Somaliland-police-briefly-detain-114-journalists-after-raiding-journalists-union-leadership-election-conference",
+          "description": "On Thursday morning, Somaliland police in Hargeisa raided a private house where SOLJA members had gathered for the association's ninth annual conference and leadership elections after the government blocked local hotels to host the union conference and its leadership election. The police suspended the conference and subsequently arrested 114 journalists, including 21 women journalists. In a Facebook post, SOLJA said those arrested included members of the union's leadership. Representatives of SOLJA told SJS that all 114 journalists were taken to a police station, where they were briefly detain",
+          "pubDate": "Fri, 01 Jan 2027 12:41:06 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somaliland police briefly detain 114 journalists after raiding journalists' union leadership election conference"
+        },
         {
           "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
           "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
@@ -64,6 +190,15 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Kenyans welcome 2027 with fireworks, hopes for better year"
+        },
+        {
+          "title": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa",
+          "link": "https://allafrica.com/stories/202701010010.html",
+          "description": "[ENA] Addis Ababa -- Prime Minister Abiy Ahmed called for renewed global commitment to climate action, urging the international community to reflect on lessons from the past and seize the opportunity to build a more sustainable future.",
+          "pubDate": "Fri, 01 Jan 2027 07:10:52 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa"
         },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
@@ -102,6 +237,15 @@
           "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
         },
         {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
+        },
+        {
           "title": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
           "link": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
           "description": "Khartoum says it has evidence Addis Ababa is allowing the paramilitary RSF to launch attacks in eastern Sudan from its territory.",
@@ -120,6 +264,51 @@
           "titleIt": "Somalis fear impact of Trump's plan to ban US money transfers"
         },
         {
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
+        {
+          "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
+          "link": "https://hornobserver.com/articles/3843/Trumps-Fixation-on-Somalis-Why-Target-Less-Than-01-of-America",
+          "description": "On 27 December 2026, Trump took to Truth Social to announce that his administration would prohibit remittances from the United States to Somalia. Invoking national security, the president alleged that money transferred by Somali immigrants routinely reaches criminals and terrorist organisations. Reuters reported that Trump provided no evidence in his announcement to substantiate that sweeping allegation. Consider the numbers. According to Associated Press reporting based on the American Community Survey, approximately 260,000 people of Somali descent lived in the United States in 2024, against",
+          "pubDate": "Mon, 28 Dec 2026 11:09:11 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
+        },
+        {
+          "title": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence",
+          "link": "https://hornobserver.com/articles/3840/SJS-Somali-Media-Urged-to-Defend-Press-Freedom-and-Democratic-Values-Amid-Expanding-Chinese-Influence",
+          "description": "At a time when independent Somali media are struggling with declining funding, shrinking advertising revenues and threats of censorship, a new set of challenges is emerging. These include the growing use of sponsored media engagement, online influence activities, training journalists in solicitation of communist party ideologies, and spreading political communication messaging that could undermine editorial independence, critical journalism and media pluralism in Somalia that advocates for human rights and democracy. Throughout 2025 and 2026, the Chinese Embassy in Somalia intensified its enga",
+          "pubDate": "Sun, 27 Dec 2026 09:34:21 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence"
+        },
+        {
+          "title": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya",
+          "link": "https://hornobserver.com/articles/3839/Two-Chinese-nationals-arrested-over-alleged-Sh918-million-M-Pesa-fraud-in-Kenya",
+          "description": "The suspects, identified as Zhao Bo and Ma Qian, were arrested by detectives in Gigiri following an investigation into unauthorized access to the company's mobile money accounts, Kenya's Directorate of Criminal Investigations said. The company, which specializes in foreign exchange and international money transfers, reported that its M-Pesa accounts had been compromised. Investigators said the company's payment short codes were accessed without authorization between Nov. 26 and 28, 2026. The money was then transferred to more than 200 M-Pesa numbers. Detectives obtained court orders requiring ",
+          "pubDate": "Fri, 25 Dec 2026 13:48:58 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya"
+        },
+        {
+          "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
+          "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
+          "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
+          "pubDate": "Fri, 25 Dec 2026 13:21:28 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
+        },
+        {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
           "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
           "description": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
@@ -129,6 +318,24 @@
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
         },
         {
+          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
+          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
+          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
+          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
+        },
+        {
+          "title": "Somalia Warns of Foreign Interference in National Army",
+          "link": "https://hornobserver.com/articles/3834/Somalia-Warns-of-Foreign-Interference-in-National-Army",
+          "description": "In a press statement issued on 20 December, the Office of National Security said it was closely monitoring what it described as hostile plans targeting the country's security institutions. It alleged that the efforts were intended to divide the national army, weaken its cohesion and undermine the foundations of the Somali state. The office said the alleged activities involved political and clan-based mobilisation, including the use of politicians and social media platforms to encourage soldiers to leave military bases and frontline positions. It described such appeals as unlawful interference ",
+          "pubDate": "Sun, 20 Dec 2026 17:39:34 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Warns of Foreign Interference in National Army"
+        },
+        {
           "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
           "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
           "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
@@ -136,21 +343,75 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
-        },
-        {
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
+          "link": "http://www.africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict/",
+          "description": "A resident said fares from Metema to Kokit had risen sharply, adding that families were losing their homes, livelihoods and loved ones.",
+          "pubDate": "Fri, 01 Jan 2027 17:26:59 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopians flee border town after deadly bombardments amid Sudan conflict"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (5)",
+          "link": "https://www.agenzianova.com/a/0/8183021/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-5",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Sul campo, intanto, il costo umano degli scontri continua a crescere. Secondo l'Organizzazione internazionale... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (5)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (4)",
+          "link": "https://www.agenzianova.com/a/0/8183020/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-4",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Le preoccupazioni non riguardano soltanto il rischio di uno scontro diretto tra Sudan ed Etiopia. Il 28 dicembre... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (4)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (3)",
+          "link": "https://www.agenzianova.com/a/0/8183019/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-3",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Etiopia e Sudan, del resto, sono da tempo attraversati da conflitti interni che rischiano di alimentarsi a... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (3)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)",
+          "link": "https://www.agenzianova.com/a/0/8183018/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-2",
+          "description": "01 gen 18:00 - (Agenzia Nova) - La crisi si inserisce in una rete di rivalita' che va ben oltre il confronto tra esercito sudanese e Rsf. L'Egitto... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi",
+          "link": "https://www.agenzianova.com/a/0/8183017/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi",
+          "description": "01 gen 18:00 - (Agenzia Nova) - La guerra civile in Sudan rischia di aprire un nuovo fronte lungo il confine orientale con l'Etiopia, trasformando... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi"
+        },
+        {
+          "title": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa",
+          "link": "https://allafrica.com/stories/202701010010.html",
+          "description": "[ENA] Addis Ababa -- Prime Minister Abiy Ahmed called for renewed global commitment to climate action, urging the international community to reflect on lessons from the past and seize the opportunity to build a more sustainable future.",
+          "pubDate": "Fri, 01 Jan 2027 07:10:52 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa"
+        },
         {
           "title": "'The toughest year for Cubans' - BBC reports from Havana",
           "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
@@ -206,6 +467,24 @@
           "titleIt": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown"
         },
         {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
+        },
+        {
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
+        {
           "title": "Trump warns of further action against Cuba as New Yorkers protest US strikes",
           "link": "http://www.africanews.com/2026/12/29/trump-warns-of-further-action-against-cuba-as-new-yorkers-protest-us-strikes/",
           "description": "US President Donald Trump has suggested there is no immediate strategic need to topple Cuba's government, despite escalating pressure on the island. The remarks follow a US strike on a Cuban naval shipyard, marking a further escalation in tensions between the two countries.",
@@ -215,6 +494,24 @@
           "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
         },
         {
+          "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
+          "link": "https://hornobserver.com/articles/3843/Trumps-Fixation-on-Somalis-Why-Target-Less-Than-01-of-America",
+          "description": "On 27 December 2026, Trump took to Truth Social to announce that his administration would prohibit remittances from the United States to Somalia. Invoking national security, the president alleged that money transferred by Somali immigrants routinely reaches criminals and terrorist organisations. Reuters reported that Trump provided no evidence in his announcement to substantiate that sweeping allegation. Consider the numbers. According to Associated Press reporting based on the American Community Survey, approximately 260,000 people of Somali descent lived in the United States in 2024, against",
+          "pubDate": "Mon, 28 Dec 2026 11:09:11 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
+        },
+        {
+          "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
+          "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
+          "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
+          "pubDate": "Fri, 25 Dec 2026 13:21:28 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property"
+        },
+        {
           "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
           "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
           "description": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
@@ -222,12 +519,30 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
+        },
+        {
+          "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
+          "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
+          "description": "The fighting began early in the morning with mortar shelling and explosions before spreading into residential neighbourhoods across the district. Somali National Army troops and armed forces supporting Southwest State leader Adan Mohamed Nur (Madobe) subsequently withdrew towards the outskirts of Wajid, leaving the district under the control of Laftagareen-aligned fighters, according to reports. Airstrikes were also reported in and around Wajid during the late morning and afternoon, targeting positions and vehicles allegedly used by the advancing fighters. Several vehicles were reportedly dest",
+          "pubDate": "Sun, 20 Dec 2026 22:41:47 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
       "items": [
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)",
+          "link": "https://www.agenzianova.com/a/0/8183018/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-2",
+          "description": "01 gen 18:00 - (Agenzia Nova) - La crisi si inserisce in una rete di rivalita' che va ben oltre il confronto tra esercito sudanese e Rsf. L'Egitto... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)"
+        },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
@@ -243,13 +558,58 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Syria and Egypt condemn regional tensions and Israeli violations",
-          "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
-          "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
-          "pubDate": "Tue, 29 Dec 2026 11:44:16 +0000",
-          "source": "Africanews",
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (5)",
+          "link": "https://www.agenzianova.com/a/0/8183021/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-5",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Sul campo, intanto, il costo umano degli scontri continua a crescere. Secondo l'Organizzazione internazionale... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (5)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (4)",
+          "link": "https://www.agenzianova.com/a/0/8183020/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-4",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Le preoccupazioni non riguardano soltanto il rischio di uno scontro diretto tra Sudan ed Etiopia. Il 28 dicembre... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (4)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (3)",
+          "link": "https://www.agenzianova.com/a/0/8183019/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-3",
+          "description": "01 gen 18:00 - (Agenzia Nova) - Etiopia e Sudan, del resto, sono da tempo attraversati da conflitti interni che rischiano di alimentarsi a... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (3)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)",
+          "link": "https://www.agenzianova.com/a/0/8183018/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi-2",
+          "description": "01 gen 18:00 - (Agenzia Nova) - La crisi si inserisce in una rete di rivalita' che va ben oltre il confronto tra esercito sudanese e Rsf. L'Egitto... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi (2)"
+        },
+        {
+          "title": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi",
+          "link": "https://www.agenzianova.com/a/0/8183017/2027-01-01/sudan-etiopia-tensione-al-confine-la-guerra-civile-rischia-di-allargarsi",
+          "description": "01 gen 18:00 - (Agenzia Nova) - La guerra civile in Sudan rischia di aprire un nuovo fronte lungo il confine orientale con l'Etiopia, trasformando... (Suk)",
+          "pubDate": "2027-01-01T18:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Sudan-Etiopia: tensione al confine, la guerra civile rischia di allargarsi"
+        },
+        {
+          "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
+          "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
+          "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
+          "pubDate": "Sun, 20 Dec 2026 21:28:54 +0300",
+          "source": "Horn Observer",
           "lang": "en",
-          "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
+          "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
         }
       ]
     }
